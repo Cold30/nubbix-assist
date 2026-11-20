@@ -1,0 +1,47 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Entornos y archivos generados por Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Corpus: mantener local hasta revisar permisos de redistribución
+/data/corpus/*
+!/data/corpus/README.md
+
+# Datos derivados, índices y almacenamiento local
+/data/processed/
+/data/indexes/
+/indexes/
+/storage/
+/chroma/
+/.chroma/
+/faiss_index/
+*.faiss
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos locales
+*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
