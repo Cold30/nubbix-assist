@@ -10,7 +10,16 @@ import tempfile
 from .embeddings import EmbeddingConfig, EmbeddingError, FakeEmbeddingProvider, GoogleEmbeddingProvider
 from .bootstrap import load_local_env
 from .indexing import IndexingService
+from .chunk_preparation import prepare_chunks
+from .retrieval import HybridRetriever, LexicalRetriever, SemanticRetriever
 from .vector_store import ChromaVectorStore, IndexCompatibilityError
+
+
+def _present(hit):
+    # Keep Sprint 2 flat chunk fields and distance, add explicit diagnostics.
+    fields = asdict(hit)
+    fields.pop("chunk")
+    return {**asdict(hit.chunk), **fields}
 
 
 def main(argv=None) -> int:
@@ -32,6 +41,10 @@ def main(argv=None) -> int:
     query.add_argument("text")
     query.add_argument("--strategy", choices=("fixed_size", "structure_aware"), default="structure_aware")
     query.add_argument("--top-k", type=int, default=5)
+    query.add_argument("--mode", choices=("semantic", "lexical", "hybrid"), default="semantic")
+    query.add_argument("--rrf-k", type=int, default=60)
+    query.add_argument("--candidate-k", type=int, default=None,
+                       help="hybrid candidates per retriever; default max(20, top-k)")
     query.add_argument("--size-words", type=int, default=80)
     query.add_argument("--overlap-words", type=int, default=16)
     smoke = commands.add_parser("smoke-google", help="OPTIONAL: real Google requests in a temporary index")
@@ -49,7 +62,20 @@ def main(argv=None) -> int:
                 report = store.inspect()
             else:
                 report = []
+        elif args.command == "query" and args.mode == "lexical":
+            _, chunks, _ = prepare_chunks(args.corpus_dir, args.strategy,
+                size_words=args.size_words, overlap_words=args.overlap_words)
+            hits = LexicalRetriever(chunks).query(args.text, top_k=args.top_k)
+            report = [_present(hit) for hit in hits]
         else:
+            if args.command == "query":
+                if args.top_k <= 0:
+                    raise ValueError("top_k must be a positive integer")
+                if args.mode == "hybrid" and (args.rrf_k < 0 or (
+                        args.candidate_k is not None and args.candidate_k < args.top_k)):
+                    raise ValueError("require rrf_k >= 0 and candidate_k >= top_k")
+                if not args.index_dir.exists():
+                    raise IndexCompatibilityError("index does not exist; index this strategy first")
             if args.command == "smoke-google":
                 if not args.allow_api or args.provider != "google":
                     raise ValueError("smoke-google requires --allow-api and --provider google")
@@ -73,8 +99,14 @@ def main(argv=None) -> int:
                 report = [service.index(args.corpus_dir, strategy, rebuild=args.rebuild, **parameters)
                           for strategy in strategies]
             elif args.command == "query":
-                hits = service.query(args.corpus_dir, args.strategy, args.text, top_k=args.top_k, **parameters)
-                report = [{"rank": hit.rank, "distance": hit.distance, **asdict(hit.chunk)} for hit in hits]
+                retriever = SemanticRetriever(service, args.corpus_dir, args.strategy, **parameters)
+                if args.mode == "hybrid":
+                    _, chunks, _ = prepare_chunks(args.corpus_dir, args.strategy, **parameters)
+                    hits = HybridRetriever(retriever, LexicalRetriever(chunks)).query(
+                        args.text, top_k=args.top_k, rrf_k=args.rrf_k, candidate_k=args.candidate_k)
+                else:
+                    hits = retriever.query(args.text, top_k=args.top_k)
+                report = [_present(hit) for hit in hits]
             else:
                 indexed = service.index(args.corpus_dir, "structure_aware")
                 question = "¿Cuántos días corresponden por matrimonio?"

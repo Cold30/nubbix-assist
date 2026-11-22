@@ -4,10 +4,10 @@ Proyecto Integrador M2 de AI Engineering de SoyHenry: asistente de documentació
 
 ## Estado
 
-Sprint 2 implementado: modelos `Document`/`Chunk`, dos chunkers, embeddings Google
-intercambiables por contrato, Chroma persistente y búsqueda vectorial con citas
-trazables. Sin retrieval híbrido ni generación. **56 tests offline aprobados**;
-Google real pendiente de smoke autorizado. Ningún chunker se declara ganador.
+Sprint 3 implementado: recuperación `semantic`, `lexical` (BM25 local) e `hybrid`
+(RRF), sobre ambas estrategias, con evidencia y diagnósticos trazables. Sin
+LLM de generación. **76 tests offline aprobados** (2026-11-22). El mejor método
+sigue pendiente de evaluación sobre el golden dataset.
 
 ## Uso local
 
@@ -98,6 +98,79 @@ y `--show-chunks` incluye texto y metadatos
 en JSON para revisión local; sin esa opción solo se imprimen conteos y hashes.
 Para guardar resultados, usar `data/processed/` (ignorado por Git) y UTF-8.
 
+## Retrieval de Sprint 3
+
+`query --mode semantic|lexical|hybrid` conserva `semantic` como default.
+Las estrategias mantienen sus nombres exactos de Sprints 1–2: `fixed_size` y
+`structure_aware`. Los tres modos aceptan `--top-k` (default 5).
+
+BM25 funciona directamente con el corpus local sin credenciales ni Chroma:
+
+```powershell
+python -m nubbix_assist.cli query "matrimonio" --mode lexical --strategy fixed_size --top-k 3
+python -m nubbix_assist.cli query "#it-help MFA" --mode lexical --strategy structure_aware
+python -m nubbix_assist.cli query "¿Cómo se presenta una factura en ExpenseHub?" --mode lexical
+python -m nubbix_assist.cli query "¿Cuándo se realizan los backups de producción?" --mode lexical
+python -m nubbix_assist.cli query "¿Cuál es el crédito anual de capacitación y cómo se solicita el reembolso en ExpenseHub?" --mode lexical
+```
+
+Demo híbrida reproducible sin API, en un índice fake separado:
+
+```powershell
+python -m nubbix_assist.cli --provider fake --dimensions 128 --index-dir data/indexes/sprint3-demo index --strategy both
+python -m nubbix_assist.cli --provider fake --dimensions 128 --index-dir data/indexes/sprint3-demo query "¿Cuándo se realizan los backups de producción?" --mode hybrid --strategy structure_aware --top-k 5 --rrf-k 60 --candidate-k 20
+python -m nubbix_assist.cli --provider fake --dimensions 128 --index-dir data/indexes/sprint3-demo query "ExpenseHub" --mode hybrid --strategy fixed_size --top-k 3
+```
+
+Para comparar, repetir la consulta cambiando `--mode semantic`, `--mode lexical`
+y `--mode hybrid`, manteniendo estrategia y top-k. La demo anterior utiliza
+embeddings fake; no mide calidad semántica de Gemini. Los tests usan directorios
+temporales para no tocar los índices reales. Las rutas de demo quedan ignoradas.
+
+Con un índice Google compatible **ya existente**, estos comandos consumen API
+para el embedding de la consulta y requieren autorización para ejecutarlos:
+
+```powershell
+python -m nubbix_assist.cli query "ExpenseHub" --mode semantic --strategy structure_aware
+python -m nubbix_assist.cli query "ExpenseHub" --mode hybrid --strategy structure_aware --rrf-k 60
+```
+
+La consulta no regenera embeddings documentales. Corpus/configuración distintos
+fallan con las validaciones del manifiesto, antes del embedding de consulta.
+Si el proveedor falla, hybrid falla explícitamente; no devuelve lexical como
+si fuera hybrid. Un índice ausente no se crea desde `query`.
+
+Cada resultado JSON conserva los campos del chunk original (`chunk_id`, `source`,
+`heading_paths`, `text`, hashes y posiciones) y agrega:
+
+| Campo | Significado |
+| --- | --- |
+| `rank`, `mode` | Posición final desde 1 y modo de retrieval |
+| `semantic_rank`, `distance` | Posición semántica y distancia coseno original |
+| `lexical_rank`, `bm25_score` | Posición lexical y score BM25 |
+| `rrf_score` | Suma `1 / (rrf_k + rank)` de las listas presentes |
+
+Los campos no aplicables valen `null`. Ningún score es una probabilidad.
+`--rrf-k` es un entero >= 0 (default 60). `--candidate-k` controla candidatos por
+buscador en hybrid: default `max(20, top_k)`, mínimo `top_k`. Estos dos parámetros
+solo afectan hybrid. RRF deduplica por ID; empate por ID ascendente. Se conservan
+posiciones y diagnósticos por buscador, sin mezclar estrategias.
+
+BM25 se reconstruye en memoria por estrategia, sin nueva dependencia ni índice
+lexical persistente. Usa encabezados y texto del chunk, `k1=1.5`, `b=.75`, IDF
+positivo, Unicode NFC y casefold; conserva tildes, `ExpenseHub`, `MFA` y `#it-help`
+como términos completos normalizados a minúsculas. No elimina stopwords ni agrega
+sinónimos. “¿Qué hago si pierdo mi notebook?” es un fallo lexical conocido: el
+corpus utiliza “pérdida” y “equipo corporativo”. La consulta “pérdida equipo
+corporativo” recupera esa evidencia. No se declara que el fake resuelva el caso.
+
+Para este corpus pequeño el adaptador semántico trae toda la colección y resuelve
+empates por distancia e ID antes del corte; escalar requerirá revisar este costo.
+Los tests de evidencia con candidatos amplios no equivalen a precision/recall.
+No hay un método ganador hasta evaluar el golden dataset con configuración fija.
+Ver [ADR-003](docs/ADR-003-hybrid-retrieval.md) e
+[informe Sprint 3](docs/sprint3-report-2026-11-22.md), con ejemplos y límites.
+
 ## Corpus y resultados iniciales
 
 Ubicar los tres Markdown originales de Henry, sin modificarlos, en `data/corpus/`:
@@ -126,7 +199,7 @@ limitaciones y próximos puntos de revisión.
 
 ## Validación
 
-56 tests pasan con los tres documentos locales (Sprint 2 y bootstrap local, 2026-11-22): cobertura del texto, overlap,
+76 tests pasan con los tres documentos locales (Sprints 1–3 y bootstrap local, 2026-11-22): cobertura del texto, overlap,
 IDs reproducibles, posiciones, encabezados, listas y condiciones completas,
 errores de carga y mínimo de chunks. Los tests unitarios usan ejemplos sintéticos
 mínimos exclusivamente para verificar algoritmos; no agregan corpus empresarial.
@@ -158,3 +231,8 @@ inventar corpus ni incorporar LLM/embeddings/vector DB. La inspección llevó a
 conservar secciones completas y proponer 80/16 como baseline pendiente de evals.
 En Sprint 2 se agregaron providers, manifiestos y persistencia con tests offline;
 no se ejecutó la API real ni se implementaron componentes de Sprint 3.
+
+En Sprint 3 se agregaron BM25, un adaptador semántico, RRF y tres modos CLI.
+La validación fue offline, con fake y sockets bloqueados; no se realizaron llamadas
+a Google, cambios al corpus, commits ni push. El contrato conserva la evidencia
+necesaria para generación con citas en Sprint 4, que todavía no se implementa.
