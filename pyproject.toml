@@ -8,7 +8,14 @@ version = "0.1.0"
 description = "Proyecto Integrador M2 de SoyHenry: asistente documental con RAG"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "google-genai==3.6.1",
+    "chromadb==1.5.9",
+    "python-dotenv==1.2.4",
+]
+
+[project.scripts]
+nubbix-assist = "nubbix_assist.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -22,9 +22,15 @@
   no se agregan SDKs. Ver contrato de evidencia, representación futura para
   embeddings y alternativas de conteo en el ADR.
 
+- [ADR-002: embeddings Google y Chroma persistente](ADR-002-embeddings-vector-store.md),
+  2026-11-22: `gemini-embedding-001`, 768 dimensiones, tareas retrieval separadas,
+  normalización L2 v1, enriquecimiento source/domain/context v1 y manifiestos por
+  colección de estrategia v2. SDK y Chroma fijados; sin LangChain. Validación real
+  pendiente de autorización; conteo de tokens del modelo no disponible de forma
+  universal, con presupuesto local de bytes documentado y modo remoto estricto.
+
 ## Próximas decisiones
 
-Registrar elección y evidencia de embeddings, almacenamiento, recuperación,
-generación y evaluación cuando se aborden. Todavía no están implementados ni
-seleccionados. Revisar la representación con encabezados y los parámetros de
-chunking antes de fijar los IDs esperados del golden dataset.
+Registrar fusión híbrida, generación y evaluación cuando se aborden. No están
+implementadas. Revisar límites reales, permisos de envío del corpus, representación
+y parámetros antes de fijar el golden dataset. No elegir chunker sin evals.
