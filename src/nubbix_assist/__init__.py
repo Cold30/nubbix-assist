@@ -1,1 +1,1 @@
-"""Base del Proyecto Integrador M2; implementación pendiente."""
+"""Nubbix Assist: modelos y segmentación documental local para el PI M2."""
