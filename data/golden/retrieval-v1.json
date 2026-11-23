@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "version": "golden-retrieval-v1",
+  "corpus": {
+    "data/corpus/hr_policies.md": "1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee",
+    "data/corpus/it_manual.md": "65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777",
+    "data/corpus/finance_processes.md": "b8d558ced1f16eb5138f3609488edfb27ac83fa01e70a2764b47ba116f90ae99"
+  },
+  "questions": [
+    {
+      "id": "HR01",
+      "question": "Con siete meses en Nubbix, ¿cuántos días de vacaciones tengo y con qué anticipación los pido?",
+      "expected_behavior": "answer",
+      "reference_answer": "14 días corridos anuales; solicitud en el portal de People con al menos 15 días de anticipación.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "HR01-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "Todos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales. Las solicitudes deben ingresarse en el portal de People con al menos 15 días de anticipación.",
+          "start_char": 68,
+          "end_char": 267
+        }
+      ]
+    },
+    {
+      "id": "HR02",
+      "question": "¿Qué licencia remunerada corresponde al progenitor no gestante por adopción?",
+      "expected_behavior": "answer",
+      "reference_answer": "15 días corridos.",
+      "category": "factual",
+      "evidence": [
+        {
+          "id": "HR02-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "- Nacimiento o adopción: 15 días corridos para el progenitor no gestante.",
+          "start_char": 310,
+          "end_char": 383
+        }
+      ]
+    },
+    {
+      "id": "HR03",
+      "question": "Me caso: ¿cuánto dura mi permiso pago?",
+      "expected_behavior": "answer",
+      "reference_answer": "10 días corridos.",
+      "category": "paraphrase",
+      "evidence": [
+        {
+          "id": "HR03-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "- Matrimonio: 10 días corridos.",
+          "start_char": 384,
+          "end_char": 415
+        }
+      ]
+    },
+    {
+      "id": "HR04",
+      "question": "¿Cuál es el tope anual y por examen de la licencia universitaria?",
+      "expected_behavior": "answer",
+      "reference_answer": "Hasta 10 días al año, máximo 2 días por examen.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "HR04-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "- Días por estudio: Hasta 10 días al año para exámenes universitarios (máximo 2 días por examen).",
+          "start_char": 494,
+          "end_char": 591
+        }
+      ]
+    },
+    {
+      "id": "HR05",
+      "question": "Para trabajar 20 días seguidos desde otro país, ¿quiénes deben aprobar?",
+      "expected_behavior": "answer",
+      "reference_answer": "El Manager y la Gerencia de People deben dar aprobación expresa.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "HR05-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "Para trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.",
+          "start_char": 903,
+          "end_char": 1068
+        }
+      ]
+    },
+    {
+      "id": "HR06",
+      "question": "Si falto por enfermedad, ¿a quién aviso, por dónde y antes de qué hora?",
+      "expected_behavior": "answer",
+      "reference_answer": "Al Manager y a People por Slack #people-avisos, antes de las 10 AM del día de ausencia.",
+      "category": "technical",
+      "evidence": [
+        {
+          "id": "HR06-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "Ante una enfermedad o accidente, el empleado debe avisar a su Manager y a People antes de las 10 AM del día de la ausencia, utilizando el canal de Slack #people-avisos.",
+          "start_char": 1111,
+          "end_char": 1279
+        }
+      ]
+    },
+    {
+      "id": "HR07",
+      "question": "Después de cuatro días de ausencia médica, ¿qué justificativo entrego y hasta cuándo?",
+      "expected_behavior": "answer",
+      "reference_answer": "Certificado médico digitalizado dentro de las 48 horas de la reincorporación.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "HR07-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "Las ausencias de 4 días o más requieren certificado médico digitalizado, adjuntado dentro de las 48 horas de la reincorporación.",
+          "start_char": 1389,
+          "end_char": 1517
+        }
+      ]
+    },
+    {
+      "id": "HR08",
+      "question": "¿Un feriado puente se toma automáticamente como día no laborable?",
+      "expected_behavior": "answer",
+      "reference_answer": "Solo si el equipo lo aprueba con al menos 5 días de anticipación.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "HR08-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "Los feriados puente definidos por el Gobierno se toman como día no laborable únicamente si el equipo lo aprueba con al menos 5 días de anticipación.",
+          "start_char": 2309,
+          "end_char": 2457
+        }
+      ]
+    },
+    {
+      "id": "IT01",
+      "question": "¿Por qué vía solicito acceso a AWS o Jira?",
+      "expected_behavior": "answer",
+      "reference_answer": "Mediante ticket en la mesa de ayuda de IT.",
+      "category": "technical",
+      "evidence": [
+        {
+          "id": "IT01-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Los accesos a sistemas (GitHub, AWS, VPN, GCP, Jira) deben solicitarse mediante ticket en la mesa de ayuda de IT.",
+          "start_char": 72,
+          "end_char": 185
+        }
+      ]
+    },
+    {
+      "id": "IT02",
+      "question": "¿Cuál es el plazo estándar de lectura y quién autoriza permisos de Producción?",
+      "expected_behavior": "answer",
+      "reference_answer": "4 horas hábiles para lectura; Producción requiere aprobación del Tech Lead y el CISO.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "IT02-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "El tiempo estándar de resolución para permisos de lectura es de 4 horas hábiles. Accesos con permisos de Administrador o Producción requieren doble aprobación: el Tech Lead del equipo y el CISO de Nubbix.",
+          "start_char": 186,
+          "end_char": 390
+        }
+      ]
+    },
+    {
+      "id": "IT03",
+      "question": "Robaron mi notebook corporativa fuera de casa: ¿cómo aviso y cuándo presento la denuncia?",
+      "expected_behavior": "answer",
+      "reference_answer": "Avisar inmediatamente a #it-ops y a it@nubbix.com; presentar denuncia policial dentro de 48 horas.",
+      "category": "multiple_evidence",
+      "evidence": [
+        {
+          "id": "IT03-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "1. Notificar inmediatamente al canal de Slack #it-ops y enviar un email a it@nubbix.com.",
+          "start_char": 668,
+          "end_char": 756
+        },
+        {
+          "id": "IT03-e2",
+          "source": "data/corpus/it_manual.md",
+          "quote": "2. Presentar la denuncia policial correspondiente dentro de las 48 horas en caso de robo fuera del domicilio.",
+          "start_char": 757,
+          "end_char": 866
+        }
+      ]
+    },
+    {
+      "id": "IT04",
+      "question": "¿Qué aplicaciones puedo usar para el segundo factor en cuentas corporativas?",
+      "expected_behavior": "answer",
+      "reference_answer": "Google Authenticator o 1Password.",
+      "category": "technical",
+      "evidence": [
+        {
+          "id": "IT04-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Todos los colaboradores deben activar Autenticación de Dos Factores (MFA) vía aplicación Google Authenticator o 1Password en todas las cuentas corporativas.",
+          "start_char": 902,
+          "end_char": 1058
+        }
+      ]
+    },
+    {
+      "id": "IT05",
+      "question": "¿Cuándo vence la clave de Google Workspace y cuál es su longitud mínima?",
+      "expected_behavior": "answer",
+      "reference_answer": "Expira cada 90 días y debe tener al menos 16 caracteres.",
+      "category": "technical",
+      "evidence": [
+        {
+          "id": "IT05-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Las contraseñas de Google Workspace expiran cada 90 días y deben poseer un mínimo de 16 caracteres.",
+          "start_char": 1059,
+          "end_char": 1158
+        }
+      ]
+    },
+    {
+      "id": "IT06",
+      "question": "¿Con qué frecuencia se respaldan las bases productivas y cuánto se conservan las copias?",
+      "expected_behavior": "answer",
+      "reference_answer": "Cada 6 horas, con retención de 90 días.",
+      "category": "paraphrase",
+      "evidence": [
+        {
+          "id": "IT06-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Los backups de las bases de datos productivas se ejecutan de forma automática cada 6 horas y se retienen por 90 días.",
+          "start_char": 1478,
+          "end_char": 1595
+        }
+      ]
+    },
+    {
+      "id": "IT07",
+      "question": "¿Debo usar VPN corporativa si me conecto desde el Wi-Fi de un aeropuerto?",
+      "expected_behavior": "answer",
+      "reference_answer": "Sí, es obligatorio desde redes Wi-Fi públicas.",
+      "category": "technical",
+      "evidence": [
+        {
+          "id": "IT07-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "El uso de la VPN corporativa es obligatorio al conectarse desde redes Wi-Fi públicas, como aeropuertos, cafés u hoteles.",
+          "start_char": 1596,
+          "end_char": 1716
+        }
+      ]
+    },
+    {
+      "id": "IT08",
+      "question": "Al salir de Nubbix, ¿cuándo desactivan mis accesos y hasta cuándo puedo devolver la laptop?",
+      "expected_behavior": "answer",
+      "reference_answer": "IT desactiva accesos dentro de 24 horas de la notificación de People; el equipo se devuelve antes del último día hábil.",
+      "category": "multiple_evidence",
+      "evidence": [
+        {
+          "id": "IT08-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Cuando un colaborador deja Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de notificada la baja por People.",
+          "start_char": 2303,
+          "end_char": 2462
+        },
+        {
+          "id": "IT08-e2",
+          "source": "data/corpus/it_manual.md",
+          "quote": "El equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del último día hábil.",
+          "start_char": 2463,
+          "end_char": 2608
+        }
+      ]
+    },
+    {
+      "id": "FI01",
+      "question": "¿Qué tipo de comprobantes necesito para rendir gastos de viaje y a nombre de quién?",
+      "expected_behavior": "answer",
+      "reference_answer": "Facturas A o B a nombre de Nubbix S.A.",
+      "category": "factual",
+      "evidence": [
+        {
+          "id": "FI01-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.",
+          "start_char": 209,
+          "end_char": 282
+        }
+      ]
+    },
+    {
+      "id": "FI02",
+      "question": "¿Cuál es el máximo diario de almuerzo o cena corporativa durante un viaje?",
+      "expected_behavior": "answer",
+      "reference_answer": "$25,000 ARS.",
+      "category": "factual",
+      "evidence": [
+        {
+          "id": "FI02-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS.",
+          "start_char": 283,
+          "end_char": 377
+        }
+      ]
+    },
+    {
+      "id": "FI03",
+      "question": "¿Dónde y antes de qué día cargo rendiciones? ¿Qué pasa si ingreso el reintegro después del 25?",
+      "expected_behavior": "answer",
+      "reference_answer": "En ExpenseHub antes del día 25; los ingresados después del 25 pasan al ciclo del mes siguiente.",
+      "category": "multiple_evidence",
+      "evidence": [
+        {
+          "id": "FI03-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.",
+          "start_char": 378,
+          "end_char": 472
+        },
+        {
+          "id": "FI03-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.",
+          "start_char": 473,
+          "end_char": 569
+        }
+      ]
+    },
+    {
+      "id": "FI04",
+      "question": "Una licencia SaaS cuesta USD 150: ¿qué aprobación alcanza?",
+      "expected_behavior": "answer",
+      "reference_answer": "La del Manager directo, por ser menor a USD 200.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "FI04-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Para compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.",
+          "start_char": 618,
+          "end_char": 743
+        }
+      ]
+    },
+    {
+      "id": "FI05",
+      "question": "Para una compra de USD 2500, ¿qué presupuestos y aprobación se exigen?",
+      "expected_behavior": "answer",
+      "reference_answer": "Comparativa de al menos 2 presupuestos y aprobación del CFO.",
+      "category": "condition",
+      "evidence": [
+        {
+          "id": "FI05-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Toda compra superior a USD 2000 requiere comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO.",
+          "start_char": 833,
+          "end_char": 949
+        }
+      ]
+    },
+    {
+      "id": "FI06",
+      "question": "¿Cuándo depositan el salario y cuándo puedo descargar el recibo?",
+      "expected_behavior": "answer",
+      "reference_answer": "El último día hábil del mes; el recibo está en People el primer día hábil del mes posterior.",
+      "category": "multiple_evidence",
+      "evidence": [
+        {
+          "id": "FI06-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.",
+          "start_char": 991,
+          "end_char": 1144
+        },
+        {
+          "id": "FI06-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.",
+          "start_char": 1145,
+          "end_char": 1270
+        }
+      ]
+    },
+    {
+      "id": "FI07",
+      "question": "¿Un curso sin relación con mi función profesional se reintegra?",
+      "expected_behavior": "answer",
+      "reference_answer": "No se reembolsan cursos sin relación con la función técnica o profesional.",
+      "category": "paraphrase",
+      "evidence": [
+        {
+          "id": "FI07-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "No se reembolsan cursos que no estén relacionados con la función técnica o profesional del colaborador.",
+          "start_char": 1688,
+          "end_char": 1791
+        }
+      ]
+    },
+    {
+      "id": "FI08",
+      "question": "¿Qué datos fiscales debe incluir la factura del proveedor y cuánto se guarda?",
+      "expected_behavior": "answer",
+      "reference_answer": "CUIT, condición frente al IVA y detalle de ítems; archivo digital en Drive de Finance por un mínimo de 10 años.",
+      "category": "multiple_evidence",
+      "evidence": [
+        {
+          "id": "FI08-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Todas las facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados.",
+          "start_char": 2313,
+          "end_char": 2449
+        },
+        {
+          "id": "FI08-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Los comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años, según la normativa impositiva vigente.",
+          "start_char": 2450,
+          "end_char": 2590
+        }
+      ]
+    },
+    {
+      "id": "MX01",
+      "question": "¿Qué cubre el crédito de capacitación de HR y cómo y en qué plazo rindo un curso ante Finance?",
+      "expected_behavior": "answer",
+      "reference_answer": "USD 500 anuales para cursos, certificaciones y libros de tecnología; factura del curso o certificación en ExpenseHub dentro de 30 días de la compra.",
+      "category": "cross_document",
+      "evidence": [
+        {
+          "id": "MX01-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "- Crédito de capacitación: USD 500 anuales reembolsables para cursos, certificaciones y libros de tecnología. La rendición del gasto se gestiona con el equipo de Finance.",
+          "start_char": 2562,
+          "end_char": 2732
+        },
+        {
+          "id": "MX01-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "El crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra.",
+          "start_char": 1327,
+          "end_char": 1508
+        }
+      ]
+    },
+    {
+      "id": "MX02",
+      "question": "Si se rompe mi equipo durante un viaje, ¿cómo consigo uno temporal y qué comprobantes exige el reintegro asociado?",
+      "expected_behavior": "answer",
+      "reference_answer": "Coordinar el reemplazo temporal con IT; de corresponder reintegro con Finance, con facturas A o B a nombre de Nubbix S.A.",
+      "category": "cross_document",
+      "evidence": [
+        {
+          "id": "MX02-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT y, de corresponder, gestionar el reintegro de los gastos asociados con Finance.",
+          "start_char": 2049,
+          "end_char": 2262
+        },
+        {
+          "id": "MX02-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.",
+          "start_char": 209,
+          "end_char": 282
+        }
+      ]
+    },
+    {
+      "id": "MX03",
+      "question": "¿Qué estipendio mensual de home office tengo y afecta trabajar remoto al bono por desempeño?",
+      "expected_behavior": "answer",
+      "reference_answer": "$45,000 ARS mensuales automáticamente en el sueldo; el bono no depende de la modalidad si se cumplen los objetivos acordados con el Manager.",
+      "category": "cross_document",
+      "evidence": [
+        {
+          "id": "MX03-e1",
+          "source": "data/corpus/hr_policies.md",
+          "quote": "El estipendio mensual para conectividad e insumos de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes.",
+          "start_char": 755,
+          "end_char": 902
+        },
+        {
+          "id": "MX03-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "El bono no está condicionado a la modalidad de trabajo, presencial u home office, siempre que se cumplan los objetivos acordados con el Manager.",
+          "start_char": 1983,
+          "end_char": 2127
+        }
+      ]
+    },
+    {
+      "id": "OO01",
+      "question": "¿Cuántas semanas de licencia recibe la persona gestante?",
+      "expected_behavior": "abstain",
+      "reference_answer": null,
+      "category": "out_of_corpus",
+      "evidence": []
+    },
+    {
+      "id": "OO02",
+      "question": "¿Cuál es el nombre de la persona que ocupa el cargo de CISO?",
+      "expected_behavior": "abstain",
+      "reference_answer": null,
+      "category": "out_of_corpus",
+      "evidence": []
+    },
+    {
+      "id": "OO03",
+      "question": "¿Qué tasa de interés cobra Nubbix por préstamos personales a empleados?",
+      "expected_behavior": "abstain",
+      "reference_answer": null,
+      "category": "out_of_corpus",
+      "evidence": []
+    }
+  ]
+}
