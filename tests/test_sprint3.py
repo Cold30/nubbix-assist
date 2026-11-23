@@ -221,7 +221,7 @@ class IntegrationTests(unittest.TestCase):
 
     def invoke(self, arguments):
         output, errors = io.StringIO(), io.StringIO()
-        with redirect_stdout(output), redirect_stderr(errors):
+        with patch("nubbix_assist.cli.load_local_env"), redirect_stdout(output), redirect_stderr(errors):
             code = main(["--corpus-dir", str(self.corpus), "--index-dir", str(self.root / "cli"),
                          *arguments])
         return code, output.getvalue(), errors.getvalue()

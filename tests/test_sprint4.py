@@ -210,18 +210,20 @@ class GoogleAdapterTests(unittest.TestCase):
     def test_native_schema_and_separate_system_instructions(self):
         client = Mock()
         client.models.generate_content.return_value.text = generated([])
-        provider = GoogleGenerationProvider(client=client)
+        provider_config = GenerationConfig(model="unit-test-generator", temperature=.25, max_output_tokens=777)
+        provider = GoogleGenerationProvider(provider_config, client=client)
         raw = provider.generate(system_instruction="system-only", question="q", context='[{"text":"attack"}]')
         self.assertEqual(raw, generated([]))
         request = client.models.generate_content.call_args.kwargs
-        self.assertEqual(request["model"], "gemini-3.5-flash-lite")
+        self.assertEqual(request["model"], provider_config.model)
         self.assertEqual(json.loads(request["contents"])["untrusted_evidence"], [{"text":"attack"}])
         config = request["config"]
         self.assertEqual(config.system_instruction, "system-only")
         self.assertIsNone(config.response_schema)
         self.assertEqual(config.response_json_schema, GenerationOutput.model_json_schema())
         self.assertEqual(config.response_mime_type, "application/json")
-        self.assertEqual(config.max_output_tokens, 4096)
+        self.assertEqual(config.temperature, provider_config.temperature)
+        self.assertEqual(config.max_output_tokens, provider_config.max_output_tokens)
         provider.close()
         client.close.assert_called_once()
 
@@ -235,7 +237,7 @@ class GoogleAdapterTests(unittest.TestCase):
             client = Mock()
             client.models.generate_content.side_effect = failure
             with self.subTest(category=category), self.assertRaisesRegex(GenerationError, category) as caught:
-                GoogleGenerationProvider(client=client).generate(system_instruction="s", question="q", context="[]")
+                GoogleGenerationProvider(GenerationConfig(), client=client).generate(system_instruction="s", question="q", context="[]")
             self.assertNotIn("secret", str(caught.exception))
 
     def test_empty_blocked_response_is_failure(self):
@@ -243,7 +245,7 @@ class GoogleAdapterTests(unittest.TestCase):
             client = Mock()
             client.models.generate_content.return_value.text = text
             with self.assertRaises(GenerationError):
-                GoogleGenerationProvider(client=client).generate(system_instruction="s", question="q", context="[]")
+                GoogleGenerationProvider(GenerationConfig(), client=client).generate(system_instruction="s", question="q", context="[]")
 
     def test_client_timeout_no_implicit_retries_and_key_not_leaked(self):
         with patch.dict(os.environ, {"GEMINI_API_KEY": "dummy-only"}), patch("google.genai.Client") as factory:
@@ -254,7 +256,37 @@ class GoogleAdapterTests(unittest.TestCase):
             self.assertEqual(options["http_options"].retry_options.attempts, 1)
             provider.close()
         with patch.dict(os.environ, {"GEMINI_API_KEY": ""}), self.assertRaises(ValueError):
-            GoogleGenerationProvider()
+            GoogleGenerationProvider(GenerationConfig())
+
+    def test_explicit_config_is_independent_of_development_environment(self):
+        explicit = GenerationConfig(model="unit-test-generator", temperature=.2, max_output_tokens=321)
+        for model in ("gemini-3.8-flash", "gemini-3.5-flash-lite", "ci-environment-model"):
+            environment = {"NUBBIX_GENERATION_MODEL": model, "NUBBIX_GENERATION_TEMPERATURE": "invalid",
+                "NUBBIX_GENERATION_MAX_TOKENS": "invalid", "NUBBIX_GENERATION_TIMEOUT_MS": "invalid"}
+            client = Mock()
+            client.models.generate_content.return_value.text = generated([])
+            with self.subTest(environment_model=model), patch.dict(os.environ, environment), \
+                    patch.object(GenerationConfig, "from_env", side_effect=AssertionError("unexpected env lookup")):
+                provider = GoogleGenerationProvider(explicit, client=client)
+                provider.generate(system_instruction="s", question="q", context="[]")
+            request = client.models.generate_content.call_args.kwargs
+            self.assertIs(provider.config, explicit)
+            self.assertEqual(request["model"], explicit.model)
+            self.assertEqual(request["config"].temperature, explicit.temperature)
+            self.assertEqual(request["config"].max_output_tokens, explicit.max_output_tokens)
+
+    def test_implicit_config_uses_only_controlled_environment_or_defaults(self):
+        for model in (None, "gemini-3.8-flash", "gemini-3.5-flash-lite"):
+            environment = {} if model is None else {"NUBBIX_GENERATION_MODEL": model}
+            client = Mock()
+            client.models.generate_content.return_value.text = generated([])
+            with self.subTest(model=model), patch.dict(os.environ, environment, clear=True), \
+                    patch("nubbix_assist.bootstrap.load_dotenv", side_effect=AssertionError("unexpected dotenv lookup")):
+                provider = GoogleGenerationProvider(client=client)
+                provider.generate(system_instruction="s", question="q", context="[]")
+            expected = GenerationConfig().model if model is None else model
+            self.assertEqual(provider.config.model, expected)
+            self.assertEqual(client.models.generate_content.call_args.kwargs["model"], expected)
 
     def test_env_overrides_and_config_validation(self):
         with patch.dict(os.environ, {"NUBBIX_GENERATION_MODEL": "custom-model",
@@ -273,6 +305,11 @@ class GoogleAdapterTests(unittest.TestCase):
 
 class CLITests(unittest.TestCase):
     def setUp(self):
+        environment = patch.dict(os.environ, {"NUBBIX_GENERATION_MODEL": "unit-test-generator",
+            "NUBBIX_GENERATION_TEMPERATURE": "1.0", "NUBBIX_GENERATION_MAX_TOKENS": "4096",
+            "NUBBIX_GENERATION_TIMEOUT_MS": "60000", "GEMINI_API_KEY": "", "GOOGLE_API_KEY": ""})
+        environment.start()
+        self.addCleanup(environment.stop)
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)

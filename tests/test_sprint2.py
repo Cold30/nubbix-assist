@@ -168,6 +168,9 @@ class EmbeddingTests(unittest.TestCase):
 
 class PersistenceTests(unittest.TestCase):
     def setUp(self):
+        dotenv = patch("nubbix_assist.cli.load_local_env")
+        dotenv.start()
+        self.addCleanup(dotenv.stop)
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
@@ -326,8 +329,12 @@ class PersistenceTests(unittest.TestCase):
         script = "import socket; socket.socket.connect=lambda *a,**k: (_ for _ in ()).throw(AssertionError('network')); from nubbix_assist.cli import main; raise SystemExit(main())"
         prefix = [sys.executable, "-B", "-c", script, "--provider", "fake", "--dimensions", "128",
                   "--corpus-dir", str(self.corpus), "--index-dir", str(self.root / "process-index")]
-        first = subprocess.run(prefix + ["index", "--strategy", "structure_aware"], capture_output=True, text=True, check=True)
-        second = subprocess.run(prefix + ["query", "Matrimonio", "--top-k", "1"], capture_output=True, text=True, check=True)
+        environment = {**os.environ, "PYTHON_DOTENV_DISABLED": "1", "GEMINI_API_KEY": "", "GOOGLE_API_KEY": "",
+                       "PYTHONPATH": str(Path(__file__).resolve().parents[1] / "src")}
+        first = subprocess.run(prefix + ["index", "--strategy", "structure_aware"], capture_output=True,
+                               text=True, check=True, cwd=self.root, env=environment)
+        second = subprocess.run(prefix + ["query", "Matrimonio", "--top-k", "1"], capture_output=True,
+                                text=True, check=True, cwd=self.root, env=environment)
         self.assertEqual(json.loads(first.stdout)[0]["chunks"], 4)
         self.assertIn("Matrimonio", json.loads(second.stdout)[0]["text"])
 

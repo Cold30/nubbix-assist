@@ -20,6 +20,9 @@ class DifferentialTests(unittest.TestCase):
     def setUp(self):
         stack = ExitStack()
         self.addCleanup(stack.close)
+        stack.enter_context(patch.dict("os.environ", {"NUBBIX_GENERATION_MODEL": "gemini-3.8-flash",
+            "NUBBIX_GENERATION_TEMPERATURE": "1.0", "NUBBIX_GENERATION_MAX_TOKENS": "4096",
+            "NUBBIX_GENERATION_TIMEOUT_MS": "60000", "GEMINI_API_KEY": "", "GOOGLE_API_KEY": ""}))
         for name in ("socket.socket.connect", "socket.socket.connect_ex", "socket.create_connection"):
             stack.enter_context(patch(name, side_effect=AssertionError("network forbidden")))
         self.config = GenerationConfig()

@@ -11,7 +11,7 @@ from google import genai
 from google.genai import errors, types
 
 from nubbix_assist.cli import main
-from nubbix_assist.generation import GenerationError, GoogleGenerationProvider
+from nubbix_assist.generation import GenerationConfig, GenerationError, GoogleGenerationProvider
 from nubbix_assist.rag_models import GenerationOutput
 
 
@@ -26,7 +26,7 @@ class DiagnosticTests(unittest.TestCase):
         client = Mock()
         client.models.generate_content.side_effect = exc
         with self.assertRaises(GenerationError) as caught:
-            GoogleGenerationProvider(client=client).generate(
+            GoogleGenerationProvider(GenerationConfig(), client=client).generate(
                 system_instruction="PRIVATE_PROMPT", question="PRIVATE_QUESTION", context="[]")
         self.assertIs(caught.exception.__cause__, exc)
         self.assertNotIn("PRIVATE", str(caught.exception))
@@ -90,7 +90,7 @@ class DiagnosticTests(unittest.TestCase):
         exc = ValueError("PRIVATE_KEY PRIVATE_HEADERS")
         with patch.dict("os.environ", {"GEMINI_API_KEY": "PRIVATE_KEY"}), \
                 patch("google.genai.Client", side_effect=exc), self.assertRaises(GenerationError) as caught:
-            GoogleGenerationProvider()
+            GoogleGenerationProvider(GenerationConfig())
         self.assertIs(caught.exception.__cause__, exc)
         self.assertEqual(caught.exception.category, "configuration")
         self.assertNotIn("PRIVATE", str(caught.exception))
@@ -118,14 +118,15 @@ class DiagnosticTests(unittest.TestCase):
             client = genai.Client(api_key="dummy-not-a-real-key", vertexai=False,
                 http_options=types.HttpOptions(httpx_client=transport, timeout=60000,
                     retry_options=types.HttpRetryOptions(attempts=1)))
-            provider = GoogleGenerationProvider(client=client)
+            provider_config = GenerationConfig(model="unit-test-generator")
+            provider = GoogleGenerationProvider(provider_config, client=client)
             try:
                 raw = provider.generate(system_instruction="system only", question="fixture question", context="[]")
             finally:
                 provider.close()
         self.assertEqual(GenerationOutput.model_validate_json(raw), output)
         self.assertEqual(len(requests), 1)
-        self.assertIn("models/gemini-3.8-flash:generateContent", requests[0].url.path)
+        self.assertIn(f"models/{provider_config.model}:generateContent", requests[0].url.path)
         payload = json.loads(requests[0].content)
         config = payload["generationConfig"]
         self.assertEqual(config["responseMimeType"], "application/json")
