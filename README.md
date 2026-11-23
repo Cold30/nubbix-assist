@@ -4,16 +4,18 @@ Proyecto Integrador M2 de AI Engineering de SoyHenry: asistente de documentació
 
 ## Estado
 
-Sprint 3 implementado: recuperación `semantic`, `lexical` (BM25 local) e `hybrid`
-(RRF), sobre ambas estrategias, con evidencia y diagnósticos trazables. Sin
-LLM de generación. **76 tests offline aprobados** (2026-11-22). El mejor método
-sigue pendiente de evaluación sobre el golden dataset.
+Sprint 4 implementado: generación RAG con Gemini, salida Pydantic, contexto
+trazable, citas verificadas por Python y abstenciones. Reutiliza recuperación
+`semantic`, `lexical` (BM25) e `hybrid` (RRF) sobre ambas estrategias.
+**102 tests offline aprobados; integración generativa real pendiente del smoke
+autorizado**. El mejor método sigue pendiente del golden dataset. Ver
+[informe Sprint 4](docs/sprint4-report-2026-11-23.md).
 
 ## Uso local
 
 Python 3.11 o superior (validado en Windows con 3.12.1). Desde la raíz del repo
 en PowerShell; dependencias directas fijadas: `google-genai==3.6.1`, `chromadb==1.5.9`
-y `python-dotenv==1.2.4`:
+y `python-dotenv==1.2.4`, más `pydantic==2.14.4`:
 
 ```powershell
 python -m venv .venv
@@ -235,4 +237,84 @@ no se ejecutó la API real ni se implementaron componentes de Sprint 3.
 En Sprint 3 se agregaron BM25, un adaptador semántico, RRF y tres modos CLI.
 La validación fue offline, con fake y sockets bloqueados; no se realizaron llamadas
 a Google, cambios al corpus, commits ni push. El contrato conserva la evidencia
-necesaria para generación con citas en Sprint 4, que todavía no se implementa.
+necesaria para generación con citas en Sprint 4, implementado a continuación.
+
+## Generación RAG — Sprint 4
+
+Arquitectura: retrieval existente -> ContextBuilder -> generador -> Pydantic ->
+CitationValidator -> contrato JSON Henry. `query` sigue devolviendo fragmentos;
+`ask` genera una respuesta. El servicio usa Protocols y no depende de Chroma ni Google.
+
+```powershell
+# Llamada real: envía pregunta/evidencia a Google y consume cuota.
+python -m nubbix_assist.cli ask "¿Cuántos días corresponden por matrimonio?" --strategy structure_aware --mode hybrid --top-k 5
+# Offline: BM25 real local, generador fake que por defecto se abstiene.
+python -m nubbix_assist.cli ask "¿Cuántos días corresponden por matrimonio?" --mode lexical --generator fake
+```
+
+`--provider` controla únicamente embeddings; `--generator` controla generación.
+Para usar un índice de embeddings fake elegir `--provider fake` antes del comando.
+No mezclar índices Google y fake. `ask` nunca indexa ni reembebe documentos;
+semantic/hybrid requieren índice existente y embeben la pregunta.
+
+Generador por defecto `gemini-3.8-flash`, estable según documentación oficial
+consultada, con structured output nativo. Configurar en `.env` o entorno:
+
+| Variable | Default |
+| --- | --- |
+| `NUBBIX_GENERATION_MODEL` | `gemini-3.8-flash` |
+| `NUBBIX_GENERATION_TEMPERATURE` | `1.0` |
+| `NUBBIX_GENERATION_MAX_TOKENS` | `4096` |
+| `NUBBIX_GENERATION_TIMEOUT_MS` | `60000` |
+
+`--model` prevalece sobre entorno. `GEMINI_API_KEY` se reutiliza; no usar el modelo
+de embeddings para generar. Un intento por request, sin retries de aplicación.
+
+Ejemplo exacto con el fake por defecto:
+
+```json
+{
+  "user_question": "¿Cuántos días corresponden por matrimonio?",
+  "system_answer": "No encontré información suficiente en la documentación disponible para responder esa consulta.",
+  "chunks_related": []
+}
+```
+
+Es un ejemplo de contrato, no una conclusión sobre suficiencia del corpus: el fake
+siempre se abstiene salvo salida guionada en tests. El informe incluye un ejemplo
+positivo guionado con evidencia sintética HR + Finance.
+
+`--max-context-chunks` (5) y `--max-context-chars` (24000) limitan chunks completos
+y tamaño Unicode del contexto JSON. Omisiones generan advertencia por stderr y
+diagnóstico interno; si no cabe el primero, falla. No se corta texto silenciosamente.
+El prompt `rag-v1` separa instrucciones de documentación no confiable y exige
+responder solo con evidencia. Las citas se reconstruyen desde retrieval, nunca
+desde fuentes/textos libres del LLM. IDs inventados o duplicados son errores.
+
+Stdout contiene solo JSON público en éxito, con exactamente `user_question`,
+`system_answer`, `chunks_related`; errores: status 1 y diagnóstico por stderr.
+Una abstención explícita es distinta de un error de Google, red, cuota o auth.
+Sin hits se abstiene sin generar; tener hits no garantiza suficiencia.
+
+La suite usa unittest, fakes, SDK mockeado y Chroma temporal, sin Google real:
+
+```powershell
+python -m unittest discover -s tests -v
+python -m pip check
+```
+
+Smoke opcional, **solo al ejecutarlo con autorización explícita de cuota/costo**:
+
+```powershell
+# Requiere índice Google existente compatible; nunca lo regenera.
+python -m nubbix_assist.cli smoke-rag-google --allow-api --strategy structure_aware --mode hybrid --top-k 5
+# Agrega pregunta de capacitación con evidencia HR y Finance:
+python -m nubbix_assist.cli smoke-rag-google --allow-api --include-cross-domain --top-k 5
+```
+
+No fue ejecutado en este sprint. Verifica matrimonio y opcionalmente capacitación,
+JSON y citas; no reemplaza evaluación offline. Una cita válida no prueba respaldo
+semántico. Persisten riesgos de alucinaciones, inyección y omisión de condiciones;
+los tests de inyección con fake solo validan límites estructurales. No hay golden
+dataset, métricas de groundedness, juez en línea ni UI. Detalles y alternativas en
+[ADR-004](docs/ADR-004-rag-generation.md).

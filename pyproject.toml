@@ -12,6 +12,7 @@ dependencies = [
     "google-genai==3.6.1",
     "chromadb==1.5.9",
     "python-dotenv==1.2.4",
+    "pydantic==2.14.4",
 ]
 
 [project.scripts]
@@ -19,3 +20,6 @@ nubbix-assist = "nubbix_assist.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+nubbix_assist = ["prompts/*.md"]
