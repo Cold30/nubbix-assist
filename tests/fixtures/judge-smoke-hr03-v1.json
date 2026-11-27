@@ -1,0 +1,46 @@
+{
+  "provenance": {
+    "checkpoint_hash": "2434cff820bbcc1add466930d13b0758060c144e08da41e6340fda5807b0df6c",
+    "raw_hashes": {
+      "grounding": "a6282e1fdf843dcb78514ea14c09b1c3df7943b1dda6770118fdb98cb5f84336",
+      "coverage": "32b1e3e4da3fcc31c805da08b700a01fafbd8b707e5893276e9d4acdccf4a320"
+    },
+    "note": "Provider replies preserved exactly; context fixture contains minimal golden excerpt and synthetic distractors, not full corpus."
+  },
+  "question": {
+    "id": "HR03",
+    "question": "Me caso: ¿cuánto dura mi permiso pago?",
+    "expected_behavior": "answer",
+    "reference_answer": "10 días corridos.",
+    "category": "paraphrase",
+    "evidence": [
+      {
+        "id": "HR03-e1",
+        "source": "data/corpus/hr_policies.md",
+        "quote": "- Matrimonio: 10 días corridos.",
+        "start_char": 384,
+        "end_char": 415
+      }
+    ]
+  },
+  "answer": "Por matrimonio, el permiso pago (licencia especial remunerada) es de 10 días corridos.",
+  "cited_chunk_ids": [
+    "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+  ],
+  "context_excerpt_fixture": [
+    {
+      "chunk_id": "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592",
+      "text": "Synthetic unrelated fixture."
+    },
+    {
+      "chunk_id": "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e",
+      "text": "Synthetic unrelated fixture."
+    },
+    {
+      "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+      "text": "- Matrimonio: 10 días corridos."
+    }
+  ],
+  "grounding_raw": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"Por matrimonio, el permiso pago (licencia especial remunerada) es de 10 días corridos.\",\n      \"statement\": \"El permiso pago por matrimonio es de 10 días corridos.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"quote\": \"- Matrimonio: 10 días corridos.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"status\": \"supports\",\n          \"quote\": \"- Matrimonio: 10 días corridos.\",\n          \"rationale\": \"El texto establece explícitamente que la licencia especial remunerada por matrimonio es de 10 días corridos.\"\n        },\n        {\n          \"chunk_id\": \"chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"Este fragmento trata sobre el pago de haberes y recibos de sueldo, sin relación con licencias por matrimonio.\"\n        },\n        {\n          \"chunk_id\": \"chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"Este fragmento trata sobre equipos de trabajo y hardware, sin relación con licencias por matrimonio.\"\n        }\n      ],\n      \"rationale\": \"El chunk chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7 corrobora directamente que la licencia por matrimonio es de 10 días corridos.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+  "coverage_raw": "{\"units\": [{\"unit_id\": \"u1\", \"reference_quote\": \"10 días corridos.\", \"expected_information\": \"La duraci\\u0033n del permiso pago por matrimonio es de 10 d\\u0033as corridos.\", \"evidence\": [{\"evidence_id\": \"HR03-e1\", \"quote\": \"- Matrimonio: 10 d\\u0033as corridos.\"}], \"status\": \"omitted\", \"answer_quote\": null, \"rationale\": \"The generated answer was not provided in the prompt's context to be evaluated, but assuming a standard evaluation where no answer is provided, the unit is omitted.\"}]}"
+}

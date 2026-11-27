@@ -1,0 +1,14 @@
+{
+  "hybrid/HR08/coverage": {
+    "value": "{\"units\": [{\"unit_id\": \"u1\", \"reference_quote\": \"Solo si el equipo lo aprueba con al menos 5 días de anticipación.\", \"expected_information\": \"Condici\\u0033n de aprobaci\\u0033n por el equipo con al menos 5 d\\u0033as de anticipaci\\u0033n.\", \"evidence\": [{\"evidence_id\": \"HR08-e1\", \"quote\": \"Los feriados puente definidos por el Gobierno se toman como d\\u0033a no laborable \\u0033nicamente si el equipo lo aprueba con al menos 5 d\\u0033as de anticipaci\\u0033n.\"}], \"status\": \"included\", \"answer_quote\": \"\\u0033nicamente si el equipo lo aprueba con al menos 5 d\\u0033as de anticipaci\\u0033n.\", \"rationale\": \"La informaci\\u0033n est\\u0033 expresada correctamente en la respuesta generada.\"}]}",
+    "attempts": 1
+  },
+  "semantic/HR03/grounding": {
+    "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"El permiso pago por matrimonio es de 10 días corridos.\",\n      \"statement\": \"El permiso pago por matrimonio es de 10 días corridos.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"quote\": \"- Matrimonio: 10 days corridos.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"status\": \"supports\",\n          \"quote\": \"- Matrimonio: 10 días corridos.\",\n          \"rationale\": \"El chunk citado confirma exactamente que el permiso por matrimonio es de 10 días corridos.\"\n        }\n      ],\n      \"rationale\": \"La afirmación cuenta con el respaldo completo del documento recuperado y citado correctamente.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+    "attempts": 1
+  },
+  "semantic/IT05/coverage": {
+    "value": "{\"units\": [{\"unit_id\": \"u1\", \"reference_quote\": \"Expira cada 90 dias\", \"expected_information\": \"Plazo de expiracion de la clave de Google Workspace\", \"evidence\": [{\"evidence_id\": \"IT05-e1\", \"quote\": \"Las contraseñas de Google Workspace expiran cada 90 días\"}], \"status\": \"included\", \"answer_quote\": \"expiran cada 90 días\", \"rationale\": \"La unidad esta incluida correctamente en la respuesta generada.\"}, {\"unit_id\": \"u2\", \"reference_quote\": \"debe tener al menos 16 caracteres.\", \"expected_information\": \"Longitud minima de la clave de Google Workspace\", \"evidence\": [{\"evidence_id\": \"IT05-e1\", \"quote\": \"deben poseer un mínimo de 16 caracteres.\"}], \"status\": \"included\", \"answer_quote\": \"deben poseer una longitud mínima de 16 caracteres.\", \"rationale\": \"La unidad esta incluida con una pequena parafrasis pero manteniendo el significado exacto.\"}]}",
+    "attempts": 1
+  }
+}

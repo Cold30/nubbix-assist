@@ -1,0 +1,16 @@
+{
+  "calibration-pilot.json": "858cfeae43ace8b8cff5b5a84e8b01741929500e27d7ee0598a1be8587508ffe",
+  "README.md": "af9d8402f750508f8c05e41d6994e0aff3dcc0e53cb850c632a8ffd8876e65ea",
+  "recovery-archived-stages.json": "37bcfec6d2576a410d96d3dbfa8059261b865fc40e45f4eb8ed804d9c18ee7c2",
+  "recovery-attempts.jsonl": "73616b857ccc673633a2872c5a29894890b7cc34c96fb2ef92dc123f6d718e41",
+  "recovery-controller-tests.py.txt": "cc9386d64c62035e23a7d68da84ca42a082c072ee3e87f49a37c679a99732855",
+  "recovery-controller.py.txt": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100",
+  "recovery-lineage.json": "8851a955ac68636e5a26650937c7dd30eab07c9a589930cc0eff5d2763be9ae4",
+  "retry-archive-7034b1a702ed41c7801c69dede59e6ae.json": "1d5434255eca8866bd04516d10146bedb172890aa0f30b600870d06f22fbf104",
+  "secret-review.json": "c24c7fd0955a2141ac3c66688af895cb47bd0659c33857eec037fa4a7526d906",
+  "sprint5a-results.json": "32e8d5c01a5280da9f27d52faaa2bfef2548175c1788973411471fd64eaad22d",
+  "sprint5b-results.json": "e7ac5607c2e24af67af1daa9bfa74ca3be8e6a95704fd8382e344dc940c7517c",
+  "sprint5b-terminal-judgment.json": "4770b40607f3106257f77f7b13f7e7d09ce1ee428801037f8115c166705b3368",
+  "validation.txt": "3c42d2195969aafc282ef41b7bbab1f1bdf75955c7f6e054c5a929c15583033f",
+  "verification.json": "ae4b96b545bf2d9bfed87dbb9bdee9fe4b46bfa2646dfde35c9ea55e64d1c352"
+}

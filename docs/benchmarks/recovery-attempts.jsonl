@@ -1,0 +1,378 @@
+{"event": "batch", "at": 1795749147.8827455, "max_calls": 10, "rpm_limit": 10.0, "controller_sha256": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100"}
+{"event": "started", "at": 1795749147.9094703, "stage": "hybrid/HR05/generation", "attempt_id": "5fbfa8b79ea648e68ba7690ddc488143"}
+{"event": "transport_start", "at": 1795749149.687143, "not_before": 1795749155.6871414}
+{"event": "finished", "at": 1795749150.933936, "stage": "hybrid/HR05/generation", "attempt_id": "5fbfa8b79ea648e68ba7690ddc488143", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749150.9725745, "stage": "hybrid/HR05/grounding", "attempt_id": "dce5d504150b4952b19a97c8c4029312"}
+{"event": "transport_start", "at": 1795749156.8973763, "not_before": 1795749162.8973713}
+{"event": "finished", "at": 1795749159.3959103, "stage": "hybrid/HR05/grounding", "attempt_id": "dce5d504150b4952b19a97c8c4029312", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749159.4338865, "stage": "hybrid/HR05/coverage", "attempt_id": "1ab2f7062d8a49409d389db4b760f29b"}
+{"event": "transport_start", "at": 1795749165.35971, "not_before": 1795749171.359705}
+{"event": "finished", "at": 1795749166.8471649, "stage": "hybrid/HR05/coverage", "attempt_id": "1ab2f7062d8a49409d389db4b760f29b", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749166.8498335, "stage": "hybrid/HR06/grounding", "attempt_id": "a0feb2b8f2a34b22bc85915e8391b7a6"}
+{"event": "transport_start", "at": 1795749172.811545, "not_before": 1795749178.81154}
+{"event": "finished", "at": 1795749175.4055955, "stage": "hybrid/HR06/grounding", "attempt_id": "a0feb2b8f2a34b22bc85915e8391b7a6", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749175.4072268, "stage": "hybrid/HR06/coverage", "attempt_id": "f87505557073449fa0b7b0edd92fd1b7"}
+{"event": "transport_start", "at": 1795749181.370058, "not_before": 1795749187.370053}
+{"event": "finished", "at": 1795749183.9190297, "stage": "hybrid/HR06/coverage", "attempt_id": "f87505557073449fa0b7b0edd92fd1b7", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749183.9227757, "stage": "hybrid/HR07/grounding", "attempt_id": "a4c05ffd1d8743baaa5265b818c6a1b4"}
+{"event": "transport_start", "at": 1795749189.8842652, "not_before": 1795749195.8842611}
+{"event": "finished", "at": 1795749191.738576, "stage": "hybrid/HR07/grounding", "attempt_id": "a4c05ffd1d8743baaa5265b818c6a1b4", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749191.7439113, "stage": "hybrid/HR08/coverage", "attempt_id": "ba07ba2a80fa4b35adad58f123fc0921"}
+{"event": "transport_start", "at": 1795749197.70416, "not_before": 1795749203.7041564}
+{"event": "finished", "at": 1795749199.1105752, "stage": "hybrid/HR08/coverage", "attempt_id": "ba07ba2a80fa4b35adad58f123fc0921", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749199.112917, "stage": "hybrid/IT01/generation", "attempt_id": "39b4e01663c541a4bb3e880ba3db71fd"}
+{"event": "transport_start", "at": 1795749205.0742733, "not_before": 1795749211.0742686}
+{"event": "finished", "at": 1795749206.272397, "stage": "hybrid/IT01/generation", "attempt_id": "39b4e01663c541a4bb3e880ba3db71fd", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749206.3163302, "stage": "hybrid/IT01/grounding", "attempt_id": "e15b158e55254a43b4981b8a74e4a816"}
+{"event": "transport_start", "at": 1795749212.2353063, "not_before": 1795749218.235301}
+{"event": "finished", "at": 1795749214.6868932, "stage": "hybrid/IT01/grounding", "attempt_id": "e15b158e55254a43b4981b8a74e4a816", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749214.7239404, "stage": "hybrid/IT01/coverage", "attempt_id": "d72905435f7f4a7e84bd1fdc2012f2a9"}
+{"event": "transport_start", "at": 1795749220.6518712, "not_before": 1795749226.651868}
+{"event": "finished", "at": 1795749222.0939891, "stage": "hybrid/IT01/coverage", "attempt_id": "d72905435f7f4a7e84bd1fdc2012f2a9", "outcome": "raw_saved"}
+{"event": "batch", "at": 1795749265.165215, "max_calls": 30, "rpm_limit": 10.0, "controller_sha256": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100"}
+{"event": "started", "at": 1795749265.201771, "stage": "hybrid/IT02/generation", "attempt_id": "3d798e57a7824974a47b0cec7a982abd"}
+{"event": "transport_start", "at": 1795749267.0723584, "not_before": 1795749273.0723572}
+{"event": "finished", "at": 1795749268.8670452, "stage": "hybrid/IT02/generation", "attempt_id": "3d798e57a7824974a47b0cec7a982abd", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749268.9074197, "stage": "hybrid/IT02/grounding", "attempt_id": "3282ae767873429b89084e84bc6f3a1f"}
+{"event": "transport_start", "at": 1795749274.8306901, "not_before": 1795749280.830685}
+{"event": "finished", "at": 1795749277.9764938, "stage": "hybrid/IT02/grounding", "attempt_id": "3282ae767873429b89084e84bc6f3a1f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749278.015996, "stage": "hybrid/IT02/coverage", "attempt_id": "23a96f055e904938a465ff10f7d2fd50"}
+{"event": "transport_start", "at": 1795749283.9411058, "not_before": 1795749289.941101}
+{"event": "finished", "at": 1795749285.618818, "stage": "hybrid/IT02/coverage", "attempt_id": "23a96f055e904938a465ff10f7d2fd50", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749285.6224806, "stage": "hybrid/IT03/generation", "attempt_id": "e74dd95ee60e4fbd8cccadd000634e14"}
+{"event": "transport_start", "at": 1795749291.5792742, "not_before": 1795749297.57927}
+{"event": "finished", "at": 1795749292.7049325, "stage": "hybrid/IT03/generation", "attempt_id": "e74dd95ee60e4fbd8cccadd000634e14", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749292.7437975, "stage": "hybrid/IT03/grounding", "attempt_id": "cc5a3cc247104556b6c565e8863b386f"}
+{"event": "transport_start", "at": 1795749298.6690154, "not_before": 1795749304.6690109}
+{"event": "finished", "at": 1795749302.1563065, "stage": "hybrid/IT03/grounding", "attempt_id": "cc5a3cc247104556b6c565e8863b386f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749302.194995, "stage": "hybrid/IT03/coverage", "attempt_id": "989145e6d04a41c8aef30986ebb0c58e"}
+{"event": "transport_start", "at": 1795749308.1205428, "not_before": 1795749314.1205373}
+{"event": "finished", "at": 1795749310.049021, "stage": "hybrid/IT03/coverage", "attempt_id": "989145e6d04a41c8aef30986ebb0c58e", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749310.0522983, "stage": "hybrid/IT04/coverage", "attempt_id": "4df23f7dee9b4eaaa6a1e138889d1d02"}
+{"event": "transport_start", "at": 1795749316.013384, "not_before": 1795749322.0133798}
+{"event": "finished", "at": 1795749317.7035692, "stage": "hybrid/IT04/coverage", "attempt_id": "4df23f7dee9b4eaaa6a1e138889d1d02", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749317.7065563, "stage": "hybrid/IT05/generation", "attempt_id": "6be5ea15081248c89b7ed3ab9b62c57a"}
+{"event": "transport_start", "at": 1795749323.6684234, "not_before": 1795749329.6684206}
+{"event": "finished", "at": 1795749325.847576, "stage": "hybrid/IT05/generation", "attempt_id": "6be5ea15081248c89b7ed3ab9b62c57a", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749325.8881004, "stage": "hybrid/IT05/grounding", "attempt_id": "76967a96af9f4ec9b1f68e3906e59dc0"}
+{"event": "transport_start", "at": 1795749331.8112957, "not_before": 1795749337.8112917}
+{"event": "finished", "at": 1795749334.6911607, "stage": "hybrid/IT05/grounding", "attempt_id": "76967a96af9f4ec9b1f68e3906e59dc0", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749334.7421885, "stage": "hybrid/IT05/coverage", "attempt_id": "9d2b5307fbe648e6aa282494e5a4cc96"}
+{"event": "transport_start", "at": 1795749340.640066, "not_before": 1795749346.6400628}
+{"event": "finished", "at": 1795749342.9947438, "stage": "hybrid/IT05/coverage", "attempt_id": "9d2b5307fbe648e6aa282494e5a4cc96", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749342.9992788, "stage": "hybrid/IT06/grounding", "attempt_id": "63476bcbd5554e659b0a04c387199ef5"}
+{"event": "transport_start", "at": 1795749348.9587991, "not_before": 1795749354.958796}
+{"event": "finished", "at": 1795749352.1150784, "stage": "hybrid/IT06/grounding", "attempt_id": "63476bcbd5554e659b0a04c387199ef5", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749352.1172845, "stage": "hybrid/IT06/coverage", "attempt_id": "e00b88be83b44287abd8b0743fc7744c"}
+{"event": "transport_start", "at": 1795749358.0685852, "not_before": 1795749364.0685823}
+{"event": "finished", "at": 1795749359.4118574, "stage": "hybrid/IT06/coverage", "attempt_id": "e00b88be83b44287abd8b0743fc7744c", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749359.4163342, "stage": "hybrid/IT07/generation", "attempt_id": "08be809d3d4748ab9e0efd28a7e71284"}
+{"event": "transport_start", "at": 1795749365.3764389, "not_before": 1795749371.3764362}
+{"event": "finished", "at": 1795749366.5518134, "stage": "hybrid/IT07/generation", "attempt_id": "08be809d3d4748ab9e0efd28a7e71284", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749366.5914993, "stage": "hybrid/IT07/grounding", "attempt_id": "4bc47d818cc2490aa270047a51ca77aa"}
+{"event": "transport_start", "at": 1795749372.5159683, "not_before": 1795749378.515963}
+{"event": "finished", "at": 1795749374.2709777, "stage": "hybrid/IT07/grounding", "attempt_id": "4bc47d818cc2490aa270047a51ca77aa", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749374.3105695, "stage": "hybrid/IT07/coverage", "attempt_id": "5cbbc8c8916646789211f79c7f867967"}
+{"event": "transport_start", "at": 1795749380.2353225, "not_before": 1795749386.2353196}
+{"event": "finished", "at": 1795749381.6005192, "stage": "hybrid/IT07/coverage", "attempt_id": "5cbbc8c8916646789211f79c7f867967", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749381.602016, "stage": "hybrid/IT08/generation", "attempt_id": "1025e5c7ac8049bc97fddb89bbbcbe8c"}
+{"event": "transport_start", "at": 1795749387.5632892, "not_before": 1795749393.5632865}
+{"event": "finished", "at": 1795749389.3955827, "stage": "hybrid/IT08/generation", "attempt_id": "1025e5c7ac8049bc97fddb89bbbcbe8c", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749389.434075, "stage": "hybrid/IT08/grounding", "attempt_id": "7bff9f3ff1994e22a1d1dfd1210c5b95"}
+{"event": "transport_start", "at": 1795749395.3600795, "not_before": 1795749401.3600771}
+{"event": "finished", "at": 1795749398.5599682, "stage": "hybrid/IT08/grounding", "attempt_id": "7bff9f3ff1994e22a1d1dfd1210c5b95", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749398.6003335, "stage": "hybrid/IT08/coverage", "attempt_id": "1c0da4aaabe84eb090c66f3ab555eb9f"}
+{"event": "transport_start", "at": 1795749404.5232375, "not_before": 1795749410.5232346}
+{"event": "finished", "at": 1795749406.3333921, "stage": "hybrid/IT08/coverage", "attempt_id": "1c0da4aaabe84eb090c66f3ab555eb9f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749406.3358974, "stage": "hybrid/FI01/grounding", "attempt_id": "0831eeb49fdb488e9804626deeecf509"}
+{"event": "transport_start", "at": 1795749412.297052, "not_before": 1795749418.2970488}
+{"event": "finished", "at": 1795749413.9393437, "stage": "hybrid/FI01/grounding", "attempt_id": "0831eeb49fdb488e9804626deeecf509", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749413.9481528, "stage": "hybrid/FI04/grounding", "attempt_id": "8e531c284d044c3da52b46b446baed23"}
+{"event": "transport_start", "at": 1795749419.9025009, "not_before": 1795749425.902498}
+{"event": "finished", "at": 1795749422.668499, "stage": "hybrid/FI04/grounding", "attempt_id": "8e531c284d044c3da52b46b446baed23", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749422.677377, "stage": "hybrid/FI06/coverage", "attempt_id": "f31bf7de3f8348a58af96f5121052d74"}
+{"event": "transport_start", "at": 1795749428.6320457, "not_before": 1795749434.6320398}
+{"event": "finished", "at": 1795749430.9035065, "stage": "hybrid/FI06/coverage", "attempt_id": "f31bf7de3f8348a58af96f5121052d74", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749430.906545, "stage": "hybrid/FI07/generation", "attempt_id": "7142ed17965c46b1be5b9f0975e7bb93"}
+{"event": "transport_start", "at": 1795749436.8668337, "not_before": 1795749442.866831}
+{"event": "finished", "at": 1795749438.1226046, "stage": "hybrid/FI07/generation", "attempt_id": "7142ed17965c46b1be5b9f0975e7bb93", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749438.164385, "stage": "hybrid/FI07/grounding", "attempt_id": "783f06cbec044c5195f2fb450df0f429"}
+{"event": "transport_start", "at": 1795749444.0858605, "not_before": 1795749450.0858579}
+{"event": "finished", "at": 1795749445.664642, "stage": "hybrid/FI07/grounding", "attempt_id": "783f06cbec044c5195f2fb450df0f429", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749445.7044256, "stage": "hybrid/FI07/coverage", "attempt_id": "2327f16d02b941fcbec309ce88e66212"}
+{"event": "transport_start", "at": 1795749451.6290786, "not_before": 1795749457.6290755}
+{"event": "finished", "at": 1795749453.5701122, "stage": "hybrid/FI07/coverage", "attempt_id": "2327f16d02b941fcbec309ce88e66212", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749453.5748653, "stage": "hybrid/MX01/generation", "attempt_id": "dfc771d23eb9401989c0f65937c63026"}
+{"event": "transport_start", "at": 1795749459.532892, "not_before": 1795749465.5328884}
+{"event": "finished", "at": 1795749461.3342524, "stage": "hybrid/MX01/generation", "attempt_id": "dfc771d23eb9401989c0f65937c63026", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749461.3846521, "stage": "hybrid/MX01/grounding", "attempt_id": "da9f4ad678c24d7a997417b4575a8662"}
+{"event": "transport_start", "at": 1795749467.2904644, "not_before": 1795749473.2904618}
+{"event": "finished", "at": 1795749470.9124959, "stage": "hybrid/MX01/grounding", "attempt_id": "da9f4ad678c24d7a997417b4575a8662", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749470.9506922, "stage": "hybrid/MX01/coverage", "attempt_id": "e7d58b3b778c4fd2a6a4e8630dcfd261"}
+{"event": "transport_start", "at": 1795749476.8764071, "not_before": 1795749482.8764017}
+{"event": "finished", "at": 1795749478.6169822, "stage": "hybrid/MX01/coverage", "attempt_id": "e7d58b3b778c4fd2a6a4e8630dcfd261", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749478.6185496, "stage": "hybrid/MX02/generation", "attempt_id": "7316355ef6ca4140ab20b0242d0210d8"}
+{"event": "transport_start", "at": 1795749484.5806563, "not_before": 1795749490.5806518}
+{"event": "finished", "at": 1795749486.5575254, "stage": "hybrid/MX02/generation", "attempt_id": "7316355ef6ca4140ab20b0242d0210d8", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749486.6061888, "stage": "hybrid/MX02/grounding", "attempt_id": "94f8fd8597a24bfeaa70acfc4eb824e8"}
+{"event": "transport_start", "at": 1795749492.5198421, "not_before": 1795749498.5198374}
+{"event": "finished", "at": 1795749495.8509436, "stage": "hybrid/MX02/grounding", "attempt_id": "94f8fd8597a24bfeaa70acfc4eb824e8", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749495.903274, "stage": "hybrid/MX02/coverage", "attempt_id": "4cb25309b2094b75937555e1012f2501"}
+{"event": "transport_start", "at": 1795749501.8135083, "not_before": 1795749507.813504}
+{"event": "finished", "at": 1795749506.132116, "stage": "hybrid/MX02/coverage", "attempt_id": "4cb25309b2094b75937555e1012f2501", "outcome": "raw_saved"}
+{"event": "batch", "at": 1795749658.8312056, "max_calls": 60, "rpm_limit": 10.0, "controller_sha256": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100"}
+{"event": "started", "at": 1795749658.914631, "stage": "hybrid/MX03/grounding", "attempt_id": "1349ec08c1ac4333b4a4a7550e87bf23"}
+{"event": "transport_start", "at": 1795749660.638938, "not_before": 1795749666.6389365}
+{"event": "finished", "at": 1795749663.7379735, "stage": "hybrid/MX03/grounding", "attempt_id": "1349ec08c1ac4333b4a4a7550e87bf23", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749663.742426, "stage": "hybrid/OO02/generation", "attempt_id": "8a12c83a0a1542219ce54ec7adc47eaf"}
+{"event": "transport_start", "at": 1795749669.6949792, "not_before": 1795749675.6949735}
+{"event": "finished", "at": 1795749670.742773, "stage": "hybrid/OO02/generation", "attempt_id": "8a12c83a0a1542219ce54ec7adc47eaf", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749670.746194, "stage": "hybrid/OO03/generation", "attempt_id": "26d263b249234d65aecb5a49034721d1"}
+{"event": "transport_start", "at": 1795749676.7032702, "not_before": 1795749682.703265}
+{"event": "finished", "at": 1795749678.505176, "stage": "hybrid/OO03/generation", "attempt_id": "26d263b249234d65aecb5a49034721d1", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749678.506632, "stage": "semantic/HR01/generation", "attempt_id": "dd501febd1b84556bd45ba9cc78046f6"}
+{"event": "transport_start", "at": 1795749684.468594, "not_before": 1795749690.4685912}
+{"event": "finished", "at": 1795749686.39225, "stage": "semantic/HR01/generation", "attempt_id": "dd501febd1b84556bd45ba9cc78046f6", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749686.4328122, "stage": "semantic/HR01/grounding", "attempt_id": "a8ce734307ad47d492a67d1ef6368142"}
+{"event": "transport_start", "at": 1795749692.355203, "not_before": 1795749698.3552}
+{"event": "finished", "at": 1795749695.704947, "stage": "semantic/HR01/grounding", "attempt_id": "a8ce734307ad47d492a67d1ef6368142", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749695.7465749, "stage": "semantic/HR01/coverage", "attempt_id": "ef1e1219552445308232209fe8c471ee"}
+{"event": "transport_start", "at": 1795749701.6673172, "not_before": 1795749707.6673143}
+{"event": "finished", "at": 1795749703.9219859, "stage": "semantic/HR01/coverage", "attempt_id": "ef1e1219552445308232209fe8c471ee", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749703.9238565, "stage": "semantic/HR02/generation", "attempt_id": "f7c588fc5cd840979f592eeea4d287e6"}
+{"event": "transport_start", "at": 1795749709.884266, "not_before": 1795749715.8842633}
+{"event": "finished", "at": 1795749712.1842134, "stage": "semantic/HR02/generation", "attempt_id": "f7c588fc5cd840979f592eeea4d287e6", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749712.2266285, "stage": "semantic/HR02/grounding", "attempt_id": "fcbdeaaeaf114c0cb2b37d7d06943560"}
+{"event": "transport_start", "at": 1795749718.1454167, "not_before": 1795749724.1454139}
+{"event": "finished", "at": 1795749720.177794, "stage": "semantic/HR02/grounding", "attempt_id": "fcbdeaaeaf114c0cb2b37d7d06943560", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749720.2207806, "stage": "semantic/HR02/coverage", "attempt_id": "5d2a017d536d4cafad1e9bd6146e53b3"}
+{"event": "transport_start", "at": 1795749726.14025, "not_before": 1795749732.140245}
+{"event": "finished", "at": 1795749728.3479497, "stage": "semantic/HR02/coverage", "attempt_id": "5d2a017d536d4cafad1e9bd6146e53b3", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749728.3513227, "stage": "semantic/HR03/generation", "attempt_id": "203af56c12d74152a8472609e0e89d87"}
+{"event": "transport_start", "at": 1795749734.309768, "not_before": 1795749740.309765}
+{"event": "finished", "at": 1795749736.0395188, "stage": "semantic/HR03/generation", "attempt_id": "203af56c12d74152a8472609e0e89d87", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749736.080533, "stage": "semantic/HR03/grounding", "attempt_id": "5ee00e9fc75e4855a40c0066c9657a36"}
+{"event": "transport_start", "at": 1795749742.001085, "not_before": 1795749748.001082}
+{"event": "finished", "at": 1795749744.2339911, "stage": "semantic/HR03/grounding", "attempt_id": "5ee00e9fc75e4855a40c0066c9657a36", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749744.2751071, "stage": "semantic/HR03/coverage", "attempt_id": "e8eed773de394f9db14f2284d976d07b"}
+{"event": "transport_start", "at": 1795749750.1971614, "not_before": 1795749756.1971583}
+{"event": "finished", "at": 1795749751.4057052, "stage": "semantic/HR03/coverage", "attempt_id": "e8eed773de394f9db14f2284d976d07b", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749751.4089468, "stage": "semantic/HR04/generation", "attempt_id": "eb835acbcf5d44368351343a84b90d73"}
+{"event": "transport_start", "at": 1795749757.3692544, "not_before": 1795749763.3692513}
+{"event": "finished", "at": 1795749758.4639797, "stage": "semantic/HR04/generation", "attempt_id": "eb835acbcf5d44368351343a84b90d73", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749758.5063622, "stage": "semantic/HR04/grounding", "attempt_id": "937861e2fee04b53ab22facc4ead953f"}
+{"event": "transport_start", "at": 1795749764.4274623, "not_before": 1795749770.4274595}
+{"event": "finished", "at": 1795749766.2227776, "stage": "semantic/HR04/grounding", "attempt_id": "937861e2fee04b53ab22facc4ead953f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749766.2647147, "stage": "semantic/HR04/coverage", "attempt_id": "f826412948d941959027e3f4b0acb177"}
+{"event": "transport_start", "at": 1795749772.185757, "not_before": 1795749778.185754}
+{"event": "finished", "at": 1795749774.3283515, "stage": "semantic/HR04/coverage", "attempt_id": "f826412948d941959027e3f4b0acb177", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749774.3317757, "stage": "semantic/HR05/generation", "attempt_id": "f586092d8763482682499b8404291987"}
+{"event": "transport_start", "at": 1795749780.2912369, "not_before": 1795749786.2912338}
+{"event": "finished", "at": 1795749781.6127694, "stage": "semantic/HR05/generation", "attempt_id": "f586092d8763482682499b8404291987", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749781.6526172, "stage": "semantic/HR05/grounding", "attempt_id": "f2f64e0a31d34673ac36d3dd3c80d930"}
+{"event": "transport_start", "at": 1795749787.5756783, "not_before": 1795749793.5756755}
+{"event": "finished", "at": 1795749789.4215744, "stage": "semantic/HR05/grounding", "attempt_id": "f2f64e0a31d34673ac36d3dd3c80d930", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749789.4631429, "stage": "semantic/HR05/coverage", "attempt_id": "95ac3c52ec0f4f109a81c13263eab864"}
+{"event": "transport_start", "at": 1795749795.3857608, "not_before": 1795749801.3857577}
+{"event": "finished", "at": 1795749796.5079434, "stage": "semantic/HR05/coverage", "attempt_id": "95ac3c52ec0f4f109a81c13263eab864", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749796.5115347, "stage": "semantic/HR06/generation", "attempt_id": "53ee0ac076f44049b64138f720ddc71e"}
+{"event": "transport_start", "at": 1795749802.4711242, "not_before": 1795749808.4711208}
+{"event": "finished", "at": 1795749804.4214926, "stage": "semantic/HR06/generation", "attempt_id": "53ee0ac076f44049b64138f720ddc71e", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749804.4634, "stage": "semantic/HR06/grounding", "attempt_id": "9b6478da62f945d3a98704d7f20583ff"}
+{"event": "transport_start", "at": 1795749810.3830552, "not_before": 1795749816.3830523}
+{"event": "finished", "at": 1795749813.7283595, "stage": "semantic/HR06/grounding", "attempt_id": "9b6478da62f945d3a98704d7f20583ff", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749813.7689798, "stage": "semantic/HR06/coverage", "attempt_id": "c3d6d373120f4a5bbce5770771fdf460"}
+{"event": "transport_start", "at": 1795749819.6913762, "not_before": 1795749825.6913733}
+{"event": "finished", "at": 1795749821.8970912, "stage": "semantic/HR06/coverage", "attempt_id": "c3d6d373120f4a5bbce5770771fdf460", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749821.9004622, "stage": "semantic/HR07/generation", "attempt_id": "2485a2c04fee4e4c970bf62049b9b868"}
+{"event": "transport_start", "at": 1795749827.8573778, "not_before": 1795749833.857375}
+{"event": "finished", "at": 1795749829.641043, "stage": "semantic/HR07/generation", "attempt_id": "2485a2c04fee4e4c970bf62049b9b868", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749829.6832926, "stage": "semantic/HR07/grounding", "attempt_id": "2ee77328efd6469f82101e01545b92ba"}
+{"event": "transport_start", "at": 1795749835.6046703, "not_before": 1795749841.6046674}
+{"event": "finished", "at": 1795749837.8850706, "stage": "semantic/HR07/grounding", "attempt_id": "2ee77328efd6469f82101e01545b92ba", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749837.9279625, "stage": "semantic/HR07/coverage", "attempt_id": "01d51dd11d5f42f3964b70c1b9e2c356"}
+{"event": "transport_start", "at": 1795749843.8473902, "not_before": 1795749849.847387}
+{"event": "finished", "at": 1795749845.8286114, "stage": "semantic/HR07/coverage", "attempt_id": "01d51dd11d5f42f3964b70c1b9e2c356", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749845.8316092, "stage": "semantic/HR08/generation", "attempt_id": "a392dd92410f40dbbe325c2ce4b5baab"}
+{"event": "transport_start", "at": 1795749851.7907505, "not_before": 1795749857.7907455}
+{"event": "finished", "at": 1795749852.9483936, "stage": "semantic/HR08/generation", "attempt_id": "a392dd92410f40dbbe325c2ce4b5baab", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749852.9913235, "stage": "semantic/HR08/grounding", "attempt_id": "aa976e0f1dce400790d0bf5583b84d39"}
+{"event": "transport_start", "at": 1795749858.9115365, "not_before": 1795749864.9115338}
+{"event": "finished", "at": 1795749861.4207196, "stage": "semantic/HR08/grounding", "attempt_id": "aa976e0f1dce400790d0bf5583b84d39", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749861.4628189, "stage": "semantic/HR08/coverage", "attempt_id": "cde91da5cf2a4164b6365fd77cf74d62"}
+{"event": "transport_start", "at": 1795749867.3764324, "not_before": 1795749873.3764293}
+{"event": "finished", "at": 1795749868.4677546, "stage": "semantic/HR08/coverage", "attempt_id": "cde91da5cf2a4164b6365fd77cf74d62", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749868.4713674, "stage": "semantic/IT01/generation", "attempt_id": "cc1cef2d132f40f597aea948e0b004c0"}
+{"event": "transport_start", "at": 1795749874.4307964, "not_before": 1795749880.4307935}
+{"event": "finished", "at": 1795749875.648938, "stage": "semantic/IT01/generation", "attempt_id": "cc1cef2d132f40f597aea948e0b004c0", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749875.6913183, "stage": "semantic/IT01/grounding", "attempt_id": "6be1099462ea43288a78de97b6a74589"}
+{"event": "transport_start", "at": 1795749881.6105351, "not_before": 1795749887.610532}
+{"event": "finished", "at": 1795749883.7878773, "stage": "semantic/IT01/grounding", "attempt_id": "6be1099462ea43288a78de97b6a74589", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749883.8294117, "stage": "semantic/IT01/coverage", "attempt_id": "c1ec73f3563e4d659a77459013b9d3e8"}
+{"event": "transport_start", "at": 1795749889.7495718, "not_before": 1795749895.749569}
+{"event": "finished", "at": 1795749891.7388735, "stage": "semantic/IT01/coverage", "attempt_id": "c1ec73f3563e4d659a77459013b9d3e8", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749891.7424774, "stage": "semantic/IT02/generation", "attempt_id": "2774c8fec0ae4814a01123faf1de744a"}
+{"event": "transport_start", "at": 1795749897.7016008, "not_before": 1795749903.701598}
+{"event": "finished", "at": 1795749899.4080489, "stage": "semantic/IT02/generation", "attempt_id": "2774c8fec0ae4814a01123faf1de744a", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749899.4503846, "stage": "semantic/IT02/grounding", "attempt_id": "832d3643518d482b989ab2114e39116d"}
+{"event": "transport_start", "at": 1795749905.3698566, "not_before": 1795749911.3698537}
+{"event": "finished", "at": 1795749908.0594373, "stage": "semantic/IT02/grounding", "attempt_id": "832d3643518d482b989ab2114e39116d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749908.1019971, "stage": "semantic/IT02/coverage", "attempt_id": "eaedbe576dd1497ea9c4bc7e3e4e019f"}
+{"event": "transport_start", "at": 1795749914.0220723, "not_before": 1795749920.0220695}
+{"event": "finished", "at": 1795749916.1210337, "stage": "semantic/IT02/coverage", "attempt_id": "eaedbe576dd1497ea9c4bc7e3e4e019f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749916.1245663, "stage": "semantic/IT03/generation", "attempt_id": "da82735bb2e5462eba387b9660f156e7"}
+{"event": "transport_start", "at": 1795749922.0823655, "not_before": 1795749928.0823607}
+{"event": "finished", "at": 1795749923.8657246, "stage": "semantic/IT03/generation", "attempt_id": "da82735bb2e5462eba387b9660f156e7", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749923.9082053, "stage": "semantic/IT03/grounding", "attempt_id": "547bdafe32514f209c1f523092b23049"}
+{"event": "transport_start", "at": 1795749929.8275216, "not_before": 1795749935.8275187}
+{"event": "finished", "at": 1795749933.1064758, "stage": "semantic/IT03/grounding", "attempt_id": "547bdafe32514f209c1f523092b23049", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749933.149382, "stage": "semantic/IT03/coverage", "attempt_id": "c36c116377cf4f09a247eca1528df7d2"}
+{"event": "transport_start", "at": 1795749939.067807, "not_before": 1795749945.0678039}
+{"event": "finished", "at": 1795749941.1182554, "stage": "semantic/IT03/coverage", "attempt_id": "c36c116377cf4f09a247eca1528df7d2", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749941.1218135, "stage": "semantic/IT04/generation", "attempt_id": "e91abe8a929a469a8a3533d991dfa0cf"}
+{"event": "transport_start", "at": 1795749947.080019, "not_before": 1795749953.080016}
+{"event": "finished", "at": 1795749948.2865496, "stage": "semantic/IT04/generation", "attempt_id": "e91abe8a929a469a8a3533d991dfa0cf", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749948.3294027, "stage": "semantic/IT04/grounding", "attempt_id": "1c7e858a393e4f51ad70e91eecb5383c"}
+{"event": "transport_start", "at": 1795749954.2491639, "not_before": 1795749960.2491608}
+{"event": "finished", "at": 1795749956.6223466, "stage": "semantic/IT04/grounding", "attempt_id": "1c7e858a393e4f51ad70e91eecb5383c", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749956.6636386, "stage": "semantic/IT04/coverage", "attempt_id": "2c16a66227a14fcba6fdd63022f1ab4d"}
+{"event": "transport_start", "at": 1795749962.5824366, "not_before": 1795749968.5824332}
+{"event": "finished", "at": 1795749964.002145, "stage": "semantic/IT04/coverage", "attempt_id": "2c16a66227a14fcba6fdd63022f1ab4d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749964.0059683, "stage": "semantic/IT05/generation", "attempt_id": "a49b8f2a84084201a652ecac9137568e"}
+{"event": "transport_start", "at": 1795749969.964367, "not_before": 1795749975.9643643}
+{"event": "finished", "at": 1795749971.1705487, "stage": "semantic/IT05/generation", "attempt_id": "a49b8f2a84084201a652ecac9137568e", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749971.2175195, "stage": "semantic/IT05/grounding", "attempt_id": "0dd1035fb5f346739e949223a9cb6e2d"}
+{"event": "transport_start", "at": 1795749977.1321828, "not_before": 1795749983.1321797}
+{"event": "finished", "at": 1795749979.2439332, "stage": "semantic/IT05/grounding", "attempt_id": "0dd1035fb5f346739e949223a9cb6e2d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749979.2844431, "stage": "semantic/IT05/coverage", "attempt_id": "d9b15594484f4b8184322a2a7a0a77be"}
+{"event": "transport_start", "at": 1795749985.2054422, "not_before": 1795749991.205439}
+{"event": "finished", "at": 1795749986.3813334, "stage": "semantic/IT05/coverage", "attempt_id": "d9b15594484f4b8184322a2a7a0a77be", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749986.3843992, "stage": "semantic/IT06/generation", "attempt_id": "26008cf672334182842f7ef97853b980"}
+{"event": "transport_start", "at": 1795749992.3428752, "not_before": 1795749998.3428724}
+{"event": "finished", "at": 1795749994.1436794, "stage": "semantic/IT06/generation", "attempt_id": "26008cf672334182842f7ef97853b980", "outcome": "raw_saved"}
+{"event": "started", "at": 1795749994.186294, "stage": "semantic/IT06/grounding", "attempt_id": "af4a669323b345daa6630c3e749aae94"}
+{"event": "transport_start", "at": 1795750000.104971, "not_before": 1795750006.1049678}
+{"event": "finished", "at": 1795750001.739041, "stage": "semantic/IT06/grounding", "attempt_id": "af4a669323b345daa6630c3e749aae94", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750001.7800593, "stage": "semantic/IT06/coverage", "attempt_id": "fa72448e401446a6a668fcb962d30610"}
+{"event": "transport_start", "at": 1795750007.7003436, "not_before": 1795750013.7003407}
+{"event": "finished", "at": 1795750009.7692337, "stage": "semantic/IT06/coverage", "attempt_id": "fa72448e401446a6a668fcb962d30610", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750009.7737708, "stage": "semantic/IT07/generation", "attempt_id": "a4bb1f79faa94edbb538551116cfa497"}
+{"event": "transport_start", "at": 1795750015.7310958, "not_before": 1795750021.7310913}
+{"event": "finished", "at": 1795750017.4792953, "stage": "semantic/IT07/generation", "attempt_id": "a4bb1f79faa94edbb538551116cfa497", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750017.5206926, "stage": "semantic/IT07/grounding", "attempt_id": "4e7e445c9ff34faa9110c5bc325c12aa"}
+{"event": "transport_start", "at": 1795750023.441254, "not_before": 1795750029.441251}
+{"event": "finished", "at": 1795750025.2297518, "stage": "semantic/IT07/grounding", "attempt_id": "4e7e445c9ff34faa9110c5bc325c12aa", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750025.2949686, "stage": "semantic/IT07/coverage", "attempt_id": "556b6e8039ca4615934906ea81840ca9"}
+{"event": "transport_start", "at": 1795750031.1877086, "not_before": 1795750037.1877053}
+{"event": "finished", "at": 1795750032.3184533, "stage": "semantic/IT07/coverage", "attempt_id": "556b6e8039ca4615934906ea81840ca9", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750032.3215692, "stage": "semantic/IT08/generation", "attempt_id": "f8298c20710a417ba52096f307b8fd4d"}
+{"event": "transport_start", "at": 1795750038.2803514, "not_before": 1795750044.2803488}
+{"event": "finished", "at": 1795750039.348847, "stage": "semantic/IT08/generation", "attempt_id": "f8298c20710a417ba52096f307b8fd4d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750039.392312, "stage": "semantic/IT08/grounding", "attempt_id": "5ebc9d3553704af189ca82b9735cc63a"}
+{"event": "transport_start", "at": 1795750045.310423, "not_before": 1795750051.3104177}
+{"event": "finished", "at": 1795750048.4628396, "stage": "semantic/IT08/grounding", "attempt_id": "5ebc9d3553704af189ca82b9735cc63a", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750048.5048869, "stage": "semantic/IT08/coverage", "attempt_id": "4b14a1b6cf704c4681bbe02a9e44c140"}
+{"event": "transport_start", "at": 1795750054.4241767, "not_before": 1795750060.4241738}
+{"event": "finished", "at": 1795750056.0210536, "stage": "semantic/IT08/coverage", "attempt_id": "4b14a1b6cf704c4681bbe02a9e44c140", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750056.0245883, "stage": "semantic/FI01/generation", "attempt_id": "69ba66cf70d649e8959572cf124dc1de"}
+{"event": "transport_start", "at": 1795750061.9830737, "not_before": 1795750067.9830713}
+{"event": "finished", "at": 1795750063.9371254, "stage": "semantic/FI01/generation", "attempt_id": "69ba66cf70d649e8959572cf124dc1de", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750063.9815152, "stage": "semantic/FI01/grounding", "attempt_id": "d2738660e91b4790862b68adb76cdc8a"}
+{"event": "transport_start", "at": 1795750069.8993378, "not_before": 1795750075.8993325}
+{"event": "finished", "at": 1795750071.7062056, "stage": "semantic/FI01/grounding", "attempt_id": "d2738660e91b4790862b68adb76cdc8a", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750071.7487912, "stage": "semantic/FI01/coverage", "attempt_id": "e5153267521e4b868fb2a0d6ea1fc639"}
+{"event": "transport_start", "at": 1795750077.667243, "not_before": 1795750083.6672397}
+{"event": "finished", "at": 1795750079.2624197, "stage": "semantic/FI01/coverage", "attempt_id": "e5153267521e4b868fb2a0d6ea1fc639", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750079.265286, "stage": "semantic/FI02/generation", "attempt_id": "6198f97e9b844d75aa4e530b5f920e09"}
+{"event": "transport_start", "at": 1795750085.2249558, "not_before": 1795750091.2249532}
+{"event": "finished", "at": 1795750086.375768, "stage": "semantic/FI02/generation", "attempt_id": "6198f97e9b844d75aa4e530b5f920e09", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750086.419091, "stage": "semantic/FI02/grounding", "attempt_id": "b792a93b5dc548978ae81c734e264dac"}
+{"event": "transport_start", "at": 1795750092.3379703, "not_before": 1795750098.3379674}
+{"event": "finished", "at": 1795750094.7770863, "stage": "semantic/FI02/grounding", "attempt_id": "b792a93b5dc548978ae81c734e264dac", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750094.8198416, "stage": "semantic/FI02/coverage", "attempt_id": "02cc3d27a3dd433a9d367d57c88ebf31"}
+{"event": "transport_start", "at": 1795750100.73939, "not_before": 1795750106.739387}
+{"event": "finished", "at": 1795750102.6765335, "stage": "semantic/FI02/coverage", "attempt_id": "02cc3d27a3dd433a9d367d57c88ebf31", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750102.6782932, "stage": "semantic/FI03/generation", "attempt_id": "b7060e8e796349889418c36f37b317a5"}
+{"event": "transport_start", "at": 1795750108.6371639, "not_before": 1795750114.6371584}
+{"event": "finished", "at": 1795750109.6955626, "stage": "semantic/FI03/generation", "attempt_id": "b7060e8e796349889418c36f37b317a5", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750109.738018, "stage": "semantic/FI03/grounding", "attempt_id": "751ff924792943baa21130ef4e165156"}
+{"event": "transport_start", "at": 1795750115.6555538, "not_before": 1795750121.655551}
+{"event": "finished", "at": 1795750118.0187213, "stage": "semantic/FI03/grounding", "attempt_id": "751ff924792943baa21130ef4e165156", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750118.0593762, "stage": "semantic/FI03/coverage", "attempt_id": "fc52aec9cda048efbd4c59ed3e5edd5f"}
+{"event": "transport_start", "at": 1795750123.9790595, "not_before": 1795750129.9790564}
+{"event": "finished", "at": 1795750125.8260176, "stage": "semantic/FI03/coverage", "attempt_id": "fc52aec9cda048efbd4c59ed3e5edd5f", "outcome": "raw_saved"}
+{"event": "batch", "at": 1795750368.4857805, "max_calls": 30, "rpm_limit": 10.0, "controller_sha256": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100"}
+{"event": "started", "at": 1795750368.5999634, "stage": "semantic/FI04/generation", "attempt_id": "f1be847df797425da0c2a6a7f27b5887"}
+{"event": "transport_start", "at": 1795750370.1286628, "not_before": 1795750376.128661}
+{"event": "finished", "at": 1795750372.2274468, "stage": "semantic/FI04/generation", "attempt_id": "f1be847df797425da0c2a6a7f27b5887", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750372.268738, "stage": "semantic/FI04/grounding", "attempt_id": "eae4a0b33d824194be44d52ed077e47d"}
+{"event": "transport_start", "at": 1795750378.18796, "not_before": 1795750384.187955}
+{"event": "finished", "at": 1795750380.2190523, "stage": "semantic/FI04/grounding", "attempt_id": "eae4a0b33d824194be44d52ed077e47d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750380.2609553, "stage": "semantic/FI04/coverage", "attempt_id": "739e1ba8ba2044be92f7c23b171ab61f"}
+{"event": "transport_start", "at": 1795750386.179516, "not_before": 1795750392.1795113}
+{"event": "finished", "at": 1795750388.23151, "stage": "semantic/FI04/coverage", "attempt_id": "739e1ba8ba2044be92f7c23b171ab61f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750388.23322, "stage": "semantic/FI05/generation", "attempt_id": "70a29f2a09ff4842a43e23b44bfa185b"}
+{"event": "transport_start", "at": 1795750394.1924462, "not_before": 1795750400.1924436}
+{"event": "finished", "at": 1795750395.4454675, "stage": "semantic/FI05/generation", "attempt_id": "70a29f2a09ff4842a43e23b44bfa185b", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750395.4855106, "stage": "semantic/FI05/grounding", "attempt_id": "f95ace0f460a400fbc021058a6fab924"}
+{"event": "transport_start", "at": 1795750401.4068046, "not_before": 1795750407.406799}
+{"event": "finished", "at": 1795750403.4161305, "stage": "semantic/FI05/grounding", "attempt_id": "f95ace0f460a400fbc021058a6fab924", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750403.4560757, "stage": "semantic/FI05/coverage", "attempt_id": "0350109af814400498ad0fd280ac1e7c"}
+{"event": "transport_start", "at": 1795750409.3778803, "not_before": 1795750415.3778772}
+{"event": "finished", "at": 1795750410.5992534, "stage": "semantic/FI05/coverage", "attempt_id": "0350109af814400498ad0fd280ac1e7c", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750410.6007948, "stage": "semantic/FI06/generation", "attempt_id": "749620e94272495db6667a6927374830"}
+{"event": "transport_start", "at": 1795750416.5564067, "not_before": 1795750422.556404}
+{"event": "finished", "at": 1795750418.9154694, "stage": "semantic/FI06/generation", "attempt_id": "749620e94272495db6667a6927374830", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750418.9589531, "stage": "semantic/FI06/grounding", "attempt_id": "2fcf27ae90d347ddb4b655d359ca4328"}
+{"event": "transport_start", "at": 1795750424.8764837, "not_before": 1795750430.8764808}
+{"event": "finished", "at": 1795750427.0431612, "stage": "semantic/FI06/grounding", "attempt_id": "2fcf27ae90d347ddb4b655d359ca4328", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750427.0857437, "stage": "semantic/FI06/coverage", "attempt_id": "2c358176227f4687a56ef4c55ea52822"}
+{"event": "transport_start", "at": 1795750433.003052, "not_before": 1795750439.0030491}
+{"event": "finished", "at": 1795750435.18562, "stage": "semantic/FI06/coverage", "attempt_id": "2c358176227f4687a56ef4c55ea52822", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750435.1875029, "stage": "semantic/FI07/generation", "attempt_id": "e576a6169d61499c82f7968ffe88689d"}
+{"event": "transport_start", "at": 1795750441.1444595, "not_before": 1795750447.1444569}
+{"event": "finished", "at": 1795750442.9227548, "stage": "semantic/FI07/generation", "attempt_id": "e576a6169d61499c82f7968ffe88689d", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750442.9666708, "stage": "semantic/FI07/grounding", "attempt_id": "cb3aa16aa0964cc7a1dbb8e034168f2a"}
+{"event": "transport_start", "at": 1795750448.883023, "not_before": 1795750454.8830204}
+{"event": "finished", "at": 1795750451.1612208, "stage": "semantic/FI07/grounding", "attempt_id": "cb3aa16aa0964cc7a1dbb8e034168f2a", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750451.2029521, "stage": "semantic/FI07/coverage", "attempt_id": "2e6f7a00331d43739d327e913615e4b0"}
+{"event": "transport_start", "at": 1795750457.1222095, "not_before": 1795750463.1222067}
+{"event": "finished", "at": 1795750458.4765406, "stage": "semantic/FI07/coverage", "attempt_id": "2e6f7a00331d43739d327e913615e4b0", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750458.4782567, "stage": "semantic/FI08/generation", "attempt_id": "fd62b4bad2a541b1bef74338d0e529f6"}
+{"event": "transport_start", "at": 1795750464.431413, "not_before": 1795750470.43141}
+{"event": "finished", "at": 1795750465.8099377, "stage": "semantic/FI08/generation", "attempt_id": "fd62b4bad2a541b1bef74338d0e529f6", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750465.8540964, "stage": "semantic/FI08/grounding", "attempt_id": "a4ba1aebe34048fa9aa92be3928d0d0f"}
+{"event": "transport_start", "at": 1795750471.771222, "not_before": 1795750477.7712169}
+{"event": "finished", "at": 1795750474.9136417, "stage": "semantic/FI08/grounding", "attempt_id": "a4ba1aebe34048fa9aa92be3928d0d0f", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750474.9573066, "stage": "semantic/FI08/coverage", "attempt_id": "041f5051e614479f9421bed69aedb147"}
+{"event": "transport_start", "at": 1795750480.8752227, "not_before": 1795750486.8752198}
+{"event": "finished", "at": 1795750483.2323864, "stage": "semantic/FI08/coverage", "attempt_id": "041f5051e614479f9421bed69aedb147", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750483.2354653, "stage": "semantic/MX01/generation", "attempt_id": "1d9bcea696e8425ba4f20a89a3e4d719"}
+{"event": "transport_start", "at": 1795750489.193602, "not_before": 1795750495.193599}
+{"event": "finished", "at": 1795750492.629958, "stage": "semantic/MX01/generation", "attempt_id": "1d9bcea696e8425ba4f20a89a3e4d719", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750492.6736543, "stage": "semantic/MX01/grounding", "attempt_id": "3f573834d07b46fb8cd4cc26af821aad"}
+{"event": "transport_start", "at": 1795750498.5894697, "not_before": 1795750504.5894651}
+{"event": "finished", "at": 1795750502.728432, "stage": "semantic/MX01/grounding", "attempt_id": "3f573834d07b46fb8cd4cc26af821aad", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750502.7716649, "stage": "semantic/MX01/coverage", "attempt_id": "70c5a09803894deea7d60da146cf5250"}
+{"event": "transport_start", "at": 1795750508.6887484, "not_before": 1795750514.6887455}
+{"event": "finished", "at": 1795750510.3187938, "stage": "semantic/MX01/coverage", "attempt_id": "70c5a09803894deea7d60da146cf5250", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750510.3216755, "stage": "semantic/MX02/generation", "attempt_id": "7bc5c571dc284435b89c668a51e0c25e"}
+{"event": "transport_start", "at": 1795750516.2781, "not_before": 1795750522.2780974}
+{"event": "finished", "at": 1795750518.0415342, "stage": "semantic/MX02/generation", "attempt_id": "7bc5c571dc284435b89c668a51e0c25e", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750518.0867305, "stage": "semantic/MX02/grounding", "attempt_id": "55f3a10a7d57416f8ba8b4503229cecc"}
+{"event": "transport_start", "at": 1795750524.001891, "not_before": 1795750530.0018878}
+{"event": "finished", "at": 1795750527.7727983, "stage": "semantic/MX02/grounding", "attempt_id": "55f3a10a7d57416f8ba8b4503229cecc", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750527.8183906, "stage": "semantic/MX02/coverage", "attempt_id": "f4a60836f5c94189bfbe5445e2346d12"}
+{"event": "transport_start", "at": 1795750533.7318997, "not_before": 1795750539.731897}
+{"event": "finished", "at": 1795750535.7010653, "stage": "semantic/MX02/coverage", "attempt_id": "f4a60836f5c94189bfbe5445e2346d12", "outcome": "raw_saved"}
+{"event": "released", "at": 1795750988.225405, "stages": ["hybrid/HR08/coverage", "semantic/HR03/grounding", "semantic/IT05/coverage"], "archive": "retry-archive-7034b1a702ed41c7801c69dede59e6ae.json", "sha256": "1d5434255eca8866bd04516d10146bedb172890aa0f30b600870d06f22fbf104"}
+{"event": "batch", "at": 1795750989.1617477, "max_calls": 3, "rpm_limit": 10.0, "controller_sha256": "602e9e0832fdd99b5bcc4f8458b66cc7efe3eadbb03a9b7b584b36aa90d7d100"}
+{"event": "started", "at": 1795750989.204365, "stage": "hybrid/HR08/coverage", "attempt_id": "def6027a0bf545cea441e98823ea9745"}
+{"event": "transport_start", "at": 1795750990.7836988, "not_before": 1795750996.7836971}
+{"event": "finished", "at": 1795750992.7434938, "stage": "hybrid/HR08/coverage", "attempt_id": "def6027a0bf545cea441e98823ea9745", "outcome": "raw_saved"}
+{"event": "started", "at": 1795750992.7915566, "stage": "semantic/HR03/grounding", "attempt_id": "ae960b32aeee4ff4ab632dadbaa63f29"}
+{"event": "transport_start", "at": 1795750998.7022784, "not_before": 1795751004.7022727}
+{"event": "finished", "at": 1795751000.436955, "stage": "semantic/HR03/grounding", "attempt_id": "ae960b32aeee4ff4ab632dadbaa63f29", "outcome": "raw_saved"}
+{"event": "started", "at": 1795751000.462301, "stage": "semantic/IT05/coverage", "attempt_id": "6d27130cf0444929a4b3e40bd17ed60f"}
+{"event": "transport_start", "at": 1795751006.397563, "not_before": 1795751012.3975577}
+{"event": "finished", "at": 1795751008.613778, "stage": "semantic/IT05/coverage", "attempt_id": "6d27130cf0444929a4b3e40bd17ed60f", "outcome": "raw_saved"}

@@ -1,0 +1,9 @@
+2026-11-27 — cierre documental local
+Suite del repositorio: python -B -m unittest discover -s tests -v
+Ran 235 tests in 28.679s — OK; cero skips.
+Controlador externo: python -B -m unittest discover -s recovery-tools -v
+Ran 14 tests in 2.273s — OK; reloj simulado.
+python -B -m pip check: No broken requirements found.
+git diff --check: exit 0, sin errores; aviso LF/CRLF de .gitignore preexistente.
+Whitespace de archivos nuevos: verificado sin trailing whitespace ni marcadores de conflicto.
+No API, commits ni push ejecutados durante el cierre.

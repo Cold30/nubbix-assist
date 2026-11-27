@@ -8,8 +8,8 @@ de respuestas con referencias verificadas contra los fragmentos recuperados.
 **Sprint 5A completado:** golden dataset de 30 preguntas y benchmark real de las
 seis combinaciones de segmentación y búsqueda. La evaluación de recuperación
 abarca 27 preguntas respondibles; las otras tres están fuera del corpus y quedan
-reservadas para evaluar abstenciones. Groundedness y calidad de las respuestas
-generadas siguen pendientes para Sprint 5B.
+reservadas para evaluar abstenciones. Sprint 5B se cerró con
+107/108 juicios válidos y una limitación explícita (`complete=false`).
 
 La configuración candidata es **structure-aware + hybrid con k=3**.
 Structure-aware + semantic alcanza la misma cobertura completa en k=3; la ventaja
@@ -332,8 +332,8 @@ Estos smokes no se ejecutaron en Sprint 4, según su informe. Verifican matrimon
 y opcionalmente capacitación, JSON y citas; no reemplazan una evaluación de calidad. Una cita válida no prueba respaldo
 semántico. Persisten riesgos de alucinaciones, inyección y omisión de condiciones;
 los tests de inyección con fake solo validan límites estructurales. Sprint 5A
-agrega el golden dataset y métricas de retrieval; todavía no hay evaluación de
-groundedness, juez en línea ni UI. Detalles y alternativas de Sprint 4 en
+agrega el golden dataset y métricas de retrieval; Sprint 5B documenta
+groundedness con juez independiente de la CLI productiva. No hay UI. Detalles y alternativas de Sprint 4 en
 [ADR-004](docs/ADR-004-rag-generation.md).
 
 ## Resultados de Sprint 5A
@@ -353,8 +353,8 @@ La tabla muestra medias macro: cada pregunta respondible pesa igual.
 Precision y Recall se expresan como proporciones entre 0 y 1; cobertura completa
 indica cuántas de las 27 preguntas recuperan toda su evidencia obligatoria.
 Las tres preguntas `abstain` tienen métricas `null` y **no intervienen en estas
-medias**. Sus rankings se conservan; todavía no se evaluó si el asistente se abstiene
-correctamente.
+medias**. Sus rankings se conservan; las abstenciones del producto se evaluaron
+por separado en Sprint 5B.
 
 | Chunking | Modo | Precision@1 | Recall@3 | Precision@5 | Recall@5 | Cobertura completa@3 | Cobertura completa@5 |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -373,8 +373,8 @@ La ventaja híbrida en primera posición equivale a una pregunta neta y cambia
 el caso fallido: HR03 con hybrid y HR04 con semantic. No prueba superioridad
 general ni significancia estadística. Fixed-size + hybrid necesita k=5 para
 cubrir las 27 preguntas. La recomendación no cambia los defaults del producto.
-No existe todavía evaluación de groundedness ni de calidad de las respuestas;
-corresponden a Sprint 5B, junto con las abstenciones.
+La evaluación de generación y abstenciones se documenta por separado en
+[Sprint 5B](docs/sprint5b-report-2026-11-26.md).
 
 ### Casos con evidencia incompleta en k=5
 
@@ -442,9 +442,8 @@ eso no demuestra ausencia de solapamiento o contexto redundante.
   presupuesto de tokens entre estrategias. Un P@5 cercano a 0.22 puede coexistir
   con recall perfecto; no mide densidad de texto útil.
 - Recuperar evidencia y validar citas no demuestra que una respuesta la utilice
-  correctamente. Groundedness, calidad de generación y abstenciones se evaluarán
-  por separado en Sprint 5B. Los tres casos fuera del corpus aún no constituyen
-  un benchmark de abstención.
+  correctamente. Groundedness, generación y abstenciones se documentan
+  por separado en el informe de Sprint 5B, con sus denominadores y limitaciones.
 - Los embeddings fake verifican el funcionamiento y la reproducibilidad del
   runner; no sirven para medir la calidad semántica de Google.
 
@@ -496,12 +495,25 @@ resultados fake/lexical son deterministas. Google/Chroma pueden depender de
 versiones y ejecución: fijar dependencias y conservar reportes.
 Groundedness LLM-as-judge y evaluación de abstenciones quedan para Sprint 5B.
 
+## Evaluación de generación — Sprint 5B
+
+Cierre con limitación: 60 generaciones, 60 recuperaciones y **107/108 juicios
+válidos**; `complete=false` por un grounding inválido de Semantic/HR03. No se
+realizarán más llamadas para este experimento. Valores micro, con denominador real:
+
+| Configuración | Groundedness | Answer Coverage | Soporte de pares de citas | Abstención correcta | Juicios válidos |
+|---|---:|---:|---:|---:|---:|
+| Structure-aware + Hybrid | 39/39 | 50/50 | 40/45 (88,89%) | 3/3 | 54/54 |
+| Structure-aware + Semantic | 38/38 | 51/51 | 39/44 (88,64%) | 3/3 | 53/54 |
+
+Los denominadores difieren y no justifican superioridad. Ver [informe final](docs/sprint5b-report-2026-11-26.md),
+[ADR-006](docs/ADR-006-generation-evaluation.md) y [evidencia revisada](docs/benchmarks/README.md)
+para macro, poblaciones evaluadas, recuperación selectiva, calibración y límites.
+
 ## Validación y documentación
 
-La validación registrada para Sprint 5A es de **170 tests offline aprobados**
-(136 previos y 34 de evaluación). Es un resultado del informe técnico; esta
-revisión editorial no vuelve a ejecutar la suite. Los comandos para verificar
-el checkout local son:
+Validación de cierre: **235 tests del repositorio aprobados**, más 14 tests
+del controlador externo; `pip check` y `git diff --check` correctos. Los comandos para verificar el checkout local son:
 
 ```powershell
 python -m unittest discover -s tests -v
@@ -537,6 +549,7 @@ falla explícitamente.
 | BM25, búsqueda semántica y RRF | [ADR-003](docs/ADR-003-hybrid-retrieval.md) | [Sprint 3](docs/sprint3-report-2026-11-22.md) |
 | Generación y validación de citas | [ADR-004](docs/ADR-004-rag-generation.md) | [Sprint 4](docs/sprint4-report-2026-11-23.md) |
 | Golden y métricas de recuperación | [ADR-005](docs/ADR-005-retrieval-evaluation.md) | [Sprint 5A](docs/sprint5a-report-2026-11-23.md) |
+| Groundedness, coverage, citas y abstenciones | [ADR-006](docs/ADR-006-generation-evaluation.md) | [Sprint 5B](docs/sprint5b-report-2026-11-26.md) |
 
 Repositorio independiente de [nubbix-ai-triage](https://github.com/Cold30/nubbix-ai-triage),
 con historial propio, sin fork ni submódulos. No se copió código de M1.

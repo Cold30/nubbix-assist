@@ -1,0 +1,215 @@
+{
+  "kind": "aggregate projection; not original report",
+  "source_sha256": "0044c8f998f82c93f11ead9bf356689e2e46b4761236ac442b9c27080cfad290",
+  "evaluator_version": "retrieval-eval-v1",
+  "timestamp": "2026-11-23T05:05:43.582627+00:00",
+  "dataset_hash": "77b106a325ecaa50316a8e042b5fbcda2ad5672852de2c5a92c5ffc1fd63c0be",
+  "embedding": {
+    "provider": "google",
+    "model": "gemini-embedding-001",
+    "dimensions": 768,
+    "document_task": "RETRIEVAL_DOCUMENT",
+    "query_task": "RETRIEVAL_QUERY",
+    "version": "1",
+    "normalization": "l2-v1",
+    "max_input_tokens": 2048,
+    "max_utf8_bytes": 1024,
+    "token_policy": "remote-count-v1"
+  },
+  "retrieval": {
+    "ks": [
+      1,
+      3,
+      5
+    ],
+    "top_k": 5,
+    "candidate_k": 20,
+    "rrf_k": 60,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "tokenizer": "unicode-nfc-casefold-technical-v1"
+  },
+  "unique_query_embeddings": 30,
+  "experiments": [
+    {
+      "strategy": "fixed_size",
+      "mode": "semantic",
+      "chunk_count": 21,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.7777777777777778,
+          "recall": 0.6666666666666666,
+          "hit_rate": 0.7777777777777778,
+          "all_evidence": 0.5555555555555556,
+          "novel_precision": 0.7777777777777778
+        },
+        "3": {
+          "precision": 0.37037037037037035,
+          "recall": 0.9629629629629629,
+          "hit_rate": 1.0,
+          "all_evidence": 0.9259259259259259,
+          "novel_precision": 0.37037037037037035
+        },
+        "5": {
+          "precision": 0.2222222222222222,
+          "recall": 0.9814814814814815,
+          "hit_rate": 1.0,
+          "all_evidence": 0.9629629629629629,
+          "novel_precision": 0.2222222222222222
+        }
+      }
+    },
+    {
+      "strategy": "fixed_size",
+      "mode": "lexical",
+      "chunk_count": 21,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.7407407407407407,
+          "recall": 0.6666666666666666,
+          "hit_rate": 0.7407407407407407,
+          "all_evidence": 0.5925925925925926,
+          "novel_precision": 0.7407407407407407
+        },
+        "3": {
+          "precision": 0.32098765432098764,
+          "recall": 0.8703703703703703,
+          "hit_rate": 0.8888888888888888,
+          "all_evidence": 0.8518518518518519,
+          "novel_precision": 0.32098765432098764
+        },
+        "5": {
+          "precision": 0.20740740740740743,
+          "recall": 0.9074074074074074,
+          "hit_rate": 0.9259259259259259,
+          "all_evidence": 0.8888888888888888,
+          "novel_precision": 0.20740740740740743
+        }
+      }
+    },
+    {
+      "strategy": "fixed_size",
+      "mode": "hybrid",
+      "chunk_count": 21,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.8888888888888888,
+          "recall": 0.7592592592592593,
+          "hit_rate": 0.8888888888888888,
+          "all_evidence": 0.6296296296296297,
+          "novel_precision": 0.8888888888888888
+        },
+        "3": {
+          "precision": 0.37037037037037035,
+          "recall": 0.9629629629629629,
+          "hit_rate": 0.9629629629629629,
+          "all_evidence": 0.9629629629629629,
+          "novel_precision": 0.37037037037037035
+        },
+        "5": {
+          "precision": 0.22962962962962963,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "all_evidence": 1.0,
+          "novel_precision": 0.22962962962962963
+        }
+      }
+    },
+    {
+      "strategy": "structure_aware",
+      "mode": "semantic",
+      "chunk_count": 18,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.9259259259259259,
+          "recall": 0.8888888888888888,
+          "hit_rate": 0.9259259259259259,
+          "all_evidence": 0.8518518518518519,
+          "novel_precision": 0.9259259259259259
+        },
+        "3": {
+          "precision": 0.37037037037037035,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "all_evidence": 1.0,
+          "novel_precision": 0.37037037037037035
+        },
+        "5": {
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "all_evidence": 1.0,
+          "novel_precision": 0.2222222222222222
+        }
+      }
+    },
+    {
+      "strategy": "structure_aware",
+      "mode": "lexical",
+      "chunk_count": 18,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.8518518518518519,
+          "recall": 0.7962962962962963,
+          "hit_rate": 0.8518518518518519,
+          "all_evidence": 0.7407407407407407,
+          "novel_precision": 0.8518518518518519
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.9074074074074074,
+          "hit_rate": 0.9259259259259259,
+          "all_evidence": 0.8888888888888888,
+          "novel_precision": 0.3333333333333333
+        },
+        "5": {
+          "precision": 0.21481481481481485,
+          "recall": 0.9629629629629629,
+          "hit_rate": 0.9629629629629629,
+          "all_evidence": 0.9629629629629629,
+          "novel_precision": 0.21481481481481485
+        }
+      }
+    },
+    {
+      "strategy": "structure_aware",
+      "mode": "hybrid",
+      "chunk_count": 18,
+      "answer_count": 27,
+      "abstain_count": 3,
+      "aggregate": {
+        "1": {
+          "precision": 0.9629629629629629,
+          "recall": 0.9074074074074074,
+          "hit_rate": 0.9629629629629629,
+          "all_evidence": 0.8518518518518519,
+          "novel_precision": 0.9629629629629629
+        },
+        "3": {
+          "precision": 0.37037037037037035,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "all_evidence": 1.0,
+          "novel_precision": 0.37037037037037035
+        },
+        "5": {
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "all_evidence": 1.0,
+          "novel_precision": 0.2222222222222222
+        }
+      }
+    }
+  ]
+}

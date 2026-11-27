@@ -1,0 +1,438 @@
+{
+  "hybrid/HR05/generation": {
+    "error": {
+      "stage": "hybrid/HR05/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/HR06/grounding": {
+    "error": {
+      "stage": "hybrid/HR06/grounding",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/HR06/coverage": {
+    "error": {
+      "stage": "hybrid/HR06/coverage",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/HR07/grounding": {
+    "error": {
+      "stage": "hybrid/HR07/grounding",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/HR08/coverage": {
+    "error": {
+      "stage": "hybrid/HR08/coverage",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT01/generation": {
+    "error": {
+      "stage": "hybrid/IT01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT02/generation": {
+    "error": {
+      "stage": "hybrid/IT02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT03/generation": {
+    "error": {
+      "stage": "hybrid/IT03/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT04/coverage": {
+    "error": {
+      "stage": "hybrid/IT04/coverage",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT05/generation": {
+    "error": {
+      "stage": "hybrid/IT05/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT06/grounding": {
+    "error": {
+      "stage": "hybrid/IT06/grounding",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT06/coverage": {
+    "error": {
+      "stage": "hybrid/IT06/coverage",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT07/generation": {
+    "error": {
+      "stage": "hybrid/IT07/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/IT08/generation": {
+    "error": {
+      "stage": "hybrid/IT08/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/FI01/grounding": {
+    "error": {
+      "stage": "hybrid/FI01/grounding",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/FI06/coverage": {
+    "error": {
+      "stage": "hybrid/FI06/coverage",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/FI07/generation": {
+    "error": {
+      "stage": "hybrid/FI07/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/MX01/generation": {
+    "error": {
+      "stage": "hybrid/MX01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/MX02/generation": {
+    "error": {
+      "stage": "hybrid/MX02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/MX03/grounding": {
+    "error": {
+      "stage": "hybrid/MX03/grounding",
+      "type": "JudgeError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/OO02/generation": {
+    "error": {
+      "stage": "hybrid/OO02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/OO03/generation": {
+    "error": {
+      "stage": "hybrid/OO03/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR01/generation": {
+    "error": {
+      "stage": "semantic/HR01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR02/generation": {
+    "error": {
+      "stage": "semantic/HR02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR03/generation": {
+    "error": {
+      "stage": "semantic/HR03/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR04/generation": {
+    "error": {
+      "stage": "semantic/HR04/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR05/generation": {
+    "error": {
+      "stage": "semantic/HR05/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR06/generation": {
+    "error": {
+      "stage": "semantic/HR06/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR07/generation": {
+    "error": {
+      "stage": "semantic/HR07/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/HR08/generation": {
+    "error": {
+      "stage": "semantic/HR08/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT01/generation": {
+    "error": {
+      "stage": "semantic/IT01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT02/generation": {
+    "error": {
+      "stage": "semantic/IT02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT03/generation": {
+    "error": {
+      "stage": "semantic/IT03/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT04/generation": {
+    "error": {
+      "stage": "semantic/IT04/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT05/generation": {
+    "error": {
+      "stage": "semantic/IT05/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT06/generation": {
+    "error": {
+      "stage": "semantic/IT06/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT07/generation": {
+    "error": {
+      "stage": "semantic/IT07/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/IT08/generation": {
+    "error": {
+      "stage": "semantic/IT08/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI01/generation": {
+    "error": {
+      "stage": "semantic/FI01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI02/generation": {
+    "error": {
+      "stage": "semantic/FI02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI03/generation": {
+    "error": {
+      "stage": "semantic/FI03/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI04/generation": {
+    "error": {
+      "stage": "semantic/FI04/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI05/generation": {
+    "error": {
+      "stage": "semantic/FI05/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI06/generation": {
+    "error": {
+      "stage": "semantic/FI06/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI07/generation": {
+    "error": {
+      "stage": "semantic/FI07/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/FI08/generation": {
+    "error": {
+      "stage": "semantic/FI08/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/MX01/generation": {
+    "error": {
+      "stage": "semantic/MX01/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "semantic/MX02/generation": {
+    "error": {
+      "stage": "semantic/MX02/generation",
+      "type": "GenerationError",
+      "category": "quota/rate limit",
+      "http_code": 429
+    },
+    "attempts": 1
+  },
+  "hybrid/FI04/grounding": {
+    "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"Para una licencia SaaS que cuesta USD 150 (al ser un monto menor a USD 200), basta con la aprobación del Manager directo.\",\n      \"statement\": \"Para una licencia SaaS que cuesta USD 150, al ser un monto menor a USD 200, basta con la aprobación del Manager directo.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14\",\n          \"quote\": \"Para compras de software, licencias SaaS o insumos de oficina menores alos 200 dólares, basta con la aprobación del Manager directo.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14\",\n          \"status\": \"supports\",\n          \"quote\": \"Para compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.\",\n          \"rationale\": \"El texto citado afirma explícitamente que las licencias SaaS menores a USD 200 solo requieren la aprobación del Manager directo.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está totalmente respaldada por el chunk citado.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+    "attempts": 1
+  }
+}

@@ -45,3 +45,6 @@ htmlcov/
 Thumbs.db
 .idea/
 .vscode/
+
+# Reportes locales de evaluación (dataset golden versionado por separado)
+/data/evaluation-reports/

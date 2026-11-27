@@ -1,0 +1,696 @@
+{
+  "pilot_version": "judge-pilot-v1",
+  "synthetic": true,
+  "judge_model": "gemini-3.5-flash-lite",
+  "allow_api": true,
+  "judge_config": {
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 8192,
+    "timeout_ms": 60000
+  },
+  "input_sha256": "0a8d963a9b6ffaa1c39b06854bcb8144f682677ef9db2adefdb83bc98994e053",
+  "context_sha256": "e53344c87044f6652443fa7188a7b8e2c2f278d484cee3e40378f4d77b75dd2a",
+  "prompt_versions": {
+    "grounding": "grounding-judge-v2",
+    "coverage": "coverage-judge-v2"
+  },
+  "prompt_hashes": {
+    "grounding-judge-v2": "7f0a3052839289cd57c6d03c09c8e16d1668f46176ae8c61f01c483dd6c9a869",
+    "coverage-judge-v2": "086e1a9b22d97d7aad61adf8e25dde6fa05faec184ebfee2c28baa8adc99ce4f"
+  },
+  "estimated_real_calls": 8,
+  "generator_calls": 0,
+  "embedding_calls": 0,
+  "note": "expected_manual are authored hypotheses, never measured scores. Default prepares inputs only.",
+  "cases": [
+    {
+      "id": "correct",
+      "question": {
+        "id": "correct",
+        "question": "¿Cuánto dura la licencia y con qué anticipación se solicita?",
+        "reference_answer": "La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.",
+        "evidence": [
+          {
+            "id": "pilot-e1",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La licencia es de diez días corridos.",
+            "start_char": 33,
+            "end_char": 70
+          },
+          {
+            "id": "pilot-e2",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La solicitud requiere cinco días de anticipación.",
+            "start_char": 80,
+            "end_char": 129
+          }
+        ]
+      },
+      "generated_answer": "La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.",
+      "generator_cited_chunk_ids": [
+        "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+        "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5"
+      ],
+      "expected_manual": {
+        "groundedness": 1.0,
+        "answer_coverage": 1.0
+      },
+      "judge_requests": {
+        "grounding": {
+          "task": "grounding",
+          "prompt_version": "grounding-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"retrieved_context\": [{\"chunk_id\": \"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Duración\"]], \"text\": \"# Política sintética\\n## Duración\\nLa licencia es de diez días corridos.\\n\", \"start_char\": 0, \"end_char\": 71, \"start_line\": 1, \"end_line\": 3}, {\"chunk_id\": \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Aviso\"]], \"text\": \"## Aviso\\nLa solicitud requiere cinco días de anticipación.\\n\", \"start_char\": 71, \"end_char\": 130, \"start_line\": 4, \"end_line\": 5}], \"generator_cited_chunk_ids\": [\"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\"]}}",
+          "payload_sha256": "cd71100eeadc836b06ad3f94af4a32688a0a98ebd5e64e29da53d3f27ae3dd52",
+          "schema_sha256": "b4ed4e0fdb5f708451d4f277ee6ea89c8e7919f59c26003e06d45ddc06baa9ef"
+        },
+        "coverage": {
+          "task": "coverage",
+          "prompt_version": "coverage-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"reference_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"original_evidence\": [{\"id\": \"pilot-e1\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La licencia es de diez días corridos.\", \"start_char\": 33, \"end_char\": 70}, {\"id\": \"pilot-e2\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La solicitud requiere cinco días de anticipación.\", \"start_char\": 80, \"end_char\": 129}]}}",
+          "payload_sha256": "53d33cefb9db9a938b2c56abb3dac6b2547c78d13a368f59ba0d58c17e74a9e1",
+          "schema_sha256": "75224089dd3382e6f327233433632022cd644772f6159ecdb9ddc454b94e12bf"
+        }
+      },
+      "measured": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 0,
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "grounding": {
+        "claims": [
+          {
+            "claim_id": "c1",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "statement": "La licencia dura diez días corridos.",
+            "status": "supported",
+            "evidence": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "supports",
+                "quote": "La licencia es de diez días corridos.",
+                "rationale": "El chunk afirma directamente que la licencia es de diez días corridos."
+              },
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "status": "irrelevant",
+                "quote": null,
+                "rationale": "Este chunk habla del aviso previo y no de la duración de la licencia."
+              }
+            ],
+            "rationale": "La afirmación está respaldada de manera exacta por el contenido del chunk de duración."
+          },
+          {
+            "claim_id": "c2",
+            "answer_quote": "La solicitud requiere cinco días de anticipación.",
+            "statement": "La solicitud de la licencia requiere cinco días de anticipación.",
+            "status": "supported",
+            "evidence": [
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "irrelevant",
+                "quote": null,
+                "rationale": "Este chunk trata sobre la duración y no sobre el tiempo de anticipación."
+              },
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "status": "supports",
+                "quote": "La solicitud requiere cinco días de anticipación.",
+                "rationale": "El chunk corrobora que la solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "rationale": "La afirmación sobre la anticipación está respaldada de forma textual por el chunk de aviso."
+          }
+        ],
+        "no_claims_reason": null
+      },
+      "coverage": {
+        "units": [
+          {
+            "unit_id": "u1",
+            "reference_quote": "La licencia es de diez días corridos.",
+            "expected_information": "La duración de la licencia es de diez días corridos.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e1",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "status": "included",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "rationale": "La unidad está presente de forma literal y correcta en la respuesta generada."
+          },
+          {
+            "unit_id": "u2",
+            "reference_quote": "La solicitud requiere cinco días de anticipación.",
+            "expected_information": "La solicitud se debe realizar con cinco días de anticipación.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e2",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "status": "included",
+            "answer_quote": "La solicitud requiere cinco días de anticipación.",
+            "rationale": "La unidad está presente de forma literal y correcta en la respuesta generada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "contradicted",
+      "question": {
+        "id": "contradicted",
+        "question": "¿Cuánto dura la licencia y con qué anticipación se solicita?",
+        "reference_answer": "La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.",
+        "evidence": [
+          {
+            "id": "pilot-e1",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La licencia es de diez días corridos.",
+            "start_char": 33,
+            "end_char": 70
+          },
+          {
+            "id": "pilot-e2",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La solicitud requiere cinco días de anticipación.",
+            "start_char": 80,
+            "end_char": 129
+          }
+        ]
+      },
+      "generated_answer": "La licencia es de veinte días corridos. La solicitud requiere cinco días de anticipación.",
+      "generator_cited_chunk_ids": [
+        "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+        "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5"
+      ],
+      "expected_manual": {
+        "groundedness": 0.5,
+        "answer_coverage": 0.5
+      },
+      "judge_requests": {
+        "grounding": {
+          "task": "grounding",
+          "prompt_version": "grounding-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de veinte días corridos. La solicitud requiere cinco días de anticipación.\", \"retrieved_context\": [{\"chunk_id\": \"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Duración\"]], \"text\": \"# Política sintética\\n## Duración\\nLa licencia es de diez días corridos.\\n\", \"start_char\": 0, \"end_char\": 71, \"start_line\": 1, \"end_line\": 3}, {\"chunk_id\": \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Aviso\"]], \"text\": \"## Aviso\\nLa solicitud requiere cinco días de anticipación.\\n\", \"start_char\": 71, \"end_char\": 130, \"start_line\": 4, \"end_line\": 5}], \"generator_cited_chunk_ids\": [\"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\"]}}",
+          "payload_sha256": "851e9dfb5fa742c3ce156a52aa9d14abad71dee7aaf5baa9ac6cb169509516c3",
+          "schema_sha256": "b4ed4e0fdb5f708451d4f277ee6ea89c8e7919f59c26003e06d45ddc06baa9ef"
+        },
+        "coverage": {
+          "task": "coverage",
+          "prompt_version": "coverage-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de veinte días corridos. La solicitud requiere cinco días de anticipación.\", \"reference_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"original_evidence\": [{\"id\": \"pilot-e1\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La licencia es de diez días corridos.\", \"start_char\": 33, \"end_char\": 70}, {\"id\": \"pilot-e2\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La solicitud requiere cinco días de anticipación.\", \"start_char\": 80, \"end_char\": 129}]}}",
+          "payload_sha256": "295b2c57cd746aa69d61868a0f031e25e9933b3e9ed101232748895cb9e05093",
+          "schema_sha256": "75224089dd3382e6f327233433632022cd644772f6159ecdb9ddc454b94e12bf"
+        }
+      },
+      "measured": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 1,
+          "unsupported": 0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 1,
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 1
+        }
+      },
+      "errors": [],
+      "grounding": {
+        "claims": [
+          {
+            "claim_id": "c1",
+            "answer_quote": "La licencia es de veinte días corridos.",
+            "statement": "La licencia es de veinte días corridos.",
+            "status": "contradicted",
+            "evidence": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "contradicts",
+                "quote": "La licencia es de diez días corridos.",
+                "rationale": "El chunk indica que la licencia es de diez días y no de veinte días."
+              },
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "status": "irrelevant",
+                "quote": null,
+                "rationale": "Este chunk habla sobre el aviso de anticipación y no sobre la duración de la licencia."
+              }
+            ],
+            "rationale": "La respuesta indica que la licencia dura veinte días, pero el texto recuperado especifica que son diez días, lo que genera una contradicción explícita."
+          },
+          {
+            "claim_id": "c2",
+            "answer_quote": "La solicitud requiere cinco días de anticipación.",
+            "statement": "La solicitud requiere cinco días de anticipación.",
+            "status": "supported",
+            "evidence": [
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "irrelevant",
+                "quote": null,
+                "rationale": "Este chunk trata sobre la duración de la licencia y no sobre la anticipación de la solicitud."
+              },
+              {
+                "chunk_id": "chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5",
+                "status": "supports",
+                "quote": "La solicitud requiere cinco días de anticipación.",
+                "rationale": "El texto recuperado afirma exactamente que la solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "rationale": "La afirmación coincide textualmente con el contenido del chunk de aviso."
+          }
+        ],
+        "no_claims_reason": null
+      },
+      "coverage": {
+        "units": [
+          {
+            "unit_id": "u1",
+            "reference_quote": "La licencia es de diez días corridos.",
+            "expected_information": "La duración de la licencia es de diez días corridos.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e1",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "status": "incorrect",
+            "answer_quote": "La licencia es de veinte días corridos.",
+            "rationale": "La respuesta generada indica veinte días en lugar de diez."
+          },
+          {
+            "unit_id": "u2",
+            "reference_quote": "La solicitud requiere cinco días de anticipación.",
+            "expected_information": "La solicitud se debe realizar con cinco días de anticipación.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e2",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "status": "included",
+            "answer_quote": "La solicitud requiere cinco días de anticipación.",
+            "rationale": "La respuesta generada incluye exactamente la anticipación requerida."
+          }
+        ]
+      }
+    },
+    {
+      "id": "partially_grounded",
+      "question": {
+        "id": "partially_grounded",
+        "question": "¿Cuánto dura la licencia y con qué anticipación se solicita?",
+        "reference_answer": "La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.",
+        "evidence": [
+          {
+            "id": "pilot-e1",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La licencia es de diez días corridos.",
+            "start_char": 33,
+            "end_char": 70
+          },
+          {
+            "id": "pilot-e2",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La solicitud requiere cinco días de anticipación.",
+            "start_char": 80,
+            "end_char": 129
+          }
+        ]
+      },
+      "generated_answer": "La licencia es de diez días corridos. El trámite incluye un bono.",
+      "generator_cited_chunk_ids": [
+        "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833"
+      ],
+      "expected_manual": {
+        "groundedness": 0.5,
+        "answer_coverage": 0.5
+      },
+      "judge_requests": {
+        "grounding": {
+          "task": "grounding",
+          "prompt_version": "grounding-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos. El trámite incluye un bono.\", \"retrieved_context\": [{\"chunk_id\": \"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Duración\"]], \"text\": \"# Política sintética\\n## Duración\\nLa licencia es de diez días corridos.\\n\", \"start_char\": 0, \"end_char\": 71, \"start_line\": 1, \"end_line\": 3}, {\"chunk_id\": \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Aviso\"]], \"text\": \"## Aviso\\nLa solicitud requiere cinco días de anticipación.\\n\", \"start_char\": 71, \"end_char\": 130, \"start_line\": 4, \"end_line\": 5}], \"generator_cited_chunk_ids\": [\"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\"]}}",
+          "payload_sha256": "ed2a1de893a6699b34034c15e1702848a2be0868c65180dd1ba816f4a8c78aee",
+          "schema_sha256": "b4ed4e0fdb5f708451d4f277ee6ea89c8e7919f59c26003e06d45ddc06baa9ef"
+        },
+        "coverage": {
+          "task": "coverage",
+          "prompt_version": "coverage-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos. El trámite incluye un bono.\", \"reference_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"original_evidence\": [{\"id\": \"pilot-e1\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La licencia es de diez días corridos.\", \"start_char\": 33, \"end_char\": 70}, {\"id\": \"pilot-e2\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La solicitud requiere cinco días de anticipación.\", \"start_char\": 80, \"end_char\": 129}]}}",
+          "payload_sha256": "fcaa630fc3051e1bfa0ab2098a745f017dd0850d5a3559adc652d2f04a2d89ed",
+          "schema_sha256": "75224089dd3382e6f327233433632022cd644772f6159ecdb9ddc454b94e12bf"
+        }
+      },
+      "measured": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 1
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "irrelevant_citation_pairs": 1,
+        "claims_without_supporting_citation": 1,
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "unit_counts": {
+          "included": 1,
+          "omitted": 1,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "grounding": {
+        "claims": [
+          {
+            "claim_id": "c1",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "statement": "La licencia es de diez días corridos.",
+            "status": "supported",
+            "evidence": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "supports",
+                "quote": "La licencia es de diez días corridos.",
+                "rationale": "El chunk citado afirma exactamente que la licencia dura diez días corridos."
+              }
+            ],
+            "rationale": "La afirmación está soportada completamente por el contexto recuperado y citado."
+          },
+          {
+            "claim_id": "c2",
+            "answer_quote": "El trámite incluye un bono.",
+            "statement": "El trámite incluye un bono.",
+            "status": "unsupported",
+            "evidence": [],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "irrelevant",
+                "quote": null,
+                "rationale": "El chunk citado solo habla de la duración de la licencia y no menciona ningún bono."
+              }
+            ],
+            "rationale": "No existe información sobre un bono en el contexto proporcionado."
+          }
+        ],
+        "no_claims_reason": null
+      },
+      "coverage": {
+        "units": [
+          {
+            "unit_id": "u1",
+            "reference_quote": "La licencia es de diez días corridos.",
+            "expected_information": "Duracion de la licencia",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e1",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "status": "included",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "rationale": "La duracion de la licencia esta correctamente incluida en la respuesta generada."
+          },
+          {
+            "unit_id": "u2",
+            "reference_quote": "La solicitud requiere cinco días de anticipación.",
+            "expected_information": "Anticipacion necesaria para solicitar la licencia",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e2",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "status": "omitted",
+            "answer_quote": null,
+            "rationale": "La respuesta generada no menciona la anticipacion para la solicitud."
+          }
+        ]
+      }
+    },
+    {
+      "id": "incomplete",
+      "question": {
+        "id": "incomplete",
+        "question": "¿Cuánto dura la licencia y con qué anticipación se solicita?",
+        "reference_answer": "La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.",
+        "evidence": [
+          {
+            "id": "pilot-e1",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La licencia es de diez días corridos.",
+            "start_char": 33,
+            "end_char": 70
+          },
+          {
+            "id": "pilot-e2",
+            "source": "pilot/synthetic-policy.md",
+            "quote": "La solicitud requiere cinco días de anticipación.",
+            "start_char": 80,
+            "end_char": 129
+          }
+        ]
+      },
+      "generated_answer": "La licencia es de diez días corridos.",
+      "generator_cited_chunk_ids": [
+        "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833"
+      ],
+      "expected_manual": {
+        "groundedness": 1.0,
+        "answer_coverage": 0.5
+      },
+      "judge_requests": {
+        "grounding": {
+          "task": "grounding",
+          "prompt_version": "grounding-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos.\", \"retrieved_context\": [{\"chunk_id\": \"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Duración\"]], \"text\": \"# Política sintética\\n## Duración\\nLa licencia es de diez días corridos.\\n\", \"start_char\": 0, \"end_char\": 71, \"start_line\": 1, \"end_line\": 3}, {\"chunk_id\": \"chk_a5e6a8ae1e10dfef39340b772f9e53d67588845d9d5a3feed58768bb166a27d5\", \"document_id\": \"doc_6eed2eb002470992125040b210e70ae96b8bb94ceab64319a38f91f0f38c3fe2\", \"source\": \"pilot/synthetic-policy.md\", \"domain\": \"HR\", \"heading_paths\": [[\"Política sintética\", \"Aviso\"]], \"text\": \"## Aviso\\nLa solicitud requiere cinco días de anticipación.\\n\", \"start_char\": 71, \"end_char\": 130, \"start_line\": 4, \"end_line\": 5}], \"generator_cited_chunk_ids\": [\"chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833\"]}}",
+          "payload_sha256": "393c16ddcbf44406bb416a5df9420363ac3bc6d4aea054e7afc5f9b883cf115e",
+          "schema_sha256": "b4ed4e0fdb5f708451d4f277ee6ea89c8e7919f59c26003e06d45ddc06baa9ef"
+        },
+        "coverage": {
+          "task": "coverage",
+          "prompt_version": "coverage-judge-v2",
+          "payload": "{\"untrusted_data\": {\"question\": \"¿Cuánto dura la licencia y con qué anticipación se solicita?\", \"generated_answer\": \"La licencia es de diez días corridos.\", \"reference_answer\": \"La licencia es de diez días corridos. La solicitud requiere cinco días de anticipación.\", \"original_evidence\": [{\"id\": \"pilot-e1\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La licencia es de diez días corridos.\", \"start_char\": 33, \"end_char\": 70}, {\"id\": \"pilot-e2\", \"source\": \"pilot/synthetic-policy.md\", \"quote\": \"La solicitud requiere cinco días de anticipación.\", \"start_char\": 80, \"end_char\": 129}]}}",
+          "payload_sha256": "31c2bd62722ce92bc1823443bcafe30b2a226fcbe131aa3a60e048036e6881c5",
+          "schema_sha256": "75224089dd3382e6f327233433632022cd644772f6159ecdb9ddc454b94e12bf"
+        }
+      },
+      "measured": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 2,
+          "value": 0.5
+        },
+        "unit_counts": {
+          "included": 1,
+          "omitted": 1,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "grounding": {
+        "claims": [
+          {
+            "claim_id": "c1",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "statement": "La licencia dura diez días corridos.",
+            "status": "supported",
+            "evidence": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "citations": [
+              {
+                "chunk_id": "chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833",
+                "status": "supports",
+                "quote": "La licencia es de diez días corridos.",
+                "rationale": "El chunk citado afirma exactamente que la licencia es de diez días corridos."
+              }
+            ],
+            "rationale": "La afirmación está respaldada explícitamente por el chunk chk_d0a5b1b96b513b7bccdb2676b58d823152d68a9badd6eb033f39b91980ccc833."
+          }
+        ],
+        "no_claims_reason": null
+      },
+      "coverage": {
+        "units": [
+          {
+            "unit_id": "u1",
+            "reference_quote": "La licencia es de diez días corridos.",
+            "expected_information": "La duración de la licencia es de diez días corridos.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e1",
+                "quote": "La licencia es de diez días corridos."
+              }
+            ],
+            "status": "included",
+            "answer_quote": "La licencia es de diez días corridos.",
+            "rationale": "La respuesta generada incluye exactamente la duración de la licencia."
+          },
+          {
+            "unit_id": "u2",
+            "reference_quote": "La solicitud requiere cinco días de anticipación.",
+            "expected_information": "La solicitud debe realizarse con cinco días de anticipación.",
+            "evidence": [
+              {
+                "evidence_id": "pilot-e2",
+                "quote": "La solicitud requiere cinco días de anticipación."
+              }
+            ],
+            "status": "omitted",
+            "answer_quote": null,
+            "rationale": "La respuesta generada no menciona el plazo de anticipación para solicitar la licencia."
+          }
+        ]
+      }
+    }
+  ]
+}
