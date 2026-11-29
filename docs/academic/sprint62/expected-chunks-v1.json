@@ -1,0 +1,2433 @@
+{
+  "schema_version": 1,
+  "dataset_hash": "77b106a325ecaa50316a8e042b5fbcda2ad5672852de2c5a92c5ffc1fd63c0be",
+  "corpus": {
+    "data/corpus/hr_policies.md": "1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee",
+    "data/corpus/it_manual.md": "65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777",
+    "data/corpus/finance_processes.md": "b8d558ced1f16eb5138f3609488edfb27ac83fa01e70a2764b47ba116f90ae99"
+  },
+  "definitions": {
+    "relevant_chunk_ids": "Every chunk with a positive source-span intersection with any mandatory evidence unit.",
+    "complete_chunk_ids": "Chunks containing the whole evidence unit individually.",
+    "partial_chunk_ids": "Positive intersections that do not contain the whole unit; not individually sufficient.",
+    "requires_union": "No individual chunk contains this unit; union of matching spans reconstructs it.",
+    "classical_recall_at_k": "Distinct retrieved relevant chunk IDs / all relevant chunk IDs for this question and strategy; abstain=null.",
+    "evidence_recall_at_k": "Mandatory evidence units reconstructed by union of retrieved spans / mandatory units; not classical ID recall."
+  },
+  "strategies": {
+    "fixed_size": {
+      "manifest": {
+        "chunk_count": 21,
+        "corpus_id": "323476aa7a52b95c5f93894fd0e400e7be9254894a2d2f9b013c14424a669e59",
+        "distance": "cosine",
+        "embedding": {
+          "dimensions": 768,
+          "document_task": "RETRIEVAL_DOCUMENT",
+          "max_input_tokens": 2048,
+          "max_utf8_bytes": 1024,
+          "model": "gemini-embedding-001",
+          "normalization": "l2-v1",
+          "provider": "google",
+          "query_task": "RETRIEVAL_QUERY",
+          "token_policy": "remote-count-v1",
+          "version": "1"
+        },
+        "enrichment_version": "source-domain-context-v1",
+        "parameters": [
+          [
+            "size_words",
+            80
+          ],
+          [
+            "overlap_words",
+            16
+          ]
+        ],
+        "pipeline_version": "1",
+        "records_hash": "efedc71fd0ce1405935feae9a0c7c9a7428c0533d3cea9de3e81ef26ddc8a721",
+        "strategy": "fixed_size",
+        "strategy_version": "2"
+      },
+      "chunks": [
+        {
+          "chunk_id": "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 0,
+          "end_char": 500,
+          "text_hash": "4a33d9d8e995601443061103de8224eb16d7b77ce2a41f893bebae69ab54fc82"
+        },
+        {
+          "chunk_id": "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 398,
+          "end_char": 882,
+          "text_hash": "69aa9a86eaaacb87349ef0bb2950f20cd77e0a8181928235eee38ffe04184f28"
+        },
+        {
+          "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 797,
+          "end_char": 1245,
+          "text_hash": "7203341bb70fc5ab3d6b2c61ae9dfd246205d9ff90c305e1ff37abdbd193e65a"
+        },
+        {
+          "chunk_id": "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 1170,
+          "end_char": 1670,
+          "text_hash": "7410d39de2b5e0d4f79bac1f394e492a56f4cd0dcf4aa4032de26773baf9da58"
+        },
+        {
+          "chunk_id": "chk_f4b128a3e98020e4422534a82ceec07c2039dca074ea5fd94305d5cc157156b1",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 1550,
+          "end_char": 2072,
+          "text_hash": "d279651018bef7edde3df8068c3460986807ad0cd638c8d6ef16109d5de1b93c"
+        },
+        {
+          "chunk_id": "chk_23e24c3a01a293b9dfcda4e090670351e7d8f87a2f7a94c8d153502e919bcb67",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 1975,
+          "end_char": 2457,
+          "text_hash": "7d766c34c6cc007cb257cda33d3f2f5218174890aa89beb85dfb44e23dacddbe"
+        },
+        {
+          "chunk_id": "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 2369,
+          "end_char": 2732,
+          "text_hash": "9fac17b5bb13f2cb9db67af171be9b446c2e364149e857a3c604ba22d15e46bf"
+        },
+        {
+          "chunk_id": "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 0,
+          "end_char": 454,
+          "text_hash": "2ca92a5e67aeb2fb2448945255a5e9b20d5065766aafc65565d28345672f2dff"
+        },
+        {
+          "chunk_id": "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 372,
+          "end_char": 823,
+          "text_hash": "fef2417c789c49f633a849380125244a83dbec1c33927632338042d9999245f3"
+        },
+        {
+          "chunk_id": "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 722,
+          "end_char": 1250,
+          "text_hash": "40adb9a05ea04d2c334fdb4d00ca991a0e770029376c07500f9a785bf8fd385a"
+        },
+        {
+          "chunk_id": "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 1134,
+          "end_char": 1627,
+          "text_hash": "2e230eccc0df1916cd32c07025e204204ca7a2007e928e8972bf5224a6182f94"
+        },
+        {
+          "chunk_id": "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 1556,
+          "end_char": 2014,
+          "text_hash": "dea192f83bbf72d95fabb5df722d13a09deca1dad33da57ed41025d596cdc225"
+        },
+        {
+          "chunk_id": "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 1929,
+          "end_char": 2431,
+          "text_hash": "b8cc10a6576a81dad85fb4f3525ad6fbd1a018d76b681194d5df2d47f53c1d35"
+        },
+        {
+          "chunk_id": "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 2338,
+          "end_char": 2712,
+          "text_hash": "d3478f6dc948b619a154c016165277740f1ff10209f887337aa2c329f4377242"
+        },
+        {
+          "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 0,
+          "end_char": 504,
+          "text_hash": "3e1fff9bfaf3df93334cbea94ba45f65f40b61d934a89e74848abc036cb0f676"
+        },
+        {
+          "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 406,
+          "end_char": 855,
+          "text_hash": "2c262240fc5b8e24eda32add510b7138958c9b7fb78cc6a208feafa0b2f3909c"
+        },
+        {
+          "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 772,
+          "end_char": 1241,
+          "text_hash": "4fff6cc00798cde756faa15149cd204c247443fc86652295cf75c6a6506aa152"
+        },
+        {
+          "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 1145,
+          "end_char": 1644,
+          "text_hash": "e82a9149b28a091f10728a19208ba47a75aa7cb3ffa071796c814ebe95a4e151"
+        },
+        {
+          "chunk_id": "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 1559,
+          "end_char": 2026,
+          "text_hash": "e8cc3ead29ff8fc9b5de1171148ab2a94754802d53022b6a284c7bef79458116"
+        },
+        {
+          "chunk_id": "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 1941,
+          "end_char": 2424,
+          "text_hash": "f793a9af28f95584f2e908427bb292a3785285a46cb209b569d64bc2072bb80e"
+        },
+        {
+          "chunk_id": "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 2323,
+          "end_char": 2735,
+          "text_hash": "c19b8c7f123e78f03b7bb780d0a6f82663bea93101287db7f0a2b5f5f8373d6c"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "HR01",
+          "question_sha256": "efae8d818ac0dff1c8fc3e6202bfedac748d04e0ecf33d34bcd4a950db9b532c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR01-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 68,
+              "end_char": 267,
+              "complete_chunk_ids": [
+                "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+                  "start_char": 68,
+                  "end_char": 267,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR02",
+          "question_sha256": "777b812016a53c9eb4b69876584933884f3920443066b516427334a07b9afac5",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR02-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 310,
+              "end_char": 383,
+              "complete_chunk_ids": [
+                "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+                  "start_char": 310,
+                  "end_char": 383,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR03",
+          "question_sha256": "34ebae97ae2ac7287a0e72cee9e065380cac0eec379c538e3e8cda44dcf5ff4a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+            "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR03-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 384,
+              "end_char": 415,
+              "complete_chunk_ids": [
+                "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+              ],
+              "partial_chunk_ids": [
+                "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+                  "start_char": 384,
+                  "end_char": 415,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+                  "start_char": 398,
+                  "end_char": 415,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR04",
+          "question_sha256": "bd81cce74eab9ad09c1072045cda1e9652ed32fd22316225bfae36bc6651f57d",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+            "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR04-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 494,
+              "end_char": 591,
+              "complete_chunk_ids": [
+                "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f"
+              ],
+              "partial_chunk_ids": [
+                "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb",
+                  "start_char": 494,
+                  "end_char": 500,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+                  "start_char": 494,
+                  "end_char": 591,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR05",
+          "question_sha256": "9aa2e80431bb0598ecfb28e9bd0b5b787293b0622dab9cc19574b91aacac637e",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR05-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 903,
+              "end_char": 1068,
+              "complete_chunk_ids": [
+                "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+                  "start_char": 903,
+                  "end_char": 1068,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR06",
+          "question_sha256": "ad493040c2db6be9613a95e0869d5fbf94c5fe4c4f32ea3c9b3f13cac2599137",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e",
+            "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR06-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 1111,
+              "end_char": 1279,
+              "complete_chunk_ids": [],
+              "partial_chunk_ids": [
+                "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+                "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+                  "start_char": 1111,
+                  "end_char": 1245,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e",
+                  "start_char": 1170,
+                  "end_char": 1279,
+                  "complete": false
+                }
+              ],
+              "requires_union": true
+            }
+          ]
+        },
+        {
+          "question_id": "HR07",
+          "question_sha256": "a342affe430d6d4cba8ec67386a7e2873984d9642772f86580daeb6e53df4924",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR07-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 1389,
+              "end_char": 1517,
+              "complete_chunk_ids": [
+                "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7743dd57ca6deb09d2103201671c6b936727f27a784abb84ec0b8275f473208e",
+                  "start_char": 1389,
+                  "end_char": 1517,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR08",
+          "question_sha256": "4deb66dc56597e4f6c0d82023d64df98e259b81a1cea6e99c1b973df842edac3",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_23e24c3a01a293b9dfcda4e090670351e7d8f87a2f7a94c8d153502e919bcb67",
+            "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR08-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 2309,
+              "end_char": 2457,
+              "complete_chunk_ids": [
+                "chk_23e24c3a01a293b9dfcda4e090670351e7d8f87a2f7a94c8d153502e919bcb67"
+              ],
+              "partial_chunk_ids": [
+                "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_23e24c3a01a293b9dfcda4e090670351e7d8f87a2f7a94c8d153502e919bcb67",
+                  "start_char": 2309,
+                  "end_char": 2457,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d",
+                  "start_char": 2369,
+                  "end_char": 2457,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT01",
+          "question_sha256": "4d31ff9b383fd466c5d93ccccb8ff78a2a28a40ec968632e4ec768e2eb66ce8c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT01-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 72,
+              "end_char": 185,
+              "complete_chunk_ids": [
+                "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0",
+                  "start_char": 72,
+                  "end_char": 185,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT02",
+          "question_sha256": "e161ea13bd09d16039972aef53e95cc4d78f2a54ed9344a46c4e787766dc8b3b",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+            "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT02-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 186,
+              "end_char": 390,
+              "complete_chunk_ids": [
+                "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0"
+              ],
+              "partial_chunk_ids": [
+                "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0",
+                  "start_char": 186,
+                  "end_char": 390,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+                  "start_char": 372,
+                  "end_char": 390,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT03",
+          "question_sha256": "fd0beb9e02debf89988e400710c0e04db5d7688eb66354c8ebfa1340295b2248",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+            "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT03-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 668,
+              "end_char": 756,
+              "complete_chunk_ids": [
+                "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114"
+              ],
+              "partial_chunk_ids": [
+                "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+                  "start_char": 668,
+                  "end_char": 756,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+                  "start_char": 722,
+                  "end_char": 756,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "IT03-e2",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 757,
+              "end_char": 866,
+              "complete_chunk_ids": [
+                "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448"
+              ],
+              "partial_chunk_ids": [
+                "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+                  "start_char": 757,
+                  "end_char": 823,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+                  "start_char": 757,
+                  "end_char": 866,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT04",
+          "question_sha256": "689a1c72e14e2451d255473b1493894d8268ea9fc71c33112d78d2ceaaebf6f4",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT04-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 902,
+              "end_char": 1058,
+              "complete_chunk_ids": [
+                "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+                  "start_char": 902,
+                  "end_char": 1058,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT05",
+          "question_sha256": "6fa3943d8b56808d7596d5c6eaedd095f97ecdcc41c075901cd7c17337b19c8a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+            "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT05-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1059,
+              "end_char": 1158,
+              "complete_chunk_ids": [
+                "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448"
+              ],
+              "partial_chunk_ids": [
+                "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_3a905039c965848759b65732552921378af8ab47a4db350172fb44f22d9f8448",
+                  "start_char": 1059,
+                  "end_char": 1158,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+                  "start_char": 1134,
+                  "end_char": 1158,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT06",
+          "question_sha256": "fb9b8b630761bdd0ea4abd6d424eab15bec839665f03847b67ef4d6f15d3fb38",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+            "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT06-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1478,
+              "end_char": 1595,
+              "complete_chunk_ids": [
+                "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d"
+              ],
+              "partial_chunk_ids": [
+                "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+                  "start_char": 1478,
+                  "end_char": 1595,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314",
+                  "start_char": 1556,
+                  "end_char": 1595,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT07",
+          "question_sha256": "d89c2f46b04977ed4fa28d3fceac8caf91853a6edc2d088b2e4248b8f159ba49",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+            "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT07-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1596,
+              "end_char": 1716,
+              "complete_chunk_ids": [
+                "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314"
+              ],
+              "partial_chunk_ids": [
+                "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d",
+                  "start_char": 1596,
+                  "end_char": 1627,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314",
+                  "start_char": 1596,
+                  "end_char": 1716,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT08",
+          "question_sha256": "cd9d3f3c856bf70ba8c4d52ec0cdb7aa19bad850a28a9680bfa79b560ed78a7a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0",
+            "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT08-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2303,
+              "end_char": 2462,
+              "complete_chunk_ids": [],
+              "partial_chunk_ids": [
+                "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83",
+                "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83",
+                  "start_char": 2303,
+                  "end_char": 2431,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0",
+                  "start_char": 2338,
+                  "end_char": 2462,
+                  "complete": false
+                }
+              ],
+              "requires_union": true
+            },
+            {
+              "evidence_id": "IT08-e2",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2463,
+              "end_char": 2608,
+              "complete_chunk_ids": [
+                "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_799a3f3099eaa7cf50c2e744c43a7efb13114675f0b9ed1419fc8f85cd2afcf0",
+                  "start_char": 2463,
+                  "end_char": 2608,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI01",
+          "question_sha256": "25cc3202c60142749e083587dcc10fce842d1b621368d78a0764edd0dca96a2c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI01-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 209,
+              "end_char": 282,
+              "complete_chunk_ids": [
+                "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+                  "start_char": 209,
+                  "end_char": 282,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI02",
+          "question_sha256": "86032f1cb95451bddcbfaed47bf964e17d9aff4dd68b483e8b7380572ce7cb65",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI02-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 283,
+              "end_char": 377,
+              "complete_chunk_ids": [
+                "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+                  "start_char": 283,
+                  "end_char": 377,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI03",
+          "question_sha256": "c406cf0f55b9047a02bb86406de830ac7fa548cd1176f62e4f14760d1685c300",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+            "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI03-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 378,
+              "end_char": 472,
+              "complete_chunk_ids": [
+                "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+              ],
+              "partial_chunk_ids": [
+                "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+                  "start_char": 378,
+                  "end_char": 472,
+                  "complete": true
+                },
+                {
+                  "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+                  "start_char": 406,
+                  "end_char": 472,
+                  "complete": false
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "FI03-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 473,
+              "end_char": 569,
+              "complete_chunk_ids": [
+                "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+              ],
+              "partial_chunk_ids": [
+                "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+                  "start_char": 473,
+                  "end_char": 504,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+                  "start_char": 473,
+                  "end_char": 569,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI04",
+          "question_sha256": "dcb4293510a5eb0ad6089abf91c7f625f2458cd305a99bddc6db594e747bd1fe",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI04-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 618,
+              "end_char": 743,
+              "complete_chunk_ids": [
+                "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+                  "start_char": 618,
+                  "end_char": 743,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI05",
+          "question_sha256": "b775b42c0c00374409b2ad9b517f1c621fc553ef57e14e159422ea51254a5e39",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+            "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI05-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 833,
+              "end_char": 949,
+              "complete_chunk_ids": [
+                "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16"
+              ],
+              "partial_chunk_ids": [
+                "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+                  "start_char": 833,
+                  "end_char": 855,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+                  "start_char": 833,
+                  "end_char": 949,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI06",
+          "question_sha256": "436b61307ff9310a9030b9b07bc16ba40b6338c7ffb206eb753caa8853cb54f3",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+            "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI06-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 991,
+              "end_char": 1144,
+              "complete_chunk_ids": [
+                "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+                  "start_char": 991,
+                  "end_char": 1144,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "FI06-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1145,
+              "end_char": 1270,
+              "complete_chunk_ids": [
+                "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601"
+              ],
+              "partial_chunk_ids": [
+                "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+                  "start_char": 1145,
+                  "end_char": 1241,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+                  "start_char": 1145,
+                  "end_char": 1270,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI07",
+          "question_sha256": "9e9a9a625a804b6fc8f4297d3e643faf4ecec86a937ec0180d9cd52e78a2a432",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI07-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1688,
+              "end_char": 1791,
+              "complete_chunk_ids": [
+                "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666",
+                  "start_char": 1688,
+                  "end_char": 1791,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI08",
+          "question_sha256": "f91b72266ccdaa6d5805941090047ef48f44e68856230d1369533f7dc5602f1e",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+            "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI08-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 2313,
+              "end_char": 2449,
+              "complete_chunk_ids": [],
+              "partial_chunk_ids": [
+                "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+                "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+                  "start_char": 2313,
+                  "end_char": 2424,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946",
+                  "start_char": 2323,
+                  "end_char": 2449,
+                  "complete": false
+                }
+              ],
+              "requires_union": true
+            },
+            {
+              "evidence_id": "FI08-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 2450,
+              "end_char": 2590,
+              "complete_chunk_ids": [
+                "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946",
+                  "start_char": 2450,
+                  "end_char": 2590,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX01",
+          "question_sha256": "6a3ec442bc42a76d87a818bf0c3631c8bf003fa6a15c572b394abec540b8ae92",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+            "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX01-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 2562,
+              "end_char": 2732,
+              "complete_chunk_ids": [
+                "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_e63749f20d6fa0105e6702165a1e0c39b44db02c273119b9b4986e2b8b1b450d",
+                  "start_char": 2562,
+                  "end_char": 2732,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "MX01-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1327,
+              "end_char": 1508,
+              "complete_chunk_ids": [
+                "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+                  "start_char": 1327,
+                  "end_char": 1508,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX02",
+          "question_sha256": "af0f60ce6394aa7880b13accf3bceabb8a61f41bd639b7c1ce7075311e68bbc7",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+            "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX02-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2049,
+              "end_char": 2262,
+              "complete_chunk_ids": [
+                "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83",
+                  "start_char": 2049,
+                  "end_char": 2262,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "MX02-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 209,
+              "end_char": 282,
+              "complete_chunk_ids": [
+                "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+                  "start_char": 209,
+                  "end_char": 282,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX03",
+          "question_sha256": "81825075c71725913bf8a345ff33520cb90925a34e46302e23f2de3f3614dcbd",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+            "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666",
+            "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+            "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX03-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 755,
+              "end_char": 902,
+              "complete_chunk_ids": [],
+              "partial_chunk_ids": [
+                "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+                "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_d0237cedd94813ae150ea59fb2e25e41f56a42c834c0247c1efbc0274d33073f",
+                  "start_char": 755,
+                  "end_char": 882,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+                  "start_char": 797,
+                  "end_char": 902,
+                  "complete": false
+                }
+              ],
+              "requires_union": true
+            },
+            {
+              "evidence_id": "MX03-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1983,
+              "end_char": 2127,
+              "complete_chunk_ids": [
+                "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214"
+              ],
+              "partial_chunk_ids": [
+                "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666"
+              ],
+              "intersections": [
+                {
+                  "chunk_id": "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666",
+                  "start_char": 1983,
+                  "end_char": 2026,
+                  "complete": false
+                },
+                {
+                  "chunk_id": "chk_1ee85cad7406f8585e34c9484d39d8109bd9a5eb164b622f27ab08173bf1a214",
+                  "start_char": 1983,
+                  "end_char": 2127,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "OO01",
+          "question_sha256": "0941290662a55fbb14c0b02543df088ab1e0cfe229c234b246fb5a24dc42bbeb",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        },
+        {
+          "question_id": "OO02",
+          "question_sha256": "996baa69ff1137ad9c222afd0cd69d72213232c27551b6270c3347539b8deed4",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        },
+        {
+          "question_id": "OO03",
+          "question_sha256": "34b3c2da418373287878b7f2bedcaded2907f143d61ca8953a2531f48fbfec5c",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        }
+      ]
+    },
+    "structure_aware": {
+      "manifest": {
+        "chunk_count": 18,
+        "corpus_id": "323476aa7a52b95c5f93894fd0e400e7be9254894a2d2f9b013c14424a669e59",
+        "distance": "cosine",
+        "embedding": {
+          "dimensions": 768,
+          "document_task": "RETRIEVAL_DOCUMENT",
+          "max_input_tokens": 2048,
+          "max_utf8_bytes": 1024,
+          "model": "gemini-embedding-001",
+          "normalization": "l2-v1",
+          "provider": "google",
+          "query_task": "RETRIEVAL_QUERY",
+          "token_policy": "remote-count-v1",
+          "version": "1"
+        },
+        "enrichment_version": "source-domain-context-v1",
+        "parameters": [],
+        "pipeline_version": "1",
+        "records_hash": "692ad67ee5711b7e659275e73b240b0f60f5d7e1e3b6d96836cfa59051ea5fe7",
+        "strategy": "structure_aware",
+        "strategy_version": "2"
+      },
+      "chunks": [
+        {
+          "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 0,
+          "end_char": 593,
+          "text_hash": "f247a514e72d7ee1cf7fe1ac8f42d6c2ab37b4c87ec764d483d57f5e4aa7a56d"
+        },
+        {
+          "chunk_id": "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 593,
+          "end_char": 1070,
+          "text_hash": "401207f51976a0e0dd1971bac1c85c0340e0a1a10209e21076235091f8267da7"
+        },
+        {
+          "chunk_id": "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 1070,
+          "end_char": 1629,
+          "text_hash": "5a2a876c779519ab5aa153e12391ce06b68da3f64fc600ae12ea21330b9a19ff"
+        },
+        {
+          "chunk_id": "chk_8ef19e2929a600b7921feed726d2dccfe20f3475defee03d6363dc35253988c6",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 1629,
+          "end_char": 2051,
+          "text_hash": "0faae775e89169817782c491853454fdd7c912db468ba448a35c29a99a612c61"
+        },
+        {
+          "chunk_id": "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 2051,
+          "end_char": 2459,
+          "text_hash": "856ada516cb34dad9814d4638118bff51eea41a2fc996233e7ef32dda4fbb8e1"
+        },
+        {
+          "chunk_id": "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b",
+          "source": "data/corpus/hr_policies.md",
+          "start_char": 2459,
+          "end_char": 2732,
+          "text_hash": "65cc2efa6321568063aca019981762313bb0377e9903e2984f087bb6a8a07eb0"
+        },
+        {
+          "chunk_id": "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 0,
+          "end_char": 392,
+          "text_hash": "e1bda38d97a402099fed1fc763d47debcc3f03ad4ab1399a3277e9c8879ba056"
+        },
+        {
+          "chunk_id": "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 392,
+          "end_char": 868,
+          "text_hash": "3aedce6cf51d97a856b814ffad8a75366511e55955fa19bcd7a297d1958e6fc2"
+        },
+        {
+          "chunk_id": "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 868,
+          "end_char": 1265,
+          "text_hash": "b5a1242040546c1d8a1c968ed1895d6bc810c12c77979bff61934399e2292e76"
+        },
+        {
+          "chunk_id": "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 1265,
+          "end_char": 1718,
+          "text_hash": "c120ea1cec3e64f8de3145cf4d53a16e1b43221f33e1eb3c32fbacd1896fae28"
+        },
+        {
+          "chunk_id": "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 1718,
+          "end_char": 2264,
+          "text_hash": "92cdf70931852f86df0e8d2764c883676d0ba3dded0f84030c58a7c60c28cc7b"
+        },
+        {
+          "chunk_id": "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd",
+          "source": "data/corpus/it_manual.md",
+          "start_char": 2264,
+          "end_char": 2712,
+          "text_hash": "21aacbfb0ecddde48d7177786677434a3747bf23b26235b2edbb6d484a49b4f4"
+        },
+        {
+          "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 0,
+          "end_char": 571,
+          "text_hash": "63bacd3616f72e1d53d7adc7fafba9877be568019e8414b65fbd86690199de38"
+        },
+        {
+          "chunk_id": "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 571,
+          "end_char": 951,
+          "text_hash": "795bdb3eb32ac9b7c0b9de153c771ae494f37d8e6cf815823e176b3f6aec10ea"
+        },
+        {
+          "chunk_id": "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 951,
+          "end_char": 1272,
+          "text_hash": "24e1d773d692e824d5477dff33c2515fafc1f37095f9ca82a8e7c916b2b84e4c"
+        },
+        {
+          "chunk_id": "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 1272,
+          "end_char": 1793,
+          "text_hash": "544b8127296f5e585a71cbd96dd518ee322c7f1082866f78c5e44e408a222682"
+        },
+        {
+          "chunk_id": "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 1793,
+          "end_char": 2274,
+          "text_hash": "36edd7c13c52573fce7ce0b56e0a3bdf1cdee923d6eadeaa67be74c0d74c2e7f"
+        },
+        {
+          "chunk_id": "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453",
+          "source": "data/corpus/finance_processes.md",
+          "start_char": 2274,
+          "end_char": 2735,
+          "text_hash": "722ba5e9ed42de3d9fee669060c42b5578dda75ddd299d9f5deb0eaed5611a50"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "HR01",
+          "question_sha256": "efae8d818ac0dff1c8fc3e6202bfedac748d04e0ecf33d34bcd4a950db9b532c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR01-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 68,
+              "end_char": 267,
+              "complete_chunk_ids": [
+                "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+                  "start_char": 68,
+                  "end_char": 267,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR02",
+          "question_sha256": "777b812016a53c9eb4b69876584933884f3920443066b516427334a07b9afac5",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR02-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 310,
+              "end_char": 383,
+              "complete_chunk_ids": [
+                "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+                  "start_char": 310,
+                  "end_char": 383,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR03",
+          "question_sha256": "34ebae97ae2ac7287a0e72cee9e065380cac0eec379c538e3e8cda44dcf5ff4a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR03-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 384,
+              "end_char": 415,
+              "complete_chunk_ids": [
+                "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+                  "start_char": 384,
+                  "end_char": 415,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR04",
+          "question_sha256": "bd81cce74eab9ad09c1072045cda1e9652ed32fd22316225bfae36bc6651f57d",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR04-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 494,
+              "end_char": 591,
+              "complete_chunk_ids": [
+                "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+                  "start_char": 494,
+                  "end_char": 591,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR05",
+          "question_sha256": "9aa2e80431bb0598ecfb28e9bd0b5b787293b0622dab9cc19574b91aacac637e",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR05-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 903,
+              "end_char": 1068,
+              "complete_chunk_ids": [
+                "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de",
+                  "start_char": 903,
+                  "end_char": 1068,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR06",
+          "question_sha256": "ad493040c2db6be9613a95e0869d5fbf94c5fe4c4f32ea3c9b3f13cac2599137",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR06-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 1111,
+              "end_char": 1279,
+              "complete_chunk_ids": [
+                "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773",
+                  "start_char": 1111,
+                  "end_char": 1279,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR07",
+          "question_sha256": "a342affe430d6d4cba8ec67386a7e2873984d9642772f86580daeb6e53df4924",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR07-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 1389,
+              "end_char": 1517,
+              "complete_chunk_ids": [
+                "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773",
+                  "start_char": 1389,
+                  "end_char": 1517,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "HR08",
+          "question_sha256": "4deb66dc56597e4f6c0d82023d64df98e259b81a1cea6e99c1b973df842edac3",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "HR08-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 2309,
+              "end_char": 2457,
+              "complete_chunk_ids": [
+                "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8",
+                  "start_char": 2309,
+                  "end_char": 2457,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT01",
+          "question_sha256": "4d31ff9b383fd466c5d93ccccb8ff78a2a28a40ec968632e4ec768e2eb66ce8c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT01-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 72,
+              "end_char": 185,
+              "complete_chunk_ids": [
+                "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e",
+                  "start_char": 72,
+                  "end_char": 185,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT02",
+          "question_sha256": "e161ea13bd09d16039972aef53e95cc4d78f2a54ed9344a46c4e787766dc8b3b",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT02-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 186,
+              "end_char": 390,
+              "complete_chunk_ids": [
+                "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e",
+                  "start_char": 186,
+                  "end_char": 390,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT03",
+          "question_sha256": "fd0beb9e02debf89988e400710c0e04db5d7688eb66354c8ebfa1340295b2248",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT03-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 668,
+              "end_char": 756,
+              "complete_chunk_ids": [
+                "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e",
+                  "start_char": 668,
+                  "end_char": 756,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "IT03-e2",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 757,
+              "end_char": 866,
+              "complete_chunk_ids": [
+                "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e",
+                  "start_char": 757,
+                  "end_char": 866,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT04",
+          "question_sha256": "689a1c72e14e2451d255473b1493894d8268ea9fc71c33112d78d2ceaaebf6f4",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT04-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 902,
+              "end_char": 1058,
+              "complete_chunk_ids": [
+                "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94",
+                  "start_char": 902,
+                  "end_char": 1058,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT05",
+          "question_sha256": "6fa3943d8b56808d7596d5c6eaedd095f97ecdcc41c075901cd7c17337b19c8a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT05-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1059,
+              "end_char": 1158,
+              "complete_chunk_ids": [
+                "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94",
+                  "start_char": 1059,
+                  "end_char": 1158,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT06",
+          "question_sha256": "fb9b8b630761bdd0ea4abd6d424eab15bec839665f03847b67ef4d6f15d3fb38",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT06-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1478,
+              "end_char": 1595,
+              "complete_chunk_ids": [
+                "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94",
+                  "start_char": 1478,
+                  "end_char": 1595,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT07",
+          "question_sha256": "d89c2f46b04977ed4fa28d3fceac8caf91853a6edc2d088b2e4248b8f159ba49",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT07-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 1596,
+              "end_char": 1716,
+              "complete_chunk_ids": [
+                "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94",
+                  "start_char": 1596,
+                  "end_char": 1716,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "IT08",
+          "question_sha256": "cd9d3f3c856bf70ba8c4d52ec0cdb7aa19bad850a28a9680bfa79b560ed78a7a",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "IT08-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2303,
+              "end_char": 2462,
+              "complete_chunk_ids": [
+                "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd",
+                  "start_char": 2303,
+                  "end_char": 2462,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "IT08-e2",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2463,
+              "end_char": 2608,
+              "complete_chunk_ids": [
+                "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd",
+                  "start_char": 2463,
+                  "end_char": 2608,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI01",
+          "question_sha256": "25cc3202c60142749e083587dcc10fce842d1b621368d78a0764edd0dca96a2c",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI01-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 209,
+              "end_char": 282,
+              "complete_chunk_ids": [
+                "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+                  "start_char": 209,
+                  "end_char": 282,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI02",
+          "question_sha256": "86032f1cb95451bddcbfaed47bf964e17d9aff4dd68b483e8b7380572ce7cb65",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI02-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 283,
+              "end_char": 377,
+              "complete_chunk_ids": [
+                "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+                  "start_char": 283,
+                  "end_char": 377,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI03",
+          "question_sha256": "c406cf0f55b9047a02bb86406de830ac7fa548cd1176f62e4f14760d1685c300",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI03-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 378,
+              "end_char": 472,
+              "complete_chunk_ids": [
+                "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+                  "start_char": 378,
+                  "end_char": 472,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "FI03-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 473,
+              "end_char": 569,
+              "complete_chunk_ids": [
+                "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+                  "start_char": 473,
+                  "end_char": 569,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI04",
+          "question_sha256": "dcb4293510a5eb0ad6089abf91c7f625f2458cd305a99bddc6db594e747bd1fe",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI04-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 618,
+              "end_char": 743,
+              "complete_chunk_ids": [
+                "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14",
+                  "start_char": 618,
+                  "end_char": 743,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI05",
+          "question_sha256": "b775b42c0c00374409b2ad9b517f1c621fc553ef57e14e159422ea51254a5e39",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI05-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 833,
+              "end_char": 949,
+              "complete_chunk_ids": [
+                "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14",
+                  "start_char": 833,
+                  "end_char": 949,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI06",
+          "question_sha256": "436b61307ff9310a9030b9b07bc16ba40b6338c7ffb206eb753caa8853cb54f3",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI06-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 991,
+              "end_char": 1144,
+              "complete_chunk_ids": [
+                "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592",
+                  "start_char": 991,
+                  "end_char": 1144,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "FI06-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1145,
+              "end_char": 1270,
+              "complete_chunk_ids": [
+                "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592",
+                  "start_char": 1145,
+                  "end_char": 1270,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI07",
+          "question_sha256": "9e9a9a625a804b6fc8f4297d3e643faf4ecec86a937ec0180d9cd52e78a2a432",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI07-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1688,
+              "end_char": 1791,
+              "complete_chunk_ids": [
+                "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562",
+                  "start_char": 1688,
+                  "end_char": 1791,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "FI08",
+          "question_sha256": "f91b72266ccdaa6d5805941090047ef48f44e68856230d1369533f7dc5602f1e",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "FI08-e1",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 2313,
+              "end_char": 2449,
+              "complete_chunk_ids": [
+                "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453",
+                  "start_char": 2313,
+                  "end_char": 2449,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "FI08-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 2450,
+              "end_char": 2590,
+              "complete_chunk_ids": [
+                "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453",
+                  "start_char": 2450,
+                  "end_char": 2590,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX01",
+          "question_sha256": "6a3ec442bc42a76d87a818bf0c3631c8bf003fa6a15c572b394abec540b8ae92",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b",
+            "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX01-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 2562,
+              "end_char": 2732,
+              "complete_chunk_ids": [
+                "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b",
+                  "start_char": 2562,
+                  "end_char": 2732,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "MX01-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1327,
+              "end_char": 1508,
+              "complete_chunk_ids": [
+                "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562",
+                  "start_char": 1327,
+                  "end_char": 1508,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX02",
+          "question_sha256": "af0f60ce6394aa7880b13accf3bceabb8a61f41bd639b7c1ce7075311e68bbc7",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+            "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX02-e1",
+              "source": "data/corpus/it_manual.md",
+              "start_char": 2049,
+              "end_char": 2262,
+              "complete_chunk_ids": [
+                "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b",
+                  "start_char": 2049,
+                  "end_char": 2262,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "MX02-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 209,
+              "end_char": 282,
+              "complete_chunk_ids": [
+                "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+                  "start_char": 209,
+                  "end_char": 282,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "MX03",
+          "question_sha256": "81825075c71725913bf8a345ff33520cb90925a34e46302e23f2de3f3614dcbd",
+          "expected_behavior": "answer",
+          "relevant_chunk_ids": [
+            "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae",
+            "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+          ],
+          "evidence": [
+            {
+              "evidence_id": "MX03-e1",
+              "source": "data/corpus/hr_policies.md",
+              "start_char": 755,
+              "end_char": 902,
+              "complete_chunk_ids": [
+                "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de",
+                  "start_char": 755,
+                  "end_char": 902,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            },
+            {
+              "evidence_id": "MX03-e2",
+              "source": "data/corpus/finance_processes.md",
+              "start_char": 1983,
+              "end_char": 2127,
+              "complete_chunk_ids": [
+                "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae"
+              ],
+              "partial_chunk_ids": [],
+              "intersections": [
+                {
+                  "chunk_id": "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae",
+                  "start_char": 1983,
+                  "end_char": 2127,
+                  "complete": true
+                }
+              ],
+              "requires_union": false
+            }
+          ]
+        },
+        {
+          "question_id": "OO01",
+          "question_sha256": "0941290662a55fbb14c0b02543df088ab1e0cfe229c234b246fb5a24dc42bbeb",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        },
+        {
+          "question_id": "OO02",
+          "question_sha256": "996baa69ff1137ad9c222afd0cd69d72213232c27551b6270c3347539b8deed4",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        },
+        {
+          "question_id": "OO03",
+          "question_sha256": "34b3c2da418373287878b7f2bedcaded2907f143d61ca8953a2531f48fbfec5c",
+          "expected_behavior": "abstain",
+          "relevant_chunk_ids": [],
+          "evidence": []
+        }
+      ]
+    }
+  }
+}

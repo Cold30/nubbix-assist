@@ -1,0 +1,21 @@
+{
+  "kind": "Exact public response reconstructed from saved real RAG run; not fake or new API output",
+  "question_id": "FI06",
+  "strategy": "structure_aware",
+  "mode": "hybrid",
+  "top_k": 3,
+  "generator_model": "gemini-3.5-flash-lite",
+  "source_report_sha256": "623120fb1a9b86eafb2648b0a3889dcbb3045d4f5f03999a04b2c789664aa984",
+  "source_projection": "academic/sprint64/sprint5b-evidence/sprint5b-results.json",
+  "response": {
+    "user_question": "¿Cuándo depositan el salario y cuándo puedo descargar el recibo?",
+    "system_answer": "El pago de haberes se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria. Los recibos de sueldo digitales están disponibles para su descarga en el portal de People el primer día hábil del mes posterior.",
+    "chunks_related": [
+      {
+        "chunk_id": "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592",
+        "source": "data/corpus/finance_processes.md",
+        "text": "## Fechas y Proceso de Cobro de Haberes\nEl pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.\nLos recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\n\n"
+      }
+    ]
+  }
+}

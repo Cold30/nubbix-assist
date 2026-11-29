@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28",
+  "base_commit": "02ad22ead10579df779ed5db609b5dce28a028ab",
+  "suite": {
+    "tests": 253,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "network": "socket connect/connect_ex/create_connection blocked",
+    "python_bytecode": false
+  },
+  "pip_check": "No broken requirements found.",
+  "git_diff_check_exit": 0,
+  "new_files_whitespace_check": true,
+  "corpus_patch_check_exit": 0,
+  "corpus_patch_applied": false,
+  "staging_empty": true,
+  "existing_files_changed": [
+    "README.md",
+    "src/nubbix_assist/generation_evaluation.py"
+  ],
+  "all_other_initial_tracked_files_and_corpus_bytes_preserved": true,
+  "historical_source_files_verified": {
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\archived-stages.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\attempts.jsonl": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\checkpoint.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\lineage.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\offline-verification.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\report.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\retry-archive-7034b1a702ed41c7801c69dede59e6ae.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\status.json": true,
+    "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\nubbix-assist-sprint5b-recovery-2026-11-27\\summary.md": true,
+    "C:\\Users\\Matias\\henry\\nubbix-assist\\data\\evaluation-reports\\sprint5b-benchmark-google-073b37c3f1b64aa8a4f060f8c62035ea\\checkpoint.json": true,
+    "C:\\Users\\Matias\\henry\\nubbix-assist\\data\\evaluation-reports\\sprint5b-benchmark-google-073b37c3f1b64aa8a4f060f8c62035ea\\report.json": true,
+    "C:\\Users\\Matias\\henry\\nubbix-assist\\data\\evaluation-reports\\sprint5b-benchmark-google-073b37c3f1b64aa8a4f060f8c62035ea\\summary.md": true
+  },
+  "historical_manifest_entries_verified": 14,
+  "index_check": "Both strategies verified on disposable Chroma copies; Fixed-size preflight verified again before run",
+  "new_vs_5b_implementation_hash_changes": [
+    "generation_evaluation.py"
+  ],
+  "legacy_resume_compatible": false,
+  "legacy_resume_reason": "generation_evaluation.py implementation hash changed",
+  "real_api_calls_executed": 0,
+  "new_query_vectors_imported": 30,
+  "new_fixed_size_rankings_prepared": 30,
+  "new_generations": 0,
+  "new_judgments": 0,
+  "historical_valid_judgments": 107,
+  "historical_applicable_judgments": 108,
+  "historical_complete": false
+}

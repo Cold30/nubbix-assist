@@ -1,0 +1,111 @@
+{
+  "decision": "All AI API executions ended by user; no further retries",
+  "corpus_permission": "Henry authorization to publish three original documents reported by project owner in Sprint 6.4",
+  "recovered_judgment": "hybrid/FI06/grounding",
+  "remaining_terminal_stages": [
+    "hybrid/FI03/grounding_validation",
+    "hybrid/FI04/grounding_validation",
+    "hybrid/FI07/coverage_validation",
+    "hybrid/MX02/grounding_validation",
+    "hybrid/OO02/grounding_validation"
+  ],
+  "fixed_judgments": {
+    "grounding": 23,
+    "coverage": 26,
+    "valid": 49,
+    "applicable": 54,
+    "complete": false
+  },
+  "three_configurations": {
+    "structure_hybrid": {
+      "valid": 54,
+      "applicable": 54
+    },
+    "structure_semantic": {
+      "valid": 53,
+      "applicable": 54
+    },
+    "fixed_hybrid": {
+      "valid": 49,
+      "applicable": 54
+    },
+    "valid_total": 156,
+    "applicable_total": 162,
+    "complete": false,
+    "note": "Counts unique final judgments; original Fixed-size run is not a fourth configuration"
+  },
+  "preserved_records": 192,
+  "invalidated_records_archived": 6,
+  "same_experimental_identity": true,
+  "source_original_checkpoint_sha256": "753351dea78681ff46fea741f1b8c0d9773362997304cb7d6275bc55c4544f20",
+  "source_final_checkpoint_sha256": "2649c7948ee7c246cf1302304e5782a38bb542fe220d351d9dfc6c85402549ef",
+  "archive_sha256": "bfdb7b367450193d9551b31d2c972d0c86f3742916b6fc7140388526cc5df165",
+  "original_journal_is_prefix": true,
+  "integrity": {
+    "read_only_preflight": true,
+    "checkpoint_state_hash": "542038dd0263273cad98bc0b74f45dd1868b34124ed322c0e78738158ea55755",
+    "checkpoint_file_sha256": "2649c7948ee7c246cf1302304e5782a38bb542fe220d351d9dfc6c85402549ef",
+    "report_file_sha256": "ca6a381e7824f0490a2927bf7546eeb2ad0af73f37e46c040a7711465250d176",
+    "experimental_identity_hash": "c3e71c00d3da5bb912f5c12b38ab7c2b0888a1522d722589150847a7db5d6026",
+    "prepared_stages_hash": "ba9560f6cd6b589080192dc6e70e6f0562e4f33f6b209c3ebaf4943c4eab4158",
+    "imported_vectors": 30,
+    "embeddings_identical_to_source": true,
+    "rankings_recomputed_and_equal": {
+      "fixed_size": 30,
+      "structure_aware": 30
+    },
+    "exact_rows_replayed": 60,
+    "aggregates_equal": true,
+    "journal_started": 90,
+    "journal_finished": 90,
+    "transport_starts": 90,
+    "attempts_by_task": {
+      "generation": 30,
+      "grounding": 32,
+      "coverage": 28
+    },
+    "http_codes": {
+      "None": 90
+    },
+    "minimum_transport_spacing_seconds": 6.7703962326049805,
+    "uncertain": [],
+    "identity_differences": {
+      "retrieval": {
+        "fixed": {
+          "strategy": "fixed_size",
+          "modes": [
+            "hybrid"
+          ],
+          "top_k": 3,
+          "candidate_k": 20,
+          "rrf_k": 60,
+          "bm25_k1": 1.5,
+          "bm25_b": 0.75,
+          "tokenizer": "unicode-nfc-casefold-technical-v1",
+          "parameters": {
+            "size_words": 80,
+            "overlap_words": 16
+          }
+        },
+        "structure": {
+          "strategy": "structure_aware",
+          "modes": [
+            "hybrid",
+            "semantic"
+          ],
+          "top_k": 3,
+          "candidate_k": 20,
+          "rrf_k": 60,
+          "bm25_k1": 1.5,
+          "bm25_b": 0.75,
+          "tokenizer": "unicode-nfc-casefold-technical-v1",
+          "parameters": {}
+        }
+      }
+    },
+    "implementation_hash_differences": [
+      "generation_evaluation.py"
+    ],
+    "evidence_files_preserved": 68
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "wheel": "nubbix_assist-0.1.0-py3-none-any.whl",
+  "sha256": "6920fb179d6407e0632ce111e9494174374f5880e0d54ec04bedd217c7769295",
+  "prompts": [
+    "coverage-judge-v1.md",
+    "coverage-judge-v2.md",
+    "grounding-judge-v1.md",
+    "grounding-judge-v2.md",
+    "rag-v1.md"
+  ],
+  "import_from_wheel_install": true,
+  "cli_help": true,
+  "corpus_secrets_indices_not_bundled_in_wheel": true,
+  "note": "Corpus is shipped in repository; CLI uses explicit/relative corpus-dir."
+}

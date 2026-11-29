@@ -283,11 +283,35 @@ def _code_hashes():
     return {p.name: digest(p.read_text(encoding="utf-8")) for p in sorted(root.glob("*.py"))}
 
 
+def evaluation_identity(dataset, docs, chunks, parameters, config, *, strategy,
+                        modes, questions, backend, generator_config, judge_config,
+                        max_attempts=1, top_k=3, candidate_k=20, rrf_k=60):
+    """Same experimental identity for evaluation and explicit offline preparation."""
+    identity = {"evaluator_version": VERSION, "backend": backend,
+        "quality_results": backend == "google", "corpus": dataset["corpus"],
+        "corpus_hash": digest(canonical(dataset["corpus"])), "dataset_hash": digest(canonical(dataset)),
+        "dataset_snapshot": dataset, "question_ids": [q["id"] for q in questions],
+        "retrieval": {"strategy": strategy, "modes": list(modes), "top_k": top_k,
+            "candidate_k": candidate_k, "rrf_k": rrf_k, "bm25_k1": 1.5, "bm25_b": .75,
+            "tokenizer": TOKENIZER_VERSION, "parameters": dict(parameters)},
+        "context": {"max_chunks": 5, "max_context_chars": 24000}, "embedding": config.identity(),
+        "generator": {"provider": "google", **asdict(generator_config)} if generator_config else
+                     {"provider": "fake", "model": "default-abstention-v1"},
+        "judge": {"provider": "google", **asdict(judge_config)} if judge_config else FakeJudge().identity(),
+        "prompt_versions": {"generator": PROMPT_VERSION, "grounding": GROUNDING_PROMPT, "coverage": COVERAGE_PROMPT},
+        "prompt_hashes": {v: digest(prompt(v)) for v in (PROMPT_VERSION, GROUNDING_PROMPT, COVERAGE_PROMPT)},
+        "implementation_hashes": _code_hashes(), "max_attempts": max_attempts,
+        "runtime": {"python": platform.python_version(), "packages": {p: version(p)
+                    for p in ("google-genai", "chromadb", "pydantic")}},
+        "manifest": json.loads(build_manifest(docs, chunks, strategy, parameters, config).to_json())}
+    return identity
+
+
 def evaluate(dataset, corpus_dir, output, *, modes=MODES, question_ids=None, backend="fake",
              allow_api=False, generator_model=None, judge_model=None, resume=False, max_attempts=1,
              index_dir=Path("data/indexes/chroma"), embedding_config=None,
-             top_k=3, candidate_k=20, rrf_k=60, size_words=80, overlap_words=16):
-    if (backend not in ("fake", "google") or not modes or len(set(modes)) != len(modes)
+             top_k=3, candidate_k=20, rrf_k=60, size_words=80, overlap_words=16, strategy="structure_aware"):
+    if (strategy not in ("fixed_size", "structure_aware") or backend not in ("fake", "google") or not modes or len(set(modes)) != len(modes)
             or any(m not in MODES for m in modes) or type(top_k) is not int or top_k <= 0
             or type(candidate_k) is not int or candidate_k < top_k
             or type(rrf_k) is not int or rrf_k < 0 or type(max_attempts) is not int or not 1 <= max_attempts <= 3):
@@ -300,7 +324,7 @@ def evaluate(dataset, corpus_dir, output, *, modes=MODES, question_ids=None, bac
             or set(question_ids) - {q["id"] for q in dataset["questions"]}):
         raise ValueError("unknown, duplicate or empty question subset")
     questions = [q for q in dataset["questions"] if question_ids is None or q["id"] in question_ids]
-    docs, chunks, parameters = prepare_chunks(corpus_dir, "structure_aware",
+    docs, chunks, parameters = prepare_chunks(corpus_dir, strategy,
         size_words=size_words, overlap_words=overlap_words)
     config = embedding_config or EmbeddingConfig()
     if backend == "fake":
@@ -308,23 +332,10 @@ def evaluate(dataset, corpus_dir, output, *, modes=MODES, question_ids=None, bac
     generator_config = GenerationConfig(model=generator_model) if backend == "google" else None
     judge_config = JudgeConfig(model=judge_model) if backend == "google" else None
     # SDK/env defaults never silently choose or change either experimental model.
-    identity = {"evaluator_version": VERSION, "backend": backend,
-        "quality_results": backend == "google", "corpus": dataset["corpus"],
-        "corpus_hash": digest(canonical(dataset["corpus"])), "dataset_hash": digest(canonical(dataset)),
-        "dataset_snapshot": dataset, "question_ids": [q["id"] for q in questions],
-        "retrieval": {"strategy": "structure_aware", "modes": list(modes), "top_k": top_k,
-            "candidate_k": candidate_k, "rrf_k": rrf_k, "bm25_k1": 1.5, "bm25_b": .75,
-            "tokenizer": TOKENIZER_VERSION, "parameters": dict(parameters)},
-        "context": {"max_chunks": 5, "max_context_chars": 24000}, "embedding": config.identity(),
-        "generator": {"provider": "google", **asdict(generator_config)} if generator_config else
-                     {"provider": "fake", "model": "default-abstention-v1"},
-        "judge": {"provider": "google", **asdict(judge_config)} if judge_config else FakeJudge().identity(),
-        "prompt_versions": {"generator": PROMPT_VERSION, "grounding": GROUNDING_PROMPT, "coverage": COVERAGE_PROMPT},
-        "prompt_hashes": {v: digest(prompt(v)) for v in (PROMPT_VERSION, GROUNDING_PROMPT, COVERAGE_PROMPT)},
-        "implementation_hashes": _code_hashes(), "max_attempts": max_attempts,
-        "runtime": {"python": platform.python_version(), "packages": {p: version(p)
-                    for p in ("google-genai", "chromadb", "pydantic")}},
-        "manifest": json.loads(build_manifest(docs, chunks, "structure_aware", parameters, config).to_json())}
+    identity = evaluation_identity(dataset, docs, chunks, parameters, config,
+        strategy=strategy, modes=modes, questions=questions, backend=backend,
+        generator_config=generator_config, judge_config=judge_config, max_attempts=max_attempts,
+        top_k=top_k, candidate_k=candidate_k, rrf_k=rrf_k)
     checkpoint = Checkpoint(output, identity, resume=resume)
     report = {**identity, "started_at": checkpoint.state["started_at"],
               "estimate": call_estimate(len(questions), sum(q["expected_behavior"] == "answer" for q in questions),
@@ -347,13 +358,13 @@ def evaluate(dataset, corpus_dir, output, *, modes=MODES, question_ids=None, bac
                 raise ValueError("existing index directory required")
             store = ChromaVectorStore(index_dir)
             resources.callback(store.close)
-            if not store.is_current(build_manifest(docs, chunks, "structure_aware", parameters, config)):
-                raise ValueError("compatible existing structure-aware index required")
+            if not store.is_current(build_manifest(docs, chunks, strategy, parameters, config)):
+                raise ValueError("compatible existing selected-strategy index required")
             load_local_env()
             provider = GoogleEmbeddingProvider(config)
             resources.callback(provider.close)
             cache = PersistentQueryCache(provider, checkpoint)
-            semantic = SemanticRetriever(IndexingService(cache, store), corpus_dir, "structure_aware",
+            semantic = SemanticRetriever(IndexingService(cache, store), corpus_dir, strategy,
                 size_words=size_words, overlap_words=overlap_words)
             generator = GoogleGenerationProvider(generator_config)
             resources.callback(generator.close)
@@ -384,7 +395,7 @@ def export_report(report, output):
         f"Prompts: {canonical(report['prompt_versions'])}", "",
         "Fake results demonstrate plumbing only. Null scores are undefined or unavailable.", ""]
     for exp in report["experiments"]:
-        lines += [f"## structure_aware + {exp['mode']}", "", "```json",
+        lines += [f"## {report['retrieval']['strategy']} + {exp['mode']}", "", "```json",
                   json.dumps(exp["aggregate"], ensure_ascii=False, indent=2), "```", ""]
         for row in exp["questions"]:
             lines += [f"### {row['question_id']}", "", row["question"], "", "```json",
@@ -399,6 +410,7 @@ def main(argv=None):
     parser.add_argument("--dataset", type=Path, default=Path("data/golden/retrieval-v1.json"))
     parser.add_argument("--corpus-dir", type=Path, default=Path("data/corpus"))
     parser.add_argument("--index-dir", type=Path, default=Path("data/indexes/chroma"))
+    parser.add_argument("--strategy", choices=("fixed_size", "structure_aware"), default="structure_aware")
     parser.add_argument("--modes", nargs="+", choices=MODES, default=list(MODES))
     parser.add_argument("--question-ids", nargs="+")
     parser.add_argument("--backend", choices=("fake", "google"), default="fake")
@@ -438,7 +450,7 @@ def main(argv=None):
             judge_model=args.judge_model, resume=args.resume, max_attempts=args.max_attempts,
             index_dir=args.index_dir, embedding_config=EmbeddingConfig(dimensions=args.dimensions,
                 token_policy=args.token_policy), top_k=args.top_k, candidate_k=args.candidate_k,
-            rrf_k=args.rrf_k, size_words=args.size_words, overlap_words=args.overlap_words)
+            rrf_k=args.rrf_k, size_words=args.size_words, overlap_words=args.overlap_words, strategy=args.strategy)
         print(output)
         return 2 if any(e["aggregate"]["technical_failures"] for e in report["experiments"]) else 0
     except (ValueError, OSError, RuntimeError, KeyError) as exc:

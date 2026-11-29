@@ -1,0 +1,7 @@
+# Preserve exact bytes of authorized originals and new hashed evidence.
+/data/corpus/hr_policies.md -text
+/data/corpus/it_manual.md -text
+/data/corpus/finance_processes.md -text
+/docs/academic/** -text
+/scripts/sprint62_benchmark.py -text
+/scripts/sprint62_artifacts.py -text

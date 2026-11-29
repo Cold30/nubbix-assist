@@ -1,0 +1,3588 @@
+{
+  "kind": "final metric projection; not original report",
+  "report_sha256": "623120fb1a9b86eafb2648b0a3889dcbb3045d4f5f03999a04b2c789664aa984",
+  "identity": {
+    "evaluator_version": "generation-eval-v1",
+    "backend": "google",
+    "quality_results": true,
+    "corpus_hash": "70f41fdab2bd2a67f64584bd13538f8d41a0ad1a93fab84299b2466a798c01b2",
+    "dataset_hash": "77b106a325ecaa50316a8e042b5fbcda2ad5672852de2c5a92c5ffc1fd63c0be",
+    "question_ids": [
+      "HR01",
+      "HR02",
+      "HR03",
+      "HR04",
+      "HR05",
+      "HR06",
+      "HR07",
+      "HR08",
+      "IT01",
+      "IT02",
+      "IT03",
+      "IT04",
+      "IT05",
+      "IT06",
+      "IT07",
+      "IT08",
+      "FI01",
+      "FI02",
+      "FI03",
+      "FI04",
+      "FI05",
+      "FI06",
+      "FI07",
+      "FI08",
+      "MX01",
+      "MX02",
+      "MX03",
+      "OO01",
+      "OO02",
+      "OO03"
+    ],
+    "retrieval": {
+      "strategy": "structure_aware",
+      "modes": [
+        "hybrid",
+        "semantic"
+      ],
+      "top_k": 3,
+      "candidate_k": 20,
+      "rrf_k": 60,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75,
+      "tokenizer": "unicode-nfc-casefold-technical-v1",
+      "parameters": {}
+    },
+    "context": {
+      "max_chunks": 5,
+      "max_context_chars": 24000
+    },
+    "embedding": {
+      "provider": "google",
+      "model": "gemini-embedding-001",
+      "dimensions": 768,
+      "document_task": "RETRIEVAL_DOCUMENT",
+      "query_task": "RETRIEVAL_QUERY",
+      "version": "1",
+      "normalization": "l2-v1",
+      "max_input_tokens": 2048,
+      "max_utf8_bytes": 1024,
+      "token_policy": "remote-count-v1"
+    },
+    "generator": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 1.0,
+      "max_output_tokens": 4096,
+      "timeout_ms": 60000
+    },
+    "judge": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "max_output_tokens": 8192,
+      "timeout_ms": 60000
+    },
+    "prompt_versions": {
+      "generator": "rag-v1",
+      "grounding": "grounding-judge-v2",
+      "coverage": "coverage-judge-v2"
+    },
+    "prompt_hashes": {
+      "rag-v1": "a15dd79b0e8f76e4dadad73a399ddb14267f68a8f5c296911136f3c20c066cc9",
+      "grounding-judge-v2": "7f0a3052839289cd57c6d03c09c8e16d1668f46176ae8c61f01c483dd6c9a869",
+      "coverage-judge-v2": "086e1a9b22d97d7aad61adf8e25dde6fa05faec184ebfee2c28baa8adc99ce4f"
+    },
+    "implementation_hashes": {
+      "__init__.py": "7c7e4148bd12278f731c83fd2a88bb84976e27877b41e0e2dbbaf204dc64ad22",
+      "bootstrap.py": "3c4a7b5369cb4c0289367d93edb2ef927fafc57658708cb378f6eb1a42370c73",
+      "chunk_preparation.py": "8ace362ba03b0b48492a259b404979a8bbb99188da7cfd9a8028fe20a8a361a8",
+      "chunking.py": "ed0066307ba63ee8668c6c011d3354690beb182a349fbc7beb5063f28e5ddadd",
+      "cli.py": "3ac166f2e804be51700a2dde76ab75664f9e64160fd1d040aea8573b2a8b294c",
+      "context.py": "18a5657b81143a011debb0dc56d14d8a629adfdeca21581bd8a94f2d5d791c7e",
+      "corpus.py": "699e877621c9cd2e162891a52c3883a4c5518fd667a1caa174fe291d058427c9",
+      "diagnose_generation.py": "cc92e3a470e884749e7995691a1d6dbd9a9209836674a1ffca2f0a833a27d265",
+      "embeddings.py": "d85a6d43ec8f926a1929d3fbd0a552f41b928316f4a7e223183ef288ef113a09",
+      "evaluation.py": "153297a56c58e8392bac42197a65f67efb2d424dd68ddf13e3ec48853bc8cb17",
+      "generation.py": "08a75756ae596ef20fe869320e1009f2f968fc4723b87d106e600ac8f0631f13",
+      "generation_evaluation.py": "2e7ad1a8fdcdda4bea101dced01fc4ca28c3529bbf7b93d84f308b0b4f3692b3",
+      "generation_metrics.py": "7b1ded2113852017c5f142d89ffae47f91b9458444b64129199606c040f8c186",
+      "index_schema.py": "8c52b61fedc12382f0221f4c6f58069d96824b87632aac10b14007903a6d8bb6",
+      "indexing.py": "3784c95c702bb6c0179397010e68b2fa327fe67548308fba71cde19d3899799d",
+      "inspect_chunks.py": "c594fff7ccec04183f2d9fe85905060da05eb3bb0ffbd1ffe28a2564b74e4f09",
+      "judge_pilot.py": "f756a347fb25a4a493955b58966e271ce71f5d842e2ef6a4d09ffe886efae792",
+      "judging.py": "32b35cf40b2950725bfccf8c05fca2fb15de4d31a6ee7b099dbf15b8f921c05b",
+      "models.py": "36cc42502cf019886ca18142f69715a3402536d757c3bc1137563ca0149a54c3",
+      "rag.py": "d654e5ccd4726333c72db93fbf36fac7c0a2f96af190eb91d1a3fdd2b12a4594",
+      "rag_models.py": "f622ae07de24e6fba9b0885a6c3b3624fa88a04ed57389dec4a98d6ee4a7b371",
+      "retrieval.py": "8669b180d0ab0d13ffaa315a6461c0028af04909285d0a20df5c0b26b174e59e",
+      "vector_store.py": "d870b1f319437256712695e44d7c43a3fc74e1cf0cb8ba51d06977df33c20f67"
+    },
+    "max_attempts": 1,
+    "runtime": {
+      "python": "3.13.2",
+      "packages": {
+        "google-genai": "3.6.1",
+        "chromadb": "1.5.9",
+        "pydantic": "2.14.4"
+      }
+    }
+  },
+  "status": {
+    "derived": true,
+    "updated_at_utc": "2026-11-27T03:43:29.045902+00:00",
+    "pending_error_events": 0,
+    "terminal_error_events": 1,
+    "complete": false,
+    "remaining_call_upper_bound_no_retries": {
+      "generation": 0,
+      "judge": 1
+    },
+    "attempt_count_note": "Includes durable reservations; unresolved crashes may have consumed a call. Retried validation raws remain archived.",
+    "uncertain_attempts": []
+  },
+  "aggregate": {
+    "hybrid": {
+      "questions": 30,
+      "generation_successes": 30,
+      "technical_failures": 0,
+      "technical_error_events": 0,
+      "structural_citation_validity": {
+        "numerator": 30,
+        "denominator": 30,
+        "value": 1.0
+      },
+      "invented_reference_occurrences": 0,
+      "duplicate_reference_occurrences": 0,
+      "irrelevant_citation_pairs": 5,
+      "claims_without_supporting_citation": 0,
+      "groundedness": {
+        "micro": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "answer_coverage": {
+        "micro": {
+          "numerator": 50,
+          "denominator": 50,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "citation_pair_support": {
+        "micro": {
+          "numerator": 40,
+          "denominator": 45,
+          "value": 0.8888888888888888
+        },
+        "macro": {
+          "value": 0.9537037037037037,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "citation_relevance": {
+        "micro": {
+          "numerator": 30,
+          "denominator": 30,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "claim_citation_coverage": {
+        "micro": {
+          "numerator": 39,
+          "denominator": 39,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "abstain_population": {
+        "total": 3,
+        "evaluated": 3,
+        "generation_failures": 0
+      },
+      "correct_abstention": {
+        "numerator": 3,
+        "denominator": 3,
+        "value": 1.0
+      },
+      "inappropriate_answer": {
+        "numerator": 0,
+        "denominator": 3,
+        "value": 0.0
+      },
+      "answer_population": {
+        "total": 27,
+        "evaluated": 27,
+        "generation_failures": 0
+      },
+      "false_abstention": {
+        "numerator": 0,
+        "denominator": 27,
+        "value": 0.0
+      },
+      "answered": {
+        "numerator": 27,
+        "denominator": 27,
+        "value": 1.0
+      }
+    },
+    "semantic": {
+      "questions": 30,
+      "generation_successes": 30,
+      "technical_failures": 1,
+      "technical_error_events": 1,
+      "structural_citation_validity": {
+        "numerator": 30,
+        "denominator": 30,
+        "value": 1.0
+      },
+      "invented_reference_occurrences": 0,
+      "duplicate_reference_occurrences": 0,
+      "irrelevant_citation_pairs": 5,
+      "claims_without_supporting_citation": 0,
+      "groundedness": {
+        "micro": {
+          "numerator": 38,
+          "denominator": 38,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 26
+        },
+        "not_applicable_or_failed": 4
+      },
+      "answer_coverage": {
+        "micro": {
+          "numerator": 51,
+          "denominator": 51,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 27
+        },
+        "not_applicable_or_failed": 3
+      },
+      "citation_pair_support": {
+        "micro": {
+          "numerator": 39,
+          "denominator": 44,
+          "value": 0.8863636363636364
+        },
+        "macro": {
+          "value": 0.9519230769230769,
+          "denominator": 26
+        },
+        "not_applicable_or_failed": 4
+      },
+      "citation_relevance": {
+        "micro": {
+          "numerator": 29,
+          "denominator": 29,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 26
+        },
+        "not_applicable_or_failed": 4
+      },
+      "claim_citation_coverage": {
+        "micro": {
+          "numerator": 38,
+          "denominator": 38,
+          "value": 1.0
+        },
+        "macro": {
+          "value": 1.0,
+          "denominator": 26
+        },
+        "not_applicable_or_failed": 4
+      },
+      "abstain_population": {
+        "total": 3,
+        "evaluated": 3,
+        "generation_failures": 0
+      },
+      "correct_abstention": {
+        "numerator": 3,
+        "denominator": 3,
+        "value": 1.0
+      },
+      "inappropriate_answer": {
+        "numerator": 0,
+        "denominator": 3,
+        "value": 0.0
+      },
+      "answer_population": {
+        "total": 27,
+        "evaluated": 27,
+        "generation_failures": 0
+      },
+      "false_abstention": {
+        "numerator": 0,
+        "denominator": 27,
+        "value": 0.0
+      },
+      "answered": {
+        "numerator": 27,
+        "denominator": 27,
+        "value": 1.0
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "HR01",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR02",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR03",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR04",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR05",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR06",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 3,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR07",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR08",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT01",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT02",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT03",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT04",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT05",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT06",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT07",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT08",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI01",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI02",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI03",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI04",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI05",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI06",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI07",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI08",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX01",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 1,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562",
+          "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX02",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 3,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b",
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX03",
+      "mode": "hybrid",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 4,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae",
+          "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO01",
+      "mode": "hybrid",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO02",
+      "mode": "hybrid",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO03",
+      "mode": "hybrid",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR01",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR02",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR03",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [
+        {
+          "stage": "semantic/HR03/grounding_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "context_quote_mismatch",
+          "validation_path": "claims[0].evidence[0].quote"
+        }
+      ],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR04",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR05",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR06",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 3,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR07",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_e51333883471ac90347cbb9839e1b3fd79b00d3cb0dee34f8af826a249ace773"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "HR08",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_21b3123e6ef69a29293c4ff88d2e1e68b99269d9dc87f95685824e64d2b163f8"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT01",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT02",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_269d0e971671a76c5cc6f123065ae99f50e2ed05148dbf2e395bcb656638083e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT03",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_1d80518fd5c3698a8472e31b06ddc0fcd1b59dd3ccc0ad4b22c8f75ecbcad55e"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT04",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT05",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_87379eef4e1aa0daf644f255186810a74d6f23f7122dab3a3cde1097a94eba94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT06",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT07",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "IT08",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI01",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI02",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI03",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 3,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI04",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI05",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_0fc545c8f925901dffe220d6d8df1d240b68a66e33d46ffe41204624f88d1a14"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI06",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_f0fef81cc9793117a7352108556fb74cc3c9e4b9136190c6c38352de358a9592"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI07",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 1,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 1,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "FI08",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_relevance": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 0,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_97bad7a0eced3907710158be0bfd19df050543cbd11b9527ef545648347f6453"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX01",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 3,
+          "denominator": 4,
+          "value": 0.75
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 1,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 2,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_a276a1618d3bdf137ac16cf223b1994f78545977bb8a9f63ce8104439df4f562",
+          "chk_211a2977a9dea5ed400368d042bcb1ebe039a86e49d751106d7ba81744f7d76b"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX02",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 3,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_04b8495594ae79e9fe221e645388c3dbafe24dac1185cc7f5f6737e2712cdadb",
+          "chk_3644373b7125bcc4a1635848c57b84db9a07146524dc75cd01af9bc0037b7e3b"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "MX03",
+      "mode": "semantic",
+      "expected_behavior": "answer",
+      "abstained": false,
+      "abstention_result": "answered",
+      "metrics": {
+        "groundedness": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "answer_coverage": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "citation_pair_support": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        },
+        "citation_relevance": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_citation_coverage": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "claim_counts": {
+          "supported": 2,
+          "contradicted": 0,
+          "unsupported": 0
+        },
+        "irrelevant_citation_pairs": 2,
+        "claims_without_supporting_citation": 0,
+        "unit_counts": {
+          "included": 4,
+          "omitted": 0,
+          "incorrect": 0
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [
+          "chk_371606809c407cfd4d64311a44efa325f4c0f9300f3e8ab14f53bbf4db52ffae",
+          "chk_9b64eacfa09d483a3c720ae5303444cc159dfcf0a5a7f88e1a9413cc08a717de"
+        ],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO01",
+      "mode": "semantic",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO02",
+      "mode": "semantic",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    },
+    {
+      "question_id": "OO03",
+      "mode": "semantic",
+      "expected_behavior": "abstain",
+      "abstained": true,
+      "abstention_result": "correct_abstention",
+      "metrics": {
+        "groundedness": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "answer_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_pair_support": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "citation_relevance": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "claim_citation_coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        }
+      },
+      "errors": [],
+      "structural_citations": {
+        "valid": true,
+        "cited_ids": [],
+        "invented_ids": [],
+        "duplicate_ids": 0
+      }
+    }
+  ],
+  "valid_judgments": {
+    "grounding": 53,
+    "coverage": 54
+  },
+  "valid_total": 107,
+  "applicable_total": 108
+}

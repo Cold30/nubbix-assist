@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-28",
+  "scope": "Current tracked and nonignored untracked delivery files; not entire Git history",
+  "selected_files_scanned": 126,
+  "secret_patterns_checked": [
+    "google_api_key",
+    "github_token",
+    "private_key"
+  ],
+  "local_gemini_key_value_checked_without_disclosure": true,
+  "secret_findings": [],
+  "env_and_preexisting_indices_reports_excluded": true,
+  "git_diff_check_exit": 0,
+  "new_files_whitespace_check": true,
+  "staging_empty": true,
+  "corpus_sha256": {
+    "data/corpus/hr_policies.md": "1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee",
+    "data/corpus/it_manual.md": "65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777",
+    "data/corpus/finance_processes.md": "b8d558ced1f16eb5138f3609488edfb27ac83fa01e70a2764b47ba116f90ae99"
+  },
+  "corpus_exceptions_applied": true,
+  "public_repository": {
+    "url": "https://github.com/Cold30/nubbix-assist",
+    "visibility": "public",
+    "source": "GitHub connector get_repo, verified 2026-11-28"
+  },
+  "preserved_original_source_files": true,
+  "preserved_records": 192,
+  "real_ai_api_calls_this_closure": 0,
+  "retries_proposed": false,
+  "source_changes_this_closure": [
+    ".gitignore",
+    ".gitattributes",
+    "README.md",
+    "docs/academic/sprint64/"
+  ],
+  "production_python_prompts_validators_unchanged_this_closure": true,
+  "line_endings": {
+    "core_autocrlf": true,
+    "new_evidence_and_corpus_protected_by_scoped_minus_text": true,
+    "historical_5b_snapshot_verified": true,
+    "historical_originals_not_renormalized": true
+  },
+  "vector_checksum_observation": {
+    "temporary_copy_only": true,
+    "normalized_vector_inversion_accepted_by_manifest": true,
+    "severity": "P2",
+    "original_index_unchanged": true
+  }
+}

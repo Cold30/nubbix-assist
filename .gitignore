@@ -21,9 +21,12 @@ dist/
 .coverage
 htmlcov/
 
-# Corpus: mantener local hasta revisar permisos de redistribución
+# Corpus original: redistribucion autorizada por Henry; excepciones explicitas
 /data/corpus/*
 !/data/corpus/README.md
+!/data/corpus/hr_policies.md
+!/data/corpus/it_manual.md
+!/data/corpus/finance_processes.md
 
 # Datos derivados, índices y almacenamiento local
 /data/processed/

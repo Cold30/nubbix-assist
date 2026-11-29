@@ -1,0 +1,269 @@
+{
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "package_import": "C:\\Users\\Matias\\Documents\\ChatGPT\\AI Engineering Lab\\work\\sprint64-audit\\delivery\\src\\nubbix_assist\\__init__.py",
+  "suite": {
+    "tests": 253,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "network_blocked_in_parent_and_children": true
+  },
+  "prompts": [
+    "coverage-judge-v1.md",
+    "coverage-judge-v2.md",
+    "grounding-judge-v1.md",
+    "grounding-judge-v2.md",
+    "rag-v1.md"
+  ],
+  "console_entrypoint": 0,
+  "pip_check": "No broken requirements found.",
+  "network": "blocked for tests and functional flow",
+  "initial_existing_indices": false,
+  "initial_existing_reports": false,
+  "env_file_present": false,
+  "fake_flow": {
+    "both_strategies": true,
+    "indexed": [
+      {
+        "collection": "nubbix_fixed_size_v2",
+        "chunks": 21,
+        "reused": false
+      },
+      {
+        "collection": "nubbix_structure_aware_v2",
+        "chunks": 18,
+        "reused": false
+      }
+    ],
+    "retrieval_configurations": 6,
+    "quality_results": false,
+    "positive_scripted_answer": {
+      "user_question": "matrimonio",
+      "system_answer": "La licencia por matrimonio es de 10 días corridos.",
+      "chunks_related": [
+        {
+          "chunk_id": "chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7",
+          "source": "data/corpus/hr_policies.md",
+          "text": "# Políticas de Recursos Humanos - Nubbix\n\n## Licencias y Vacaciones\nTodos los empleados con más de 6 meses en Nubbix tienen derecho a 14 días corridos de vacaciones anuales. Las solicitudes deben ingresarse en el portal de People con al menos 15 días de anticipación.\nExisten licencias especiales remuneradas:\n- Nacimiento o adopción: 15 días corridos para el progenitor no gestante.\n- Matrimonio: 10 días corridos.\n- Fallecimiento de familiar directo (padres, hijos, cónyuge): 3 días hábiles.\n- Días por estudio: Hasta 10 días al año para exámenes universitarios (máximo 2 días por examen).\n\n"
+        }
+      ]
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--help"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "usage: cli.py [-h] [--corpus-dir CORPUS_DIR] [--index-dir INDEX_DIR]\n              [--provider {google,fake}] [--dimensions DIMENSIONS]\n              [--token-policy {utf8-budget-v1,remote-count-v1}]\n              {index,inspect,query,smoke-google,ask,smoke-rag-google} ...\n\nExplicit local ingestion, collection inspection and vector search commands.\n\npositional arguments:\n  {index,inspect,query,smoke-google,ask,smoke-rag-google}\n    index               embed and persist selected strategies\n    inspect             inspect local collections without API calls or\n                        credentials\n    query               embed a question and retrieve source evidence\n    smoke-google        OPTIONAL: real Google requests in a temporary index\n    ask                 RAG answer\n    smoke-rag-google    OPTIONAL: real retrieval and generation, existing\n                        index only\n\noptions:\n  -h, --help            show this help message and exit\n  --corpus-dir CORPUS_DIR\n  --index-dir INDEX_DIR\n  --provider {google,fake}\n  --dimensions DIMENSIONS\n  --token-policy {utf8-budget-v1,remote-count-v1}\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.inspect_chunks"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\n  \"fixed_size\": {\n    \"total_chunks\": 21,\n    \"documents\": [\n      {\n        \"source\": \"data/corpus/hr_policies.md\",\n        \"document_hash\": \"1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee\",\n        \"words\": 443,\n        \"chunks\": 7,\n        \"chunk_words\": [\n          80,\n          80,\n          80,\n          80,\n          80,\n          80,\n          59\n        ]\n      },\n      {\n        \"source\": \"data/corpus/it_manual.md\",\n        \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n        \"words\": 449,\n        \"chunks\": 7,\n        \"chunk_words\": [\n          80,\n          80,\n          80,\n          80,\n          80,\n          80,\n          65\n        ]\n      },\n      {\n        \"source\": \"data/corpus/finance_processes.md\",\n        \"document_hash\": \"b8d558ced1f16eb5138f3609488edfb27ac83fa01e70a2764b47ba116f90ae99\",\n        \"words\": 448,\n        \"chunks\": 7,\n        \"chunk_words\": [\n          80,\n          80,\n          80,\n          80,\n          80,\n          80,\n          64\n        ]\n      }\n    ]\n  },\n  \"structure_aware\": {\n    \"total_chunks\": 18,\n    \"documents\": [\n      {\n        \"source\": \"data/corpus/hr_policies.md\",\n        \"document_hash\": \"1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee\",\n        \"words\": 443,\n        \"chunks\": 6,\n        \"chunk_words\": [\n          95,\n          81,\n          89,\n          66,\n          69,\n          43\n        ]\n      },\n      {\n        \"source\": \"data/corpus/it_manual.md\",\n        \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n        \"words\": 449,\n        \"chunks\": 6,\n        \"chunk_words\": [\n          68,\n          84,\n          57,\n          75,\n          89,\n          76\n        ]\n      },\n      {\n        \"source\": \"data/corpus/finance_processes.md\",\n        \"document_hash\": \"b8d558ced1f16eb5138f3609488edfb27ac83fa01e70a2764b47ba116f90ae99\",\n        \"words\": 448,\n        \"chunks\": 6,\n        \"chunk_words\": [\n          93,\n          66,\n          54,\n          82,\n          82,\n          71\n        ]\n      }\n    ]\n  }\n}\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--provider",
+        "fake",
+        "--dimensions",
+        "128",
+        "--index-dir",
+        "data/indexes/sprint64-offline",
+        "index",
+        "--strategy",
+        "both"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[\n  {\n    \"collection\": \"nubbix_fixed_size_v2\",\n    \"chunks\": 21,\n    \"reused\": false\n  },\n  {\n    \"collection\": \"nubbix_structure_aware_v2\",\n    \"chunks\": 18,\n    \"reused\": false\n  }\n]\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--provider",
+        "fake",
+        "--dimensions",
+        "128",
+        "--index-dir",
+        "data/indexes/sprint64-offline",
+        "query",
+        "matrimonio",
+        "--strategy",
+        "fixed_size",
+        "--mode",
+        "hybrid",
+        "--top-k",
+        "3"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[\n  {\n    \"chunk_id\": \"chk_7526daf785334e1f0939d7ee6bc0cade856c3db295497bdf5f2fcff344f10cbb\",\n    \"document_id\": \"doc_324fe57ce82d22007639581b254ca0495733b5127555cc47874bb0d4f7722954\",\n    \"source\": \"data/corpus/hr_policies.md\",\n    \"domain\": \"HR\",\n    \"document_hash\": \"1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee\",\n    \"strategy\": \"fixed_size\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [\n      [\n        \"size_words\",\n        80\n      ],\n      [\n        \"overlap_words\",\n        16\n      ]\n    ],\n    \"ordinal\": 0,\n    \"start_char\": 0,\n    \"end_char\": 500,\n    \"start_line\": 1,\n    \"end_line\": 9,\n    \"heading_paths\": [\n      [\n        \"Pol�ticas de Recursos Humanos - Nubbix\",\n        \"Licencias y Vacaciones\"\n      ]\n    ],\n    \"text\": \"# Pol�ticas de Recursos Humanos - Nubbix\\n\\n## Licencias y Vacaciones\\nTodos los empleados con m�s de 6 meses en Nubbix tienen derecho a 14 d�as corridos de vacaciones anuales. Las solicitudes deben ingresarse en el portal de People con al menos 15 d�as de anticipaci�n.\\nExisten licencias especiales remuneradas:\\n- Nacimiento o adopci�n: 15 d�as corridos para el progenitor no gestante.\\n- Matrimonio: 10 d�as corridos.\\n- Fallecimiento de familiar directo (padres, hijos, c�nyuge): 3 d�as h�biles.\\n- D�as\",\n    \"rank\": 1,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 6,\n    \"lexical_rank\": 1,\n    \"distance\": 0.9398070573806763,\n    \"bm25_score\": 2.8739502791685307,\n    \"rrf_score\": 0.031544957774465976\n  },\n  {\n    \"chunk_id\": \"chk_434b0bf06f487d91d38ef0664f5c028d88954a1cbdc9ffa43c446434defcbc2d\",\n    \"document_id\": \"doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27\",\n    \"source\": \"data/corpus/it_manual.md\",\n    \"domain\": \"IT\",\n    \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n    \"strategy\": \"fixed_size\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [\n      [\n        \"size_words\",\n        80\n      ],\n      [\n        \"overlap_words\",\n        16\n      ]\n    ],\n    \"ordinal\": 3,\n    \"start_char\": 1134,\n    \"end_char\": 1627,\n    \"start_line\": 16,\n    \"end_line\": 22,\n    \"heading_paths\": [\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Pol�ticas de Contrase�as y MFA\"\n      ],\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Seguridad de Datos y Backups\"\n      ]\n    ],\n    \"text\": \"m�nimo de 16 caracteres.\\nEst� estrictamente prohibido compartir credenciales corporativas a trav�s de Slack o correo electr�nico.\\n\\n## Seguridad de Datos y Backups\\nToda la informaci�n sensible de clientes debe almacenarse exclusivamente en Google Drive corporativo o en los buckets de AWS autorizados por IT, nunca en discos locales sin cifrar.\\nLos backups de las bases de datos productivas se ejecutan de forma autom�tica cada 6 horas y se retienen por 90 d�as.\\nEl uso de la VPN corporativa es\",\n    \"rank\": 2,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 1,\n    \"lexical_rank\": null,\n    \"distance\": 0.9012269973754883,\n    \"bm25_score\": null,\n    \"rrf_score\": 0.01639344262295082\n  },\n  {\n    \"chunk_id\": \"chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83\",\n    \"document_id\": \"doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27\",\n    \"source\": \"data/corpus/it_manual.md\",\n    \"domain\": \"IT\",\n    \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n    \"strategy\": \"fixed_size\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [\n      [\n        \"size_words\",\n        80\n      ],\n      [\n        \"overlap_words\",\n        16\n      ]\n    ],\n    \"ordinal\": 5,\n    \"start_char\": 1929,\n    \"end_char\": 2431,\n    \"start_line\": 26,\n    \"end_line\": 30,\n    \"heading_paths\": [\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Soporte T�cnico y Mesa de Ayuda\"\n      ],\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Offboarding y Baja de Colaboradores\"\n      ]\n    ],\n    \"text\": \"SLA de primera respuesta es de 2 horas h�biles para incidentes cr�ticos y de 24 horas h�biles para consultas generales.\\nSi el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT y, de corresponder, gestionar el reintegro de los gastos asociados con Finance.\\n\\n## Offboarding y Baja de Colaboradores\\nCuando un colaborador deja Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de\",\n    \"rank\": 3,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 2,\n    \"lexical_rank\": null,\n    \"distance\": 0.911176860332489,\n    \"bm25_score\": null,\n    \"rrf_score\": 0.016129032258064516\n  }\n]\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--provider",
+        "fake",
+        "--dimensions",
+        "128",
+        "--index-dir",
+        "data/indexes/sprint64-offline",
+        "ask",
+        "matrimonio",
+        "--strategy",
+        "fixed_size",
+        "--mode",
+        "hybrid",
+        "--top-k",
+        "3",
+        "--generator",
+        "fake"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\n  \"user_question\": \"matrimonio\",\n  \"system_answer\": \"No encontr� informaci�n suficiente en la documentaci�n disponible para responder esa consulta.\",\n  \"chunks_related\": []\n}\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--provider",
+        "fake",
+        "--dimensions",
+        "128",
+        "--index-dir",
+        "data/indexes/sprint64-offline",
+        "query",
+        "matrimonio",
+        "--strategy",
+        "structure_aware",
+        "--mode",
+        "hybrid",
+        "--top-k",
+        "3"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[\n  {\n    \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n    \"document_id\": \"doc_324fe57ce82d22007639581b254ca0495733b5127555cc47874bb0d4f7722954\",\n    \"source\": \"data/corpus/hr_policies.md\",\n    \"domain\": \"HR\",\n    \"document_hash\": \"1233f34807badbc12fe2666fc3dbb44331fdb56e662fd8bfec9619a1315c78ee\",\n    \"strategy\": \"structure_aware\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [],\n    \"ordinal\": 0,\n    \"start_char\": 0,\n    \"end_char\": 593,\n    \"start_line\": 1,\n    \"end_line\": 10,\n    \"heading_paths\": [\n      [\n        \"Pol�ticas de Recursos Humanos - Nubbix\",\n        \"Licencias y Vacaciones\"\n      ]\n    ],\n    \"text\": \"# Pol�ticas de Recursos Humanos - Nubbix\\n\\n## Licencias y Vacaciones\\nTodos los empleados con m�s de 6 meses en Nubbix tienen derecho a 14 d�as corridos de vacaciones anuales. Las solicitudes deben ingresarse en el portal de People con al menos 15 d�as de anticipaci�n.\\nExisten licencias especiales remuneradas:\\n- Nacimiento o adopci�n: 15 d�as corridos para el progenitor no gestante.\\n- Matrimonio: 10 d�as corridos.\\n- Fallecimiento de familiar directo (padres, hijos, c�nyuge): 3 d�as h�biles.\\n- D�as por estudio: Hasta 10 d�as al a�o para ex�menes universitarios (m�ximo 2 d�as por examen).\\n\\n\",\n    \"rank\": 1,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 8,\n    \"lexical_rank\": 1,\n    \"distance\": 0.9469255208969116,\n    \"bm25_score\": 2.370259676898353,\n    \"rrf_score\": 0.031099324975891997\n  },\n  {\n    \"chunk_id\": \"chk_5c9efb71222851088ad40f1eebf44a9a314daaa3130d34a408d5f0543d9065bd\",\n    \"document_id\": \"doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27\",\n    \"source\": \"data/corpus/it_manual.md\",\n    \"domain\": \"IT\",\n    \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n    \"strategy\": \"structure_aware\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [],\n    \"ordinal\": 5,\n    \"start_char\": 2264,\n    \"end_char\": 2712,\n    \"start_line\": 29,\n    \"end_line\": 32,\n    \"heading_paths\": [\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Offboarding y Baja de Colaboradores\"\n      ]\n    ],\n    \"text\": \"## Offboarding y Baja de Colaboradores\\nCuando un colaborador deja Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de notificada la baja por People.\\nEl equipo asignado (MacBook o Dell XPS) debe devolverse a la oficina central o a un punto de retiro coordinado con IT antes del �ltimo d�a h�bil.\\nLas credenciales y tokens de API personales deben rotarse o revocarse como parte del checklist de baja.\",\n    \"rank\": 2,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 1,\n    \"lexical_rank\": null,\n    \"distance\": 0.8785086870193481,\n    \"bm25_score\": null,\n    \"rrf_score\": 0.01639344262295082\n  },\n  {\n    \"chunk_id\": \"chk_abfc249133a10bcef5258ede13f7599997f20353bcbd130bd462ca5500256c94\",\n    \"document_id\": \"doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27\",\n    \"source\": \"data/corpus/it_manual.md\",\n    \"domain\": \"IT\",\n    \"document_hash\": \"65f92df2e93fdb1777c4c1f8fa74b90e5af777e558cb861d5248ad2204bf2777\",\n    \"strategy\": \"structure_aware\",\n    \"strategy_version\": \"2\",\n    \"parameters\": [],\n    \"ordinal\": 3,\n    \"start_char\": 1265,\n    \"end_char\": 1718,\n    \"start_line\": 19,\n    \"end_line\": 23,\n    \"heading_paths\": [\n      [\n        \"Manual de IT y Seguridad - Nubbix\",\n        \"Seguridad de Datos y Backups\"\n      ]\n    ],\n    \"text\": \"## Seguridad de Datos y Backups\\nToda la informaci�n sensible de clientes debe almacenarse exclusivamente en Google Drive corporativo o en los buckets de AWS autorizados por IT, nunca en discos locales sin cifrar.\\nLos backups de las bases de datos productivas se ejecutan de forma autom�tica cada 6 horas y se retienen por 90 d�as.\\nEl uso de la VPN corporativa es obligatorio al conectarse desde redes Wi-Fi p�blicas, como aeropuertos, caf�s u hoteles.\\n\\n\",\n    \"rank\": 3,\n    \"mode\": \"hybrid\",\n    \"semantic_rank\": 2,\n    \"lexical_rank\": null,\n    \"distance\": 0.8793954253196716,\n    \"bm25_score\": null,\n    \"rrf_score\": 0.016129032258064516\n  }\n]\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.cli",
+        "--provider",
+        "fake",
+        "--dimensions",
+        "128",
+        "--index-dir",
+        "data/indexes/sprint64-offline",
+        "ask",
+        "matrimonio",
+        "--strategy",
+        "structure_aware",
+        "--mode",
+        "hybrid",
+        "--top-k",
+        "3",
+        "--generator",
+        "fake"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\n  \"user_question\": \"matrimonio\",\n  \"system_answer\": \"No encontr� informaci�n suficiente en la documentaci�n disponible para responder esa consulta.\",\n  \"chunks_related\": []\n}\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.evaluation",
+        "--backend",
+        "fake",
+        "--modes",
+        "semantic",
+        "lexical",
+        "hybrid",
+        "--ks",
+        "1",
+        "3",
+        "5",
+        "--output",
+        "data/evaluation-reports/sprint64-fake-retrieval"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "data\\evaluation-reports\\sprint64-fake-retrieval\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.generation_evaluation",
+        "--backend",
+        "fake",
+        "--strategy",
+        "fixed_size",
+        "--modes",
+        "hybrid",
+        "--question-ids",
+        "HR01",
+        "OO01",
+        "--output",
+        "data/evaluation-reports/sprint64-fake-fixed_size"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"configurations\": 1, \"rows\": 2, \"generator_max\": 0, \"query_embeddings_max\": 0, \"document_embeddings\": 0, \"remote_token_counts_max\": 0, \"judge_max\": 0, \"generator_with_retries_max\": 0, \"judge_with_retries_max\": 0, \"note\": \"Upper bounds for a fresh run; grounding skips refusals, coverage skips out-of-corpus. Resume reuses stages.\"}\ndata\\evaluation-reports\\sprint64-fake-fixed_size\n"
+    },
+    {
+      "args": [
+        "-m",
+        "nubbix_assist.generation_evaluation",
+        "--backend",
+        "fake",
+        "--strategy",
+        "structure_aware",
+        "--modes",
+        "hybrid",
+        "--question-ids",
+        "HR01",
+        "OO01",
+        "--output",
+        "data/evaluation-reports/sprint64-fake-structure_aware"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"configurations\": 1, \"rows\": 2, \"generator_max\": 0, \"query_embeddings_max\": 0, \"document_embeddings\": 0, \"remote_token_counts_max\": 0, \"judge_max\": 0, \"generator_with_retries_max\": 0, \"judge_with_retries_max\": 0, \"note\": \"Upper bounds for a fresh run; grounding skips refusals, coverage skips out-of-corpus. Resume reuses stages.\"}\ndata\\evaluation-reports\\sprint64-fake-structure_aware\n"
+    },
+    {
+      "args": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "No broken requirements found.\n"
+    },
+    {
+      "args": [
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "stdout": "aiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiohttp-retry==2.9.1\naiosignal==1.4.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nattrs==26.1.0\nbcrypt==5.0.0\nbuild==1.6.1\ncertifi==2026.11.20\ncffi==2.1.1\ncharset-normalizer==3.5.3\nchromadb==1.5.9\nclick==8.5.1\ncolorama==0.4.6\ncryptography==50.0.2\ndistro==1.9.0\ndurationpy==0.12\nfilelock==4.3.2\nflatbuffers==25.12.19\nfrozenlist==1.8.0\nfsspec==2026.9.0\ngoogle-auth==2.63.1\ngoogle-genai==3.6.1\ngoogleapis-common-protos==1.76.0\ngrpcio==1.85.4\nh11==0.16.0\nhf-xet==1.8.0\nhttpcore==1.0.9\nhttpcore2==2.16.2\nhttptools==0.9.0\nhttpx==0.29.0\nhttpx2==2.16.2\nhuggingface_hub==2.5.0\nidna==3.20\nimportlib_resources==7.1.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nkubernetes==37.0.3\nmarkdown-it-py==4.3.0\nmdurl==0.1.2\nmmh3==5.3.1\nmultidict==7.2.1\n# Editable install with no version control (nubbix-assist==0.1.0)\n-e c:\\users\\matias\\documents\\chatgpt\\ai engineering lab\\work\\sprint64-audit\\delivery\nnumpy==2.5.5\noauthlib==4.0.1\nonnxruntime==1.32.0\nopentelemetry-api==1.45.2\nopentelemetry-exporter-otlp-common==0.66b2\nopentelemetry-exporter-otlp-proto-common==1.45.2\nopentelemetry-exporter-otlp-proto-grpc==1.45.2\nopentelemetry-proto==1.45.2\nopentelemetry-sdk==1.45.2\nopentelemetry-semantic-conventions==0.66b2\norjson==3.13.0\noverrides==7.7.0\npackaging==26.4\npropcache==0.5.4\nprotobuf==7.36.2\npyasn1==0.6.5\npyasn1_modules==0.4.2\npybase64==1.5.2\npycparser==3.12\npydantic==2.14.4\npydantic-settings==2.16.3\npydantic_core==2.50.5\nPygments==2.21.0\nPyPika==0.51.1\npyproject_hooks==1.3.3\npython-dateutil==4.0.0\npython-dotenv==1.2.4\nPyYAML==6.0.4\nreferencing==0.37.0\nrequests==2.34.2\nrequests-oauthlib==2.0.0\nrich==15.0.0\nrpds-py==2026.9.1\nshellingham==1.5.4\nsniffio==1.3.1\ntenacity==9.1.4\ntokenizers==0.23.3\ntqdm==4.70.1\ntruststore==0.10.5\ntyper==0.29.3\ntyping-inspection==0.4.5\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0\nuvicorn==0.55.0\nwatchfiles==1.3.0\nwebsocket-client==1.9.2\nwebsockets==17.4\nyarl==1.25.1\n"
+    }
+  ]
+}

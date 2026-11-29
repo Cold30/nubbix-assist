@@ -1,0 +1,574 @@
+{
+  "kind": "exact saved raw strings with supporting context; no repair",
+  "source_checkpoint_sha256": "2649c7948ee7c246cf1302304e5782a38bb542fe220d351d9dfc6c85402549ef",
+  "judgments": [
+    {
+      "stage": "hybrid/FI03/grounding",
+      "question": "¿Dónde y antes de qué día cargo rendiciones? ¿Qué pasa si ingreso el reintegro después del 25?",
+      "answer": "Las rendiciones deben cargarse en la plataforma ExpenseHub antes del día 25 de cada mes. Si ingresas el reintegro después del día 25, este se procesará en el ciclo de pagos del mes siguiente.",
+      "context": [
+        {
+          "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Reintegro de Gastos y Viáticos"
+            ]
+          ],
+          "text": "# Procesos Financieros y Reintegros - Nubbix\n\n## Reintegro de Gastos y Viáticos\nLos gastos operativos, viajes corporativos o comidas con clientes pueden ser reembolsados cumpliendo las siguientes condiciones:\n- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.\n- El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS.\n- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\n- Reintegros ingresados después",
+          "start_char": 0,
+          "end_char": 504,
+          "start_line": 1,
+          "end_line": 8
+        },
+        {
+          "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Reintegro de Gastos y Viáticos"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Solicitud de Compras de Insumos y Licencias"
+            ]
+          ],
+          "text": "cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\n- Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.\n\n## Solicitud de Compras de Insumos y Licencias\nPara compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.\nPara montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área.\nToda compra superior a",
+          "start_char": 406,
+          "end_char": 855,
+          "start_line": 7,
+          "end_line": 13
+        },
+        {
+          "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Fechas y Proceso de Cobro de Haberes"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Presupuesto de Capacitación y Reembolsos Educativos"
+            ]
+          ],
+          "text": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\n\n## Presupuesto de Capacitación y Reembolsos Educativos\nEl crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra.\nLos reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado; superado ese monto, se aplica",
+          "start_char": 1145,
+          "end_char": 1644,
+          "start_line": 17,
+          "end_line": 21
+        }
+      ],
+      "reference_answer": "En ExpenseHub antes del día 25; los ingresados después del 25 pasan al ciclo del mes siguiente.",
+      "original_evidence": [
+        {
+          "id": "FI03-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.",
+          "start_char": 378,
+          "end_char": 472
+        },
+        {
+          "id": "FI03-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.",
+          "start_char": 473,
+          "end_char": 569
+        }
+      ],
+      "record": {
+        "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"Las rendiciones deben cargarse en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n      \"statement\": \"Las rendiciones deben cargarse en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"quote\": \"Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"status\": \"supports\",\n          \"quote\": \"Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n          \"rationale\": \"El chunk contiene exactamente la información de que las rendiciones se cargan en ExpenseHub antes del 25.\"\n        },\n        {\n          \"chunk_id\": \"chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94\",\n          \"status\": \"supports\",\n          \"quote\": \"cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n          \"rationale\": \"El chunk menciona la fecha límite y la plataforma.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está respaldada explícitamente por el texto recuperado.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"answer_quote\": \"Si ingresas el reintegro después del día 25, este se procesará en el ciclo de pagos del mes siguiente.\",\n      \"statement\": \"Si ingresas el reintegro después del día 25, este se procesará en el ciclo de pagos del mes siguiente.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94\",\n          \"quote\": \"Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"Este chunk no menciona las consecuencias de ingresar reintegros después del día 25.\"\n        },\n        {\n          \"chunk_id\": \"chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94\",\n          \"status\": \"supports\",\n          \"quote\": \"Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.\",\n          \"rationale\": \"El chunk confirma exactamente lo que sucede si el reintegro se ingresa pasado el día 25.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está respaldada de forma directa por el chunk chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+        "attempts": 1
+      },
+      "raw_sha256": "aae3eebe39bd0d05c26a66ed6dc0670ecde6c056fa405a944c73a2cc9e05b537",
+      "errors": [
+        {
+          "stage": "hybrid/FI03/grounding_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "citation_evidence_mismatch",
+          "validation_path": "claims[0].citations[1].quote"
+        }
+      ],
+      "judgment_valid": false
+    },
+    {
+      "stage": "hybrid/FI04/grounding",
+      "question": "Una licencia SaaS cuesta USD 150: ¿qué aprobación alcanza?",
+      "answer": "Para una licencia SaaS que cuesta USD 150 (al ser un monto menor a USD 200), basta con la aprobación del Manager directo.",
+      "context": [
+        {
+          "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Reintegro de Gastos y Viáticos"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Solicitud de Compras de Insumos y Licencias"
+            ]
+          ],
+          "text": "cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\n- Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.\n\n## Solicitud de Compras de Insumos y Licencias\nPara compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.\nPara montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área.\nToda compra superior a",
+          "start_char": 406,
+          "end_char": 855,
+          "start_line": 7,
+          "end_line": 13
+        },
+        {
+          "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Solicitud de Compras de Insumos y Licencias"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Fechas y Proceso de Cobro de Haberes"
+            ]
+          ],
+          "text": "USD 2000, se exige aprobación del Manager y del VP del área.\nToda compra superior a USD 2000 requiere comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO.\n\n## Fechas y Proceso de Cobro de Haberes\nEl pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.\nLos recibos de sueldo digitales están disponibles para descarga en el portal de People el primer",
+          "start_char": 772,
+          "end_char": 1241,
+          "start_line": 12,
+          "end_line": 17
+        },
+        {
+          "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+          "document_id": "doc_324fe57ce82d22007639581b254ca0495733b5127555cc47874bb0d4f7722954",
+          "source": "data/corpus/hr_policies.md",
+          "domain": "HR",
+          "heading_paths": [
+            [
+              "Políticas de Recursos Humanos - Nubbix",
+              "Modalidad de Trabajo y Home Office"
+            ],
+            [
+              "Políticas de Recursos Humanos - Nubbix",
+              "Licencias por Enfermedad y Ausentismo"
+            ]
+          ],
+          "text": "insumos de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes.\nPara trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.\n\n## Licencias por Enfermedad y Ausentismo\nAnte una enfermedad o accidente, el empleado debe avisar a su Manager y a People antes de las 10 AM del día de la ausencia, utilizando",
+          "start_char": 797,
+          "end_char": 1245,
+          "start_line": 13,
+          "end_line": 17
+        }
+      ],
+      "reference_answer": "La del Manager directo, por ser menor a USD 200.",
+      "original_evidence": [
+        {
+          "id": "FI04-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Para compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.",
+          "start_char": 618,
+          "end_char": 743
+        }
+      ],
+      "record": {
+        "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"claim_1\",\n      \"answer_quote\": \"Para una licencia SaaS que cuesta USD 150 (al ser un monto menor a USD 200), basta con la aprobación del Manager directo.\",\n      \"statement\": \"Para una licencia SaaS que cuesta USD 150, al ser un monto menor a USD 200, basta con la aprobación del Manager directo.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94\",\n          \"quote\": \"Para compras de software, licencias SaaS o insumos de oficina menores al monto USD 200, basta con la aprobación del Manager directo.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94\",\n          \"status\": \"supports\",\n          \"quote\": \"Para compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.\",\n          \"rationale\": \"El texto citado afirma explícitamente que las licencias SaaS menores a USD 200 solo requieren la aprobación del Manager directo, lo cual respalda la afirmación.\"\n        }\n      ],\n      \"rationale\": \"La afirmación cuenta con el respaldo textual exacto en el chunk citado del contexto.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+        "attempts": 1
+      },
+      "raw_sha256": "cc4a7c0f813ecaa04c71762c95e066860881b69495c09ff15b330e23e00f6106",
+      "errors": [
+        {
+          "stage": "hybrid/FI04/grounding_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "context_quote_mismatch",
+          "validation_path": "claims[0].evidence[0].quote"
+        }
+      ],
+      "judgment_valid": false
+    },
+    {
+      "stage": "hybrid/FI06/grounding",
+      "question": "¿Cuándo depositan el salario y cuándo puedo descargar el recibo?",
+      "answer": "El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria. Por otro lado, los recibos de sueldo digitales se encuentran disponibles para su descarga en el portal de People el primer día hábil del mes posterior.",
+      "context": [
+        {
+          "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Fechas y Proceso de Cobro de Haberes"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Presupuesto de Capacitación y Reembolsos Educativos"
+            ]
+          ],
+          "text": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\n\n## Presupuesto de Capacitación y Reembolsos Educativos\nEl crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra.\nLos reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado; superado ese monto, se aplica",
+          "start_char": 1145,
+          "end_char": 1644,
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "chunk_id": "chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Solicitud de Compras de Insumos y Licencias"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Fechas y Proceso de Cobro de Haberes"
+            ]
+          ],
+          "text": "USD 2000, se exige aprobación del Manager y del VP del área.\nToda compra superior a USD 2000 requiere comparativa de al menos 2 presupuestos de proveedores y aprobación del CFO.\n\n## Fechas y Proceso de Cobro de Haberes\nEl pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.\nLos recibos de sueldo digitales están disponibles para descarga en el portal de People el primer",
+          "start_char": 772,
+          "end_char": 1241,
+          "start_line": 12,
+          "end_line": 17
+        },
+        {
+          "chunk_id": "chk_e662d7ae42e5fe53d08470706b29122bea411dbd7064f71bb67e1dac0d895c64",
+          "document_id": "doc_324fe57ce82d22007639581b254ca0495733b5127555cc47874bb0d4f7722954",
+          "source": "data/corpus/hr_policies.md",
+          "domain": "HR",
+          "heading_paths": [
+            [
+              "Políticas de Recursos Humanos - Nubbix",
+              "Modalidad de Trabajo y Home Office"
+            ],
+            [
+              "Políticas de Recursos Humanos - Nubbix",
+              "Licencias por Enfermedad y Ausentismo"
+            ]
+          ],
+          "text": "insumos de Home Office es de $45,000 ARS y se liquida automáticamente en el recibo de sueldo de cada mes.\nPara trabajar en forma remota desde fuera del país de residencia por más de 14 días consecutivos, se requiere aprobación expresa del Manager y la Gerencia de People.\n\n## Licencias por Enfermedad y Ausentismo\nAnte una enfermedad o accidente, el empleado debe avisar a su Manager y a People antes de las 10 AM del día de la ausencia, utilizando",
+          "start_char": 797,
+          "end_char": 1245,
+          "start_line": 13,
+          "end_line": 17
+        }
+      ],
+      "reference_answer": "El último día hábil del mes; el recibo está en People el primer día hábil del mes posterior.",
+      "original_evidence": [
+        {
+          "id": "FI06-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.",
+          "start_char": 991,
+          "end_char": 1144
+        },
+        {
+          "id": "FI06-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.",
+          "start_char": 1145,
+          "end_char": 1270
+        }
+      ],
+      "record": {
+        "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria.\",\n      \"statement\": \"El pago de haberes o sueldos se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16\",\n          \"quote\": \"El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"El chunk menciona la disponibilidad de los recibos de sueldo, pero no el pago de haberes.\"\n        },\n        {\n          \"chunk_id\": \"chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16\",\n          \"status\": \"supports\",\n          \"quote\": \"El pago de haberes (sueldos) se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria a la cuenta declarada por el empleado.\",\n          \"rationale\": \"El chunk afirma directamente que el pago de haberes se efectúa el último día hábil de cada mes calendario mediante transferencia bancaria.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está respaldada explícitamente en el texto recuperado chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"answer_quote\": \"Por otro lado, los recibos de sueldo digitales se encuentran disponibles para su descarga en el portal de People el primer día hábil del mes posterior.\",\n      \"statement\": \"Los recibos de sueldo digitales están disponibles para su descarga en el portal de People el primer día hábil del mes posterior.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601\",\n          \"quote\": \"Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\"\n        },\n        {\n          \"chunk_id\": \"chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16\",\n          \"quote\": \"Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601\",\n          \"status\": \"supports\",\n          \"quote\": \"Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\",\n          \"rationale\": \"El chunk contiene exactamente la información sobre la disponibilidad de descarga de los recibos de sueldo en el portal de People.\"\n        },\n        {\n          \"chunk_id\": \"chk_d0d888ad7dd10d9bf97209b7f69cfe1525da46e00028b995fd10776af51d1d16\",\n          \"status\": \"supports\",\n          \"quote\": \"Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer\",\n          \"rationale\": \"El chunk menciona parcialmente la misma regla sobre los recibos de sueldo digitales.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está respaldada por los chunks proporcionados.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+        "attempts": 1
+      },
+      "raw_sha256": "ec1d40dc175f1dbf4426b5d03f24f588cbf5a4fca3ecdbead548b72118868b3d",
+      "errors": [],
+      "judgment_valid": true
+    },
+    {
+      "stage": "hybrid/FI07/coverage",
+      "question": "¿Un curso sin relación con mi función profesional se reintegra?",
+      "answer": "No se reembolsan cursos que no estén relacionados con la función técnica o profesional del colaborador.",
+      "context": [
+        {
+          "chunk_id": "chk_84e4a516a752396aee9bbc50e15d375a70a26e27195780131c8f9227cb0c1666",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Presupuesto de Capacitación y Reembolsos Educativos"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Bonos y Compensación Variable"
+            ]
+          ],
+          "text": "del VP si el monto no supera el crédito anual asignado; superado ese monto, se aplica el proceso estándar de Compras de Insumos.\nNo se reembolsan cursos que no estén relacionados con la función técnica o profesional del colaborador.\n\n## Bonos y Compensación Variable\nLos bonos por desempeño se calculan de forma semestral en base a objetivos individuales y de equipo, y se liquidan junto con el sueldo de junio y diciembre.\nEl bono no está condicionado a la modalidad",
+          "start_char": 1559,
+          "end_char": 2026,
+          "start_line": 21,
+          "end_line": 26
+        },
+        {
+          "chunk_id": "chk_92f12d419976c501073bc49ffcc0e3185f69f5a5ed8440dd02b6d19af8675601",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Fechas y Proceso de Cobro de Haberes"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Presupuesto de Capacitación y Reembolsos Educativos"
+            ]
+          ],
+          "text": "Los recibos de sueldo digitales están disponibles para descarga en el portal de People el primer día hábil del mes posterior.\n\n## Presupuesto de Capacitación y Reembolsos Educativos\nEl crédito de capacitación otorgado por People (USD 500 anuales) se rinde cargando la factura del curso o certificación en ExpenseHub, dentro de los 30 días posteriores a la compra.\nLos reembolsos educativos no requieren aprobación del VP si el monto no supera el crédito anual asignado; superado ese monto, se aplica",
+          "start_char": 1145,
+          "end_char": 1644,
+          "start_line": 17,
+          "end_line": 21
+        },
+        {
+          "chunk_id": "chk_9f3a125c7792380b40645bb669c152be4a3a88edd150ba7f0aa031996bffc946",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Facturación y Comprobantes Fiscales"
+            ]
+          ],
+          "text": "facturas emitidas por proveedores a Nubbix S.A. deben incluir CUIT, condición frente al IVA y detalle de los ítems facturados.\nLos comprobantes se archivan digitalmente en el Google Drive de Finance durante un mínimo de 10 años, según la normativa impositiva vigente.\nAnte una inconsistencia entre el comprobante y la orden de compra, Finance puede rechazar el reintegro hasta que se regularice la documentación.",
+          "start_char": 2323,
+          "end_char": 2735,
+          "start_line": 30,
+          "end_line": 32
+        }
+      ],
+      "reference_answer": "No se reembolsan cursos sin relación con la función técnica o profesional.",
+      "original_evidence": [
+        {
+          "id": "FI07-e1",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "No se reembolsan cursos que no estén relacionados con la función técnica o profesional del colaborador.",
+          "start_char": 1688,
+          "end_char": 1791
+        }
+      ],
+      "record": {
+        "value": "{\"units\": [{\"unit_id\": \"u1\", \"reference_quote\": \"No se reembolsan cursos sin relaci\\u0033n con la funci\\u0033n t\\u0033cnica o profesional.\", \"expected_information\": \"Un curso sin relaci\\u0033n con la funci\\u0033n t\\u0033cnica o profesional no se reembolsa.\", \"evidence\": [{\"evidence_id\": \"FI07-e1\", \"quote\": \"No se reembolsan cursos que no est\\u0033n relacionados con la funci\\u0033n t\\u0033cnica o profesional del colaborador.\"}], \"status\": \"included\", \"answer_quote\": \"No se reembolsan cursos que no est\\u0033n relacionados con la funci\\u0033n t\\u0033cnica o profesional del colaborador.\", \"rationale\": \"La respuesta generada incluye de forma precisa la informaci\\u0033n de que los cursos sin relaci\\u0033n con la funci\\u0033n t\\u0033cnica o profesional no se reembolsan.\"}]}",
+        "attempts": 1
+      },
+      "raw_sha256": "d4755d5778b3d49a66278e9ba357b357cf2df0f493444fff0a58d5b706e6149d",
+      "errors": [
+        {
+          "stage": "hybrid/FI07/coverage_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "reference_quote_mismatch",
+          "validation_path": "units[0].reference_quote"
+        }
+      ],
+      "judgment_valid": false
+    },
+    {
+      "stage": "hybrid/MX02/grounding",
+      "question": "Si se rompe mi equipo durante un viaje, ¿cómo consigo uno temporal y qué comprobantes exige el reintegro asociado?",
+      "answer": "Si tu equipo se rompe durante un viaje de trabajo, puedes solicitar un equipo de reemplazo temporal coordinando con IT. Para gestionar el reintegro de los gastos asociados con Finance, la evidencia indica que todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A., y las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.",
+      "context": [
+        {
+          "chunk_id": "chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83",
+          "document_id": "doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27",
+          "source": "data/corpus/it_manual.md",
+          "domain": "IT",
+          "heading_paths": [
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Soporte Técnico y Mesa de Ayuda"
+            ],
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Offboarding y Baja de Colaboradores"
+            ]
+          ],
+          "text": "SLA de primera respuesta es de 2 horas hábiles para incidentes críticos y de 24 horas hábiles para consultas generales.\nSi el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT y, de corresponder, gestionar el reintegro de los gastos asociados con Finance.\n\n## Offboarding y Baja de Colaboradores\nCuando un colaborador deja Nubbix, IT desactiva todos sus accesos (GitHub, AWS, VPN, Google Workspace) dentro de las 24 horas de",
+          "start_char": 1929,
+          "end_char": 2431,
+          "start_line": 26,
+          "end_line": 30
+        },
+        {
+          "chunk_id": "chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Reintegro de Gastos y Viáticos"
+            ]
+          ],
+          "text": "# Procesos Financieros y Reintegros - Nubbix\n\n## Reintegro de Gastos y Viáticos\nLos gastos operativos, viajes corporativos o comidas con clientes pueden ser reembolsados cumpliendo las siguientes condiciones:\n- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.\n- El monto máximo diario permitido para almuerzo/cena corporativa en viajes es de $25,000 ARS.\n- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\n- Reintegros ingresados después",
+          "start_char": 0,
+          "end_char": 504,
+          "start_line": 1,
+          "end_line": 8
+        },
+        {
+          "chunk_id": "chk_377e009470746489c1dd3adb6823afa2f8becac90ba192baafc16c5f56dacb94",
+          "document_id": "doc_211fb4c4a3df63475bdca9effdc2fb3f26e683f4024291b18297b1d86b7b0b5a",
+          "source": "data/corpus/finance_processes.md",
+          "domain": "Finance",
+          "heading_paths": [
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Reintegro de Gastos y Viáticos"
+            ],
+            [
+              "Procesos Financieros y Reintegros - Nubbix",
+              "Solicitud de Compras de Insumos y Licencias"
+            ]
+          ],
+          "text": "cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\n- Reintegros ingresados después del día 25 se procesarán en el ciclo de pagos del mes siguiente.\n\n## Solicitud de Compras de Insumos y Licencias\nPara compras de software, licencias SaaS o insumos de oficina menores a USD 200, basta con la aprobación del Manager directo.\nPara montos entre USD 200 y USD 2000, se exige aprobación del Manager y del VP del área.\nToda compra superior a",
+          "start_char": 406,
+          "end_char": 855,
+          "start_line": 7,
+          "end_line": 13
+        }
+      ],
+      "reference_answer": "Coordinar el reemplazo temporal con IT; de corresponder reintegro con Finance, con facturas A o B a nombre de Nubbix S.A.",
+      "original_evidence": [
+        {
+          "id": "MX02-e1",
+          "source": "data/corpus/it_manual.md",
+          "quote": "Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT y, de corresponder, gestionar el reintegro de los gastos asociados con Finance.",
+          "start_char": 2049,
+          "end_char": 2262
+        },
+        {
+          "id": "MX02-e2",
+          "source": "data/corpus/finance_processes.md",
+          "quote": "- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.",
+          "start_char": 209,
+          "end_char": 282
+        }
+      ],
+      "record": {
+        "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"Si tu equipo se rompe durante un viaje de trabajo, puedes solicitar un equipo de reemplazo temporal coordinando con IT.\",\n      \"statement\": \"Si tu equipo se rompe durante un viaje de trabajo, puedes solicitar un equipo de reemplazo temporal coordinando con IT.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83\",\n          \"quote\": \"Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83\",\n          \"status\": \"supports\",\n          \"quote\": \"Si el incidente ocurre durante un viaje de trabajo, el colaborador puede solicitar un equipo de reemplazo temporal coordinando con IT\",\n          \"rationale\": \"El texto citado apoya directamente la afirmación sobre solicitar un equipo de reemplazo temporal con IT durante un viaje.\"\n        },\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"El chunk habla sobre procesos financieros y reintegros, lo cual no aborda el reemplazo de equipos por IT.\"\n        }\n      ],\n      \"rationale\": \"La afirmación está completamente respaldada por el chunk chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"answer_quote\": \"Para gestionar el reintegro de los gastos asociados con Finance, la evidencia indica que todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A., y las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n      \"statement\": \"Para gestionar el reintegro de los gastos asociados con Finance, los comprobantes deben ser facturas A o B a nombre de Nubbix S.A., y las rendiciones deben cargarse en ExpenseHub antes del día 25 de cada mes.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83\",\n          \"quote\": \"gestionar el reintegro de los gastos asociados con Finance\"\n        },\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"quote\": \"- Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.\\n- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_7bab7da831d104240d21f618cd9e76326f52d9702180f68ed9a71158019f0a83\",\n          \"status\": \"supports\",\n          \"quote\": \"gestionar el reintegro de los gastos asociados con Finance\",\n          \"rationale\": \"El chunk menciona la gestión del reintegro con Finance.\"\n        },\n        {\n          \"chunk_id\": \"chk_1e970f005c4fb3bf204e34f5f22f390d5012bc1b722bb5dcea9dae767257f4b1\",\n          \"status\": \"supports\",\n          \"quote\": \"Todos los comprobantes deben ser facturas A o B a nombre de Nubbix S.A.\\n- Las rendiciones deben ser cargadas en la plataforma ExpenseHub antes del día 25 de cada mes.\",\n          \"rationale\": \"El chunk detalla los requisitos de facturas y la plataforma ExpenseHub antes del día 25.\"\n        }\n      ],\n      \"rationale\": \"La afirmación sobre la gestión de reintegros, las facturas A o B a nombre de Nubbix S.A. y el uso de ExpenseHub antes del 25 está totalmente respaldada por los textos recuperados.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+        "attempts": 1
+      },
+      "raw_sha256": "395205a0ac8584c5ba32a16f6da574e75f79446a09bf3a14929d02f156c2a208",
+      "errors": [
+        {
+          "stage": "hybrid/MX02/grounding_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "context_quote_mismatch",
+          "validation_path": "claims[1].evidence[1].quote"
+        }
+      ],
+      "judgment_valid": false
+    },
+    {
+      "stage": "hybrid/OO02/grounding",
+      "question": "¿Cuál es el nombre de la persona que ocupa el cargo de CISO?",
+      "answer": "La evidencia proporcionada menciona que existe un CISO en Nubbix, pero no indica el nombre de la persona que ocupa dicho cargo.",
+      "context": [
+        {
+          "chunk_id": "chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114",
+          "document_id": "doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27",
+          "source": "data/corpus/it_manual.md",
+          "domain": "IT",
+          "heading_paths": [
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Solicitud de Accesos y Permisos"
+            ],
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Equipos de Trabajo y Hardware"
+            ]
+          ],
+          "text": "el CISO de Nubbix.\n\n## Equipos de Trabajo y Hardware\nA cada nuevo integrante se le asigna una MacBook Pro M2/M3 o un Dell XPS de gama alta con 32GB RAM.\nLa renovación de equipos de cómputo se realiza cada 3 años.\nEn caso de pérdida, robo o daño grave del equipo corporativo, el colaborador debe:\n1. Notificar inmediatamente al canal de Slack #it-ops y enviar un email a it@nubbix.com.\n2. Presentar la denuncia policial correspondiente dentro de las 48",
+          "start_char": 372,
+          "end_char": 823,
+          "start_line": 5,
+          "end_line": 12
+        },
+        {
+          "chunk_id": "chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0",
+          "document_id": "doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27",
+          "source": "data/corpus/it_manual.md",
+          "domain": "IT",
+          "heading_paths": [
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Solicitud de Accesos y Permisos"
+            ],
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Equipos de Trabajo y Hardware"
+            ]
+          ],
+          "text": "# Manual de IT y Seguridad - Nubbix\n\n## Solicitud de Accesos y Permisos\nLos accesos a sistemas (GitHub, AWS, VPN, GCP, Jira) deben solicitarse mediante ticket en la mesa de ayuda de IT.\nEl tiempo estándar de resolución para permisos de lectura es de 4 horas hábiles. Accesos con permisos de Administrador o Producción requieren doble aprobación: el Tech Lead del equipo y el CISO de Nubbix.\n\n## Equipos de Trabajo y Hardware\nA cada nuevo integrante se le",
+          "start_char": 0,
+          "end_char": 454,
+          "start_line": 1,
+          "end_line": 8
+        },
+        {
+          "chunk_id": "chk_aee26defadc3b9a824cde80582a1757f0dbfa9334056d34d4a8083b9db54d314",
+          "document_id": "doc_39c5dbd243d25dae70cbec1fe6fc6a703b7ddb53e66f409c0b0379d59d155f27",
+          "source": "data/corpus/it_manual.md",
+          "domain": "IT",
+          "heading_paths": [
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Seguridad de Datos y Backups"
+            ],
+            [
+              "Manual de IT y Seguridad - Nubbix",
+              "Soporte Técnico y Mesa de Ayuda"
+            ]
+          ],
+          "text": "cada 6 horas y se retienen por 90 días.\nEl uso de la VPN corporativa es obligatorio al conectarse desde redes Wi-Fi públicas, como aeropuertos, cafés u hoteles.\n\n## Soporte Técnico y Mesa de Ayuda\nLos incidentes técnicos (fallas de hardware, errores de acceso, problemas de conectividad) se reportan por el canal de Slack #it-help o mediante ticket en la mesa de ayuda.\nEl SLA de primera respuesta es de 2 horas hábiles para incidentes críticos y de 24 horas",
+          "start_char": 1556,
+          "end_char": 2014,
+          "start_line": 21,
+          "end_line": 26
+        }
+      ],
+      "reference_answer": null,
+      "original_evidence": [],
+      "record": {
+        "value": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"La evidencia proporcionada menciona que existe un CISO en Nubbix\",\n      \"statement\": \"Existe un CISO en Nubbix.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0\",\n          \"quote\": \"el CISO de Nubbix.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114\",\n          \"status\": \"supports\",\n          \"quote\": \"el CISO de Nubbix.\",\n          \"rationale\": \"El chunk menciona la existencia del CISO de Nubbix.\"\n        },\n        {\n          \"chunk_id\": \"chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0\",\n          \"status\": \"supports\",\n          \"quote\": \"el CISO de Nubbix.\",\n          \"rationale\": \"El chunk menciona la existencia del CISO de Nubbix.\"\n        }\n      ],\n      \"rationale\": \"El texto recuperado confirma que existe la figura del CISO en Nubbix.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"answer_quote\": \"pero no indica el nombre de la persona que ocupa dicho cargo.\",\n      \"statement\": \"El contexto proporcionado no indica el nombre de la persona que ocupa el cargo de CISO en Nubbix.\",\n      \"status\": \"supported\",\n      \"evidence\": [],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_3b8ef2a8e4ec944cbac92921eb5ec46b9e76f82d3fed26baa5040e60fffb1114\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"El chunk menciona al CISO de Nubbix pero no contiene nombres de personas.\"\n        },\n        {\n          \"chunk_id\": \"chk_84ff394ecf26fa834590dc93ecb5707ddefd20a4baf807ee2d1e4e65012183c0\",\n          \"status\": \"irrelevant\",\n          \"quote\": null,\n          \"rationale\": \"El chunk menciona al CISO de Nubbix pero no contiene nombres de personas.\"\n        }\n      ],\n      \"rationale\": \"Al revisar todo el contexto recuperado, en ningún lado se menciona el nombre propio de la persona que ocupa dicho cargo.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+        "attempts": 1
+      },
+      "raw_sha256": "688387c1d2e1b5c48352e165d34ae6551ca65db619c314256098d1028700c1e1",
+      "errors": [
+        {
+          "stage": "hybrid/OO02/grounding_validation",
+          "type": "JudgeError",
+          "category": "validation",
+          "http_code": null,
+          "validation_code": "citation_evidence_mismatch",
+          "validation_path": "claims[0].citations[0].quote"
+        }
+      ],
+      "judgment_valid": false
+    }
+  ]
+}

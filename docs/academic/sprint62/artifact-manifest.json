@@ -1,0 +1,8 @@
+{
+  "corpus-inclusion.patch": "decf426a25c79559c4c451ffdb9baf986ef4f7bf9ada505023023b32afa5493d",
+  "expected-chunks-v1.json": "e7e0c8459787604e2894075f7052b77d0956db43f35599c10b0f9063a3a29692",
+  "prepared-run.json": "e9adad82e70aaeee009f241dcf1285213f175eab9e411d89507339cd0c7d20ea",
+  "README.md": "e98a200c2e397f14d2f8f43c35b291796ba792d57b50ead627fa28032fd02f07",
+  "sprint5a-classical-recall.json": "ccfaa348b70db2fbc99472ffa82f0a75aea3e4a211e351ef21a7488e4d8e6dd5",
+  "validation.json": "ce3531bd01c5ad326efa799d25ff2c976d3227cbba1c96be57a02e8dd218f9ca"
+}

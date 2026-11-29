@@ -1,0 +1,6 @@
+--- a/.gitignore
++++ b/.gitignore
+@@ -26,0 +27,3 @@
++!/data/corpus/hr_policies.md
++!/data/corpus/it_manual.md
++!/data/corpus/finance_processes.md

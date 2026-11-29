@@ -1,0 +1,9 @@
+{
+  "key": "semantic/HR03/grounding",
+  "validation_code": "context_quote_mismatch",
+  "validation_path": "claims[0].evidence[0].quote",
+  "raw": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"answer_quote\": \"El permiso pago por matrimonio es de 10 días corridos.\",\n      \"statement\": \"El permiso pago por matrimonio es de 10 días corridos.\",\n      \"status\": \"supported\",\n      \"evidence\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"quote\": \"- Matrimonio: 10 days corridos.\"\n        }\n      ],\n      \"citations\": [\n        {\n          \"chunk_id\": \"chk_09e4148e3c95acba4cd27fa787b5488f959ce327475cc56ffa78bab57526afb7\",\n          \"status\": \"supports\",\n          \"quote\": \"- Matrimonio: 10 días corridos.\",\n          \"rationale\": \"El chunk citado respalda directamente la afirmación de que el permiso por matrimonio es de 10 días corridos.\"\n        }\n      ],\n      \"rationale\": \"La afirmación cuenta con el respaldo completo del texto recuperado y citado en el chunk.\"\n    }\n  ],\n  \"no_claims_reason\": null\n}",
+  "raw_sha256": "b8204a61e5b088b608c0ce21e049daf208ee08cc00ab433322643d8017634975",
+  "generator_answer": "El permiso pago por matrimonio es de 10 días corridos.",
+  "expected_excerpt": "- Matrimonio: 10 días corridos."
+}
